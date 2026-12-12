@@ -19,6 +19,10 @@
   ],
   "partner_supported": false,
   "url": "https://www.xuangene.com/",
+  "brand_pages": {
+    "zh": "https://www.xuangene.com/brand/",
+    "en": "https://www.xuangene.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/xuanji.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

@@ -21,6 +21,7 @@ Project teams with review standards, engineering and audit groups, and organizat
 - 工作流编辑器截图不表示工作流已经成功执行。
 
 - **Official product URL**: https://www.xuangene.com/
+- **Brand & mark guide**: https://www.xuangene.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Direct product access
 - **Full product catalog**: https://www.quukk.com/en/products/

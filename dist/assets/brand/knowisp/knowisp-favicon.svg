@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="灵犀 Knowisp">
+  <title>灵犀 Knowisp</title>
+  <g transform="translate(128 128) scale(0.31)">
+    <defs>
+      <mask id="knowisp-sym-color" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-330" y="-365" width="660" height="730" style="mask-type:luminance">
+        <rect x="-330" y="-365" width="660" height="730" fill="#FFFFFF"/>
+        <g fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 0 -100 A 354.93 321.68 0 0 1 141.72 -130.05"/>
+          <path d="M 0 -100 A 354.93 321.68 0 0 1 -136.06 -70.11"/>
+          <path d="M 0 -100 A 354.93 321.68 0 0 1 136.06 70.11"/>
+          <path d="M 0 -100 A 354.93 321.68 0 0 1 -141.72 130.05"/>
+          <path d="M 0 -100 L 0 100"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#knowisp-sym-color)">
+      <path fill="#8053ED" d="M 0 -100 A 354.93 321.68 0 0 1 -150 -335.47 L -150 -135.47 A 354.93 321.68 0 0 0 0 100 Z"/>
+      <path fill="#2CB9BF" d="M 0 -100 A 354.93 321.68 0 0 1 150 -335.47 L 150 -135.47 A 354.93 321.68 0 0 0 0 100 Z"/>
+      <path fill="#3262F6" d="M 0 -100 A 354.93 321.68 0 0 1 -300 -100 L -300 100 A 354.93 321.68 0 0 0 0 100 Z"/>
+      <path fill="#3262F6" d="M 0 -100 A 354.93 321.68 0 0 1 300 -100 L 300 100 A 354.93 321.68 0 0 0 0 100 Z"/>
+      <path fill="#2CB9BF" d="M 0 -100 A 354.93 321.68 0 0 1 -150 135.47 L -150 335.47 A 354.93 321.68 0 0 0 0 100 Z"/>
+      <path fill="#8053ED" d="M 0 -100 A 354.93 321.68 0 0 1 150 135.47 L 150 335.47 A 354.93 321.68 0 0 0 0 100 Z"/>
+    </g>
+  </g>
+</svg>

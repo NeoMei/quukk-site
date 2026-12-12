@@ -20,6 +20,10 @@
   ],
   "partner_supported": true,
   "url": "https://knowisp.quukk.com/",
+  "brand_pages": {
+    "zh": "https://www.quukk.com/brands/knowisp/",
+    "en": "https://www.quukk.com/en/brands/knowisp/"
+  },
   "detail_page": "https://www.quukk.com/products/knowisp.html",
   "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [

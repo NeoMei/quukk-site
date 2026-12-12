@@ -22,6 +22,7 @@
 - 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
 
 - **官方产品入口**: https://biddinginfo.quukk.com/
+- **品牌与标志规范**: https://biddinginfo.quukk.com/brand/
 - **运行形态**: Web
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **返回全系产品列表**: https://www.quukk.com/products/

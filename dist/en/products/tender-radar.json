@@ -21,6 +21,10 @@
   ],
   "partner_supported": true,
   "url": "https://tender.quukk.com/",
+  "brand_pages": {
+    "zh": "https://tender.quukk.com/brand/",
+    "en": "https://tender.quukk.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/tender-radar.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

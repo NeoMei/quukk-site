@@ -21,6 +21,10 @@
   ],
   "partner_supported": true,
   "url": "https://biddinginfo.quukk.com/",
+  "brand_pages": {
+    "zh": "https://biddinginfo.quukk.com/brand/",
+    "en": "https://biddinginfo.quukk.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/biddinginfo.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

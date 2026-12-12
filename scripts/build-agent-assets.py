@@ -873,6 +873,15 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
             f'data-image-title="{escape(preview_title)}">{escape(preview_label)}</button>'
         )
 
+    brand_href = (product.get("brand_pages") or {}).get("en" if is_english else "zh")
+    brand_label = "Brand & mark" if is_english else "品牌与标志"
+    brand_quiet_link = (
+        f'<a class="catalog-link-quiet" href="{escape(brand_href)}" '
+        f'target="_blank" rel="noopener noreferrer">{escape(brand_label)} ↗</a>'
+        if brand_href
+        else ""
+    )
+
     return f'''        <article id="prod-{escape(product['id'])}" class="catalog-card" data-product-card data-category="{escape(product['category'])}" data-partner="{'true' if partner_ok else 'false'}" data-search="{escape(search_blob)}">
           <div class="catalog-card-head">
             <div class="catalog-identity">
@@ -903,6 +912,7 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
               {partner_button}
               <div class="catalog-quiet-links">
                 {preview_button}
+                {brand_quiet_link}
                 <a class="catalog-link-quiet" href="{detail_href}">{escape(spec_label)} →</a>
               </div>
             </div>

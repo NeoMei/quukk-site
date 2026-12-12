@@ -22,6 +22,7 @@ Real estate, land and asset valuation firms, cost engineering and audit agencies
 - 标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。
 
 - **Official product URL**: https://tender.quukk.com/
+- **Brand & mark guide**: https://tender.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/

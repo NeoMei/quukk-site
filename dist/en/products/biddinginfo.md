@@ -22,6 +22,7 @@ B2B and government sales teams, IT/engineering/service contractors, business dev
 - 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
 
 - **Official product URL**: https://biddinginfo.quukk.com/
+- **Brand & mark guide**: https://biddinginfo.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/
