@@ -913,7 +913,7 @@ def catalog_faqs(is_english: bool) -> list[tuple[str, str]]:
     return [
         (
             "quukk 旗下目前有哪些产品？分别适合什么业务需求？",
-            "quukk 当前提供 10 款在线产品与平台，分为三层：5 款重点 AI 应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机知识库、璇玑 XuanGene 多智能体流程、灵犀 Knowisp 文档溯源问答、虾说 AgentBB 多角色圆桌）、2 款招投标数据应用（估界 Tender Radar 与标讯雷达 BiddingInfo），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与 APIRouter）。",
+            "quukk 当前提供 10 款在线产品与平台，分为三层：5 款重点 AI 应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机知识库、璇玑 XuanGene 多智能体流程、灵犀 Knowisp 文档溯源问答、虾说 AgentBB 多角色圆桌）、2 款招投标数据应用（估界 Tender Radar 与标讯雷达 BiddingInfo），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。",
         ),
         (
             "「估界」与「标讯雷达」两款招投标产品有什么区别？经销商该如何推荐？",
@@ -1070,7 +1070,7 @@ def catalog_jsonld(data: dict[str, Any], language: str) -> dict[str, Any]:
                 "description": (
                     "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, XuanGene workflows, Knowisp cited Q&A, AgentBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
                     if is_english
-                    else "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/APIRouter 网关。"
+                    else "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/百源网关。"
                 ),
                 "inLanguage": "en" if is_english else "zh-CN",
                 "dateModified": latest,
@@ -1348,12 +1348,12 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
     zh_title = "quukk 产品列表与推广目录｜AI 办公智能体、企业知识库、招投标商机雷达与大模型网关"
     zh_desc = (
         "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、"
-        "璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/APIRouter 网关。"
+        "璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/百源网关。"
     )
     zh_keywords = (
         "quukk产品列表,quukk推广目录,AI办公智能体,本地AI编程工具,企业AI知识库,多智能体工作流,文档问答知识库,多智能体圆桌,"
         "全国招投标信息查询,评估行业招投标商机雷达,大模型API网关,AI软件分销合伙人,犇马 SuperWagie,天枢 AgentWiki,"
-        "璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,APIRouter"
+        "璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,百源 APIRouter"
     )
     return f'''<!doctype html>
 <html lang="zh-CN">
@@ -1443,7 +1443,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
           </div>
           <div>
             <dt><a href="#section-support">03 · 支撑底座（{len(support)} 款）</a></dt>
-            <dd>归一 UniHub · 万流 LLMRouter · APIRouter</dd>
+            <dd>归一 UniHub · 万流 LLMRouter · 百源 APIRouter</dd>
           </div>
         </dl>
         <p class="catalog-board-note"><strong>当前已有 {partner_count} 项接入归一合伙人推广体系：</strong>新用户在首次注册任一已接入产品时通过你的推广链接、二维码或邀请码完成绑定，后续在全生态已接入产品及共享钱包中均自动持续归因。</p>

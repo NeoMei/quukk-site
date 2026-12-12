@@ -840,11 +840,13 @@
       "id": "apirouter",
       "category": "support",
       "name": {
-        "zh-CN": "APIRouter",
+        "zh-CN": "百源 APIRouter",
         "en": "APIRouter"
       },
       "aliases": [
+        "百源",
         "APIRouter",
+        "百源 APIRouter",
         "APIRouter 数据接口网关"
       ],
       "url": "https://apirouter.quukk.com/",
@@ -911,6 +913,12 @@
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#apirouter",
+          "note_zh": "官网支撑平台介绍。",
+          "note_en": "Official homepage support platform introduction."
+        },
         {
           "kind": "public_site_copy",
           "url": "https://www.quukk.com/products/",
