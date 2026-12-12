@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "id": "tender-radar",
+  "category": "industry",
+  "name": "Tender Radar",
+  "aliases": [
+    "估界",
+    "估界·招投标商机助手",
+    "估界·招投标商机雷达",
+    "Tender Radar"
+  ],
+  "role": "Appraisal industry tender radar · Vertical intelligence",
+  "tagline": "Nationwide bidding radar, award intelligence and company profiling purpose-built for appraisal, valuation and audit firms.",
+  "description": "A national tender monitoring, award intelligence and company profiling system for appraisal, valuation and consulting firms.",
+  "audience": "Real estate, land and asset valuation firms, cost engineering and audit agencies, consulting partners and bidding teams",
+  "highlights": [
+    "Appraisal-specific noise filtering: domain presets isolate genuine valuation and audit tenders across China",
+    "End-to-end bid & award tracking: inspect notices, budgets, bid files, award outcomes and structured details",
+    "Buyer & peer firm profiling: analyze client procurement habits, competitor win records and partner networks"
+  ],
+  "partner_supported": true,
+  "url": "https://tender.quukk.com/",
+  "detail_page": "https://www.quukk.com/en/products/tender-radar.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
+  "capabilities": [
+    {
+      "id": "appraisal-tender-monitoring",
+      "name": "Appraisal tender monitoring",
+      "status": "public_description"
+    },
+    {
+      "id": "buyer-competitor-profiling",
+      "name": "Buyer and competitor profiling",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-12",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/products/",
+      "note_zh": "quukk 全系产品目录公开介绍。",
+      "note_en": "Public product catalog description on quukk."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://tender.quukk.com/",
+      "note_zh": "估界产品正式站点入口。",
+      "note_en": "Official Tender Radar web application entry."
+    }
+  ]
+}

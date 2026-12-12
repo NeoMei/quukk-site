@@ -7,9 +7,19 @@
     "万流",
     "LLMRouter"
   ],
+  "role": "统一大模型 API 网关 · 路由与计量",
+  "tagline": "以单一标准接口汇聚多家主流大模型，集中完成智能路由、调用鉴权与精细化 Token 用量核算。",
   "description": "统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。",
+  "audience": "生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队",
+  "highlights": [
+    "多品牌模型单一入口：兼容标准 OpenAI 接口协议，统一覆盖对话推理、文本向量化、重排与多模态生成模型",
+    "与归一账本联动结算：支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥",
+    "通道治理与用量可观测：集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用"
+  ],
+  "partner_supported": false,
   "url": "https://llmrouter.quukk.com/",
   "detail_page": "https://www.quukk.com/products/llmrouter.html",
+  "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
     {
       "id": "model-routing",
@@ -28,12 +38,13 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#llmrouter",
-      "note_zh": "官网支撑平台介绍。"
+      "note_zh": "官网支撑平台介绍。",
+      "note_en": "Official homepage support platform introduction."
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "id": "biddinginfo",
+  "category": "industry",
+  "name": "BiddingInfo",
+  "aliases": [
+    "标讯雷达",
+    "标讯雷达·招投标情报台",
+    "通用招投标信息查询",
+    "BiddingInfo"
+  ],
+  "role": "Cross-industry tender intelligence · Market & competitor radar",
+  "tagline": "All-industry nationwide tender search, opportunity monitoring, buyer discovery and competitor intelligence platform.",
+  "description": "A nationwide cross-industry tender search, project lifecycle tracking and competitor analysis platform.",
+  "audience": "B2B and government sales teams, IT/engineering/service contractors, business development leads and channel teams",
+  "highlights": [
+    "Nationwide multi-dimensional search: filter tenders by region, budget, procurement type, dates and AI search",
+    "Full project timeline & attachments: track pre-notices, amendments and awards with original files",
+    "Buyer & competitor watchlists: monitor key accounts and rival win shares in a dedicated workspace"
+  ],
+  "partner_supported": true,
+  "url": "https://biddinginfo.quukk.com/",
+  "detail_page": "https://www.quukk.com/en/products/biddinginfo.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
+  "capabilities": [
+    {
+      "id": "national-tender-search",
+      "name": "Cross-industry tender and award search",
+      "status": "public_description"
+    },
+    {
+      "id": "project-lifecycle-tracking",
+      "name": "Project lifecycle and competitor tracking",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-12",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/products/",
+      "note_zh": "quukk 全系产品目录公开介绍。",
+      "note_en": "Public product catalog description on quukk."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://biddinginfo.quukk.com/",
+      "note_zh": "标讯雷达产品正式站点入口。",
+      "note_en": "Official BiddingInfo web application entry."
+    }
+  ]
+}

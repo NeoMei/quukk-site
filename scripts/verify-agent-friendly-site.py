@@ -187,6 +187,10 @@ def check_sitemap(source_by_id: dict[str, dict], errors: list[str]) -> None:
     locs = {node.text for node in root.findall("sm:url/sm:loc", ns) if node.text}
     if "https://www.quukk.com/sitemap.xml" not in (DIST / "robots.txt").read_text(encoding="utf-8"):
         fail("robots.txt must declare the canonical sitemap", errors)
+    for catalog_path in ("/products/", "/en/products/"):
+        expected_catalog = f"https://www.quukk.com{catalog_path}"
+        if expected_catalog not in locs:
+            fail(f"sitemap missing {expected_catalog}", errors)
     for product_id in source_by_id:
         for path_part in (f"/products/{product_id}.html", f"/en/products/{product_id}.html"):
             expected = f"https://www.quukk.com{path_part}"
@@ -203,8 +207,9 @@ def check_sitemap(source_by_id: dict[str, dict], errors: list[str]) -> None:
             fail(f"sitemap points at missing local page: {parsed.path}", errors)
 
 
-def check_homepages(errors: list[str]) -> None:
-    for filename in ("index.html", "en/index.html", "glossary.html", "en/glossary.html"):
+def check_homepages(source_by_id: dict[str, dict], errors: list[str]) -> None:
+    expected_count = len(source_by_id)
+    for filename in ("index.html", "en/index.html", "products/index.html", "en/products/index.html", "glossary.html", "en/glossary.html"):
         path = DIST / filename
         if not path.is_file():
             fail(f"missing page: dist/{filename}", errors)
@@ -216,14 +221,28 @@ def check_homepages(errors: list[str]) -> None:
             fail(f"dist/{filename} missing JSON-LD", errors)
         if 'href="/agent-manifest.json"' not in text or 'href="/llms.txt"' not in text:
             fail(f"dist/{filename} missing agent discovery links", errors)
+        if filename in ("products/index.html", "en/products/index.html"):
+            if len(re.findall(r"<h1\b", text, re.I)) != 1:
+                fail(f"dist/{filename} must contain exactly one h1", errors)
+            if "10%" in text:
+                fail(f"dist/{filename} must not expose raw commission percentages publicly", errors)
+            if "https://unihub.quukk.com/partner" not in text:
+                fail(f"dist/{filename} missing UniHub partner center link", errors)
+            for product in source_by_id.values():
+                if product["url"] not in text:
+                    fail(f"dist/{filename} missing official product URL {product['url']}", errors)
+        if filename == "index.html" and 'href="/products/"' not in text:
+            fail("dist/index.html missing link to /products/", errors)
+        if filename == "en/index.html" and 'href="/en/products/"' not in text:
+            fail("dist/en/index.html missing link to /en/products/", errors)
         scripts = re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', text, re.S)
         try:
             payload = json.loads(scripts[0])
             graph = payload.get("@graph", []) if isinstance(payload, dict) else []
-            if filename in ("index.html", "en/index.html"):
+            if filename in ("index.html", "en/index.html", "products/index.html", "en/products/index.html"):
                 software_count = sum(1 for node in graph if isinstance(node, dict) and node.get("@type") == "SoftwareApplication")
-                if software_count != 7:
-                    fail(f"dist/{filename} must expose 7 SoftwareApplication entities, found {software_count}", errors)
+                if software_count != expected_count:
+                    fail(f"dist/{filename} must expose {expected_count} SoftwareApplication entities, found {software_count}", errors)
                 if not any(isinstance(node, dict) and node.get("@type") == "BreadcrumbList" for node in graph):
                     fail(f"dist/{filename} missing BreadcrumbList JSON-LD", errors)
         except (IndexError, json.JSONDecodeError) as exc:
@@ -237,7 +256,7 @@ def main() -> int:
     check_discovery_files(errors)
     check_detail_pages(source_by_id, errors)
     check_sitemap(source_by_id, errors)
-    check_homepages(errors)
+    check_homepages(source_by_id, errors)
     if errors:
         print("agent-friendly site verification failed:")
         for error in errors:

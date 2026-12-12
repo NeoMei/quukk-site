@@ -2,25 +2,58 @@
   const storageKey = 'quukk-language';
   const language = document.documentElement.lang.startsWith('en') ? 'en' : 'zh';
   const path = window.location.pathname;
-  const englishPages = { '/': '/en/', '/index.html': '/en/', '/brand.html': '/en/brand.html' };
-  const chinesePages = { '/en/': '/', '/en/index.html': '/', '/en/brand.html': '/brand.html' };
+  const englishPages = {
+    '/': '/en/',
+    '/index.html': '/en/',
+    '/brand.html': '/en/brand.html',
+    '/glossary.html': '/en/glossary.html',
+    '/products': '/en/products/',
+    '/products/': '/en/products/',
+    '/products/index.html': '/en/products/'
+  };
+  const chinesePages = {
+    '/en/': '/',
+    '/en/index.html': '/',
+    '/en/brand.html': '/brand.html',
+    '/en/glossary.html': '/glossary.html',
+    '/en/products': '/products/',
+    '/en/products/': '/products/',
+    '/en/products/index.html': '/products/'
+  };
+
+  function resolveOppositePath(currentPath, targetLang) {
+    if (targetLang === 'en') {
+      if (englishPages[currentPath]) return englishPages[currentPath];
+      if (currentPath.startsWith('/products/') && currentPath.endsWith('.html')) {
+        return '/en' + currentPath;
+      }
+      return null;
+    }
+    if (chinesePages[currentPath]) return chinesePages[currentPath];
+    if (currentPath.startsWith('/en/products/') && currentPath.endsWith('.html')) {
+      return currentPath.slice(3);
+    }
+    return null;
+  }
+
   const currentURL = new URL(window.location.href);
   const requestedLanguage = currentURL.searchParams.get('lang');
   const explicitChoice = requestedLanguage === 'zh' || requestedLanguage === 'en';
 
   if (explicitChoice) {
     try { localStorage.setItem(storageKey, requestedLanguage); } catch { /* URL remains authoritative. */ }
-    const target = requestedLanguage === 'en' ? englishPages[path] : chinesePages[path];
-    if (target) {
+    const target = resolveOppositePath(path, requestedLanguage);
+    if (target && target !== path) {
       window.location.replace(target + window.location.search + window.location.hash);
       return;
     }
   }
 
-  // Explicit English URLs always work; returning to the default entry honors the saved choice.
+  // Explicit English URLs always work; returning to a Chinese entry honors the saved choice.
   try {
-    if (!explicitChoice && language === 'zh' && englishPages[path] && localStorage.getItem(storageKey) === 'en') {
-      window.location.replace(englishPages[path] + window.location.search + window.location.hash);
+    const autoEnglishTarget = resolveOppositePath(path, 'en');
+    if (!explicitChoice && language === 'zh' && autoEnglishTarget && localStorage.getItem(storageKey) === 'en') {
+      window.location.replace(autoEnglishTarget + window.location.search + window.location.hash);
       return;
     }
   } catch { /* Browsing and switching still work when storage is unavailable. */ }

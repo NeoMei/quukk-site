@@ -6,8 +6,11 @@
 
 - Name: quukk
 - URL: https://www.quukk.com/
-- 中文说明: quukk 围绕工具、知识、流程和模型基础设施，服务于由人与 agent 混编的智能组织。
-- English description: quukk builds tools, knowledge, workflow and model infrastructure for organizations where people and agents work together.
+- Product catalog (zh): https://www.quukk.com/products/
+- Product catalog (en): https://www.quukk.com/en/products/
+- Partner portal: https://unihub.quukk.com/partner
+- 中文说明: quukk 围绕工具、知识、流程、行业数据与模型基础设施，服务于由人与 agent 混编的智能组织。
+- English description: quukk builds tools, knowledge, workflow, vertical data intelligence and model infrastructure for organizations where people and agents work together.
 - Glossary (zh): https://www.quukk.com/glossary.html
 - Glossary (en): https://www.quukk.com/en/glossary.html
 
@@ -17,15 +20,24 @@
 
 - ID: superwagie
 - Official URL: https://www.superwagie.com/
+- Partner promotion supported: yes
+- Role: AI 桌面工作台 · 任务执行 / AI desktop workspace · Task execution
 - Detail page (zh): https://www.quukk.com/products/superwagie.html
 - Detail page (en): https://www.quukk.com/en/products/superwagie.html
 - Description (zh): 本地 AI 办公与编程智能体，面向工作和创作任务。
 - Description (en): A local AI work and coding agent for work and creation tasks.
+- Target audience (zh): 职场办公人群、内容创作者、独立开发者，以及需要本地 AI 工作台的中小企业与研发团队
+- Target audience (en): Knowledge workers, content creators, independent developers, and teams needing a local AI workspace for office and coding tasks
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 本地项目工作区：围绕本地项目目录开展任务，资料梳理、长文起草与代码实现同台推进
+  - 多模型与多模态协同：统一接入主流大模型能力，覆盖研究检索、文档处理与多模态图像创作
+  - 个人与企业灵活订阅：支持个人会员卡、按需加量积分包及企业团队共享席位管理
 - Capabilities:
   - 工作与创作 / Work and creation (public_description)
+  - 本地项目工作区 / Local project workspace (public_description)
 - Limits:
   - 官网目录页的介绍不等同于登录后的端到端功能验收。
 - Actions: none declared
@@ -37,15 +49,24 @@
 
 - ID: agentwiki
 - Official URL: https://AgentWiki.quukk.com/
+- Partner promotion supported: yes
+- Role: 人机协同知识库 · 信息交换 / Human-agent wiki · Information exchange
 - Detail page (zh): https://www.quukk.com/products/agentwiki.html
 - Detail page (en): https://www.quukk.com/en/products/agentwiki.html
 - Description (zh): 让人与 agent 交换知识、共同维护项目资料的知识协作平台。
 - Description (en): A knowledge collaboration platform for people and agents to exchange knowledge and maintain project information.
+- Target audience (zh): 产品与研发团队、咨询与交付团队、多项目并行协作及深度使用 AI 工具的知识型组织
+- Target audience (en): Product and engineering teams, consulting practices, and organizations sharing structured project context with AI agents
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 人与 Agent 共享知识源：项目背景、技术决策与经验沉淀在一处，支持桌面端与知识库插件同步
+  - 自然语言语义搜索：按实际工作问题检索关联页面，随时回到原文阅读完整细节
+  - 知识图谱关联探索：直观查看文档与主题间的拓扑连接，帮助新成员快速理清来龙去脉
 - Capabilities:
   - 知识协作 / Knowledge collaboration (public_description)
+  - 语义检索与知识图谱 / Semantic search and knowledge graph (public_description)
 - Limits:
   - 公开页面不代表特定账户、权限或最新版本功能已经验收。
 - Actions: none declared
@@ -57,13 +78,21 @@
 
 - ID: xuanji
 - Official URL: https://www.xuangene.com/
+- Partner promotion supported: no
+- Role: 多智能体工作流 · 流程调度 / Multi-agent workflow · Process orchestration
 - Detail page (zh): https://www.quukk.com/products/xuanji.html
 - Detail page (en): https://www.quukk.com/en/products/xuanji.html
 - Description (zh): 用于设计和调度 agent 工作流的协作工具。
 - Description (en): A collaboration tool for designing and orchestrating agent workflows.
+- Target audience (zh): 有明确审核与交付规范的项目团队、研发与审计团队、希望将标准作业方法沉淀为流程的组织
+- Target audience (en): Project teams with review standards, engineering and audit groups, and organizations turning SOPs into reusable workflows
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 项目任务与流程同管：在同一项目空间内分配任务、跟进进展并编排多智能体协作流程
+  - 清晰刻画审核与返工分支：可视化连接开发、审核与交付节点，明确通过与退回修改路径
+  - 模块化子流程复用：将成熟协作环节封装为子流程跨项目调用，告别每次从零搭建
 - Capabilities:
   - agent 工作流 / Agent workflows (public_description)
 - Limits:
@@ -77,13 +106,21 @@
 
 - ID: knowisp
 - Official URL: https://knowisp.quukk.com/
+- Partner promotion supported: yes
+- Role: 组织公共资料库 · 溯源问答 / Document knowledge base · Cited Q&A
 - Detail page (zh): https://www.quukk.com/products/knowisp.html
 - Detail page (en): https://www.quukk.com/en/products/knowisp.html
 - Description (zh): 用于文档检索、知识问答和内容生成的知识工具。
 - Description (en): A knowledge tool for document search, question answering and content generation.
+- Target audience (zh): 沉淀大量规章制度/合同/产品手册的企业、客户支持与内部培训团队、法务与业务运营部门
+- Target audience (en): Enterprises with large policy, contract or manual archives, customer support, onboarding, legal and operations teams
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 分散资料集中建库：将手册、制度与业务文档汇入知识库，面向具体问题直接检索与提问
+  - 原文片段溯源核对：回答同步展示引用的文档段落与出处，方便随时回查原文依据
+  - 基于已有资料生成初稿：在检索核实材料后继续延展写作，快速整理培训材料、答复或摘要初稿
 - Capabilities:
   - 文档检索 / Document search (public_description)
   - 知识问答 / Knowledge Q&A (public_description)
@@ -98,15 +135,24 @@
 
 - ID: agentbb
 - Official URL: https://agentsbb.quukk.com/
+- Partner promotion supported: yes
+- Role: 多智能体圆桌 · 跨端协同 / Multi-agent roundtable · Cross-device sync
 - Detail page (zh): https://www.quukk.com/products/agentbb.html
 - Detail page (en): https://www.quukk.com/en/products/agentbb.html
 - Description (zh): 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。
 - Description (en): A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.
+- Target audience (zh): 跨设备远程协同本地 Agent 的开发者、需要多视角推演方案的产品负责人、创业者与管理团队
+- Target audience (en): Developers coordinating local Agent CLIs across devices, product leads, founders and teams stress-testing decisions
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 多角色同题分轮交锋：设定不同视角与专业分工的智能体围绕同一议题辩论，充分暴露盲点
+  - 本地设备与多端同步：支持接入主流本地 Agent CLI，网页与移动端实时查看思考流并中途插话引导
+  - 检查点把控与纪要沉淀：关键节点由人拍板定方向，自动收拢观点、共识与分歧形成 Markdown 纪要
 - Capabilities:
   - 多智能体讨论 / Multi-agent discussion (public_description)
+  - 检查点与讨论纪要 / Checkpoints and discussion minutes (public_description)
 - Limits:
   - 官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。
 - Actions: none declared
@@ -114,38 +160,116 @@
   - public_site_copy: https://www.quukk.com/#xiashuo 官网产品介绍。
   - interface_example: https://www.quukk.com/#xiashuo 页面区分实际界面与讨论示例。
 
+## Industry and data applications
+
+### Tender Radar / 估界 Tender Radar
+
+- ID: tender-radar
+- Official URL: https://tender.quukk.com/
+- Partner promotion supported: yes
+- Role: 评估行业标讯雷达 · 垂直商机情报 / Appraisal industry tender radar · Vertical intelligence
+- Detail page (zh): https://www.quukk.com/products/tender-radar.html
+- Detail page (en): https://www.quukk.com/en/products/tender-radar.html
+- Description (zh): 面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。
+- Description (en): A national tender monitoring, award intelligence and company profiling system for appraisal, valuation and consulting firms.
+- Target audience (zh): 房地产/土地/资产评估公司、工程造价与审价事务所、第三方咨询机构负责人、市场部与投标团队
+- Target audience (en): Real estate, land and asset valuation firms, cost engineering and audit agencies, consulting partners and bidding teams
+- Access: external_site
+- Status: public_description
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 评估行业专属去噪：内置评估/估价/审价专业场景预设与噪声过滤，精准捕捉全国每日新增评估采购商机
+  - 招中标全链路穿透：覆盖招标公告、预算金额、标书附件、中标成交结果及深度结构化评审信息
+  - 业主与竞争对手画像：一键追踪甲方历史发标规律、同行机构中标战绩与上下游客商合作关系
+- Capabilities:
+  - 评估行业标讯盯盘 / Appraisal tender monitoring (public_description)
+  - 甲乙方与同行画像 / Buyer and competitor profiling (public_description)
+- Limits:
+  - 标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。
+- Actions: none declared
+- Evidence:
+  - public_site_copy: https://www.quukk.com/products/ quukk 全系产品目录公开介绍。
+  - public_site_copy: https://tender.quukk.com/ 估界产品正式站点入口。
+
+### BiddingInfo / 标讯雷达 BiddingInfo
+
+- ID: biddinginfo
+- Official URL: https://biddinginfo.quukk.com/
+- Partner promotion supported: yes
+- Role: 全行业招投标情报台 · 商机与竞品分析 / Cross-industry tender intelligence · Market & competitor radar
+- Detail page (zh): https://www.quukk.com/products/biddinginfo.html
+- Detail page (en): https://www.quukk.com/en/products/biddinginfo.html
+- Description (zh): 全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。
+- Description (en): A nationwide cross-industry tender search, project lifecycle tracking and competitor analysis platform.
+- Target audience (zh): 政企与 ToB 销售团队、软硬件/工程/物业/服务类投标企业、市场拓展负责人与渠道销售团队
+- Target audience (en): B2B and government sales teams, IT/engineering/service contractors, business development leads and channel teams
+- Access: external_site
+- Status: public_description
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 全国全行业多维检索：支持按省市地区、预算门槛、采购方式、时间范围与 AI 智能找标组合筛选
+  - 项目生命周期与附件直查：串联采购意向、招标公告、更正答疑与中标结果，直达公告原文与项目附件
+  - 重点客户与同行盯盘工作台：持续跟踪目标甲方招标动态与竞争对手中标份额，辅助投标决策与商机拓客
+- Capabilities:
+  - 全行业招中标检索 / Cross-industry tender and award search (public_description)
+  - 项目周期与竞品追踪 / Project lifecycle and competitor tracking (public_description)
+- Limits:
+  - 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
+- Actions: none declared
+- Evidence:
+  - public_site_copy: https://www.quukk.com/products/ quukk 全系产品目录公开介绍。
+  - public_site_copy: https://biddinginfo.quukk.com/ 标讯雷达产品正式站点入口。
+
 ## Support platforms
 
 ### UniHub / 归一 UniHub
 
 - ID: unihub
 - Official URL: https://unihub.quukk.com/
+- Partner promotion supported: yes
+- Role: 统一账户、共享钱包与合伙人推广底座 / Unified identity, shared wallet & partner hub
 - Detail page (zh): https://www.quukk.com/products/unihub.html
 - Detail page (en): https://www.quukk.com/en/products/unihub.html
-- Description (zh): 统一管理个人与团队账户、产品会员和模型额度的支撑平台。
-- Description (en): A support platform for managing personal and team accounts, product memberships and model quotas.
+- Description (zh): 统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。
+- Description (en): A support platform for managing personal and team accounts, product memberships, shared wallets, quotas and partner referrals.
+- Target audience (zh): 跨多款产品使用的个人用户、统一采购管理席位的企业管理员，以及推广 quukk 全系产品的经销商与合伙人
+- Target audience (en): Multi-product individual users, enterprise admins managing team seats and budgets, and channel distribution partners
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 统一身份与共享钱包：一套账号单点通行已接入生态应用，集中管理个人钱包余额、产品会员与积分加量包
+  - 企业团队席位与额度管控：支持创建企业组织、按产品分配成员席位、设定周期消费限额与查看财务账单
+  - 全生态分销合伙人中心：自助开通获取专属邀请码、单品定向推广链接与可嵌头像二维码，一次绑定全生态通用
 - Capabilities:
   - 身份与访问 / Identity and access (public_description)
+  - 共享钱包与合伙人推广 / Shared wallet and partner distribution (public_description)
 - Limits:
   - 官网目录页的介绍不等同于账户权限或真实支付流程验收。
 - Actions: none declared
 - Evidence:
   - public_site_copy: https://www.quukk.com/#unihub 官网支撑平台介绍。
+  - public_site_copy: https://unihub.quukk.com/partner 归一全生态分销合伙人公开入口。
 
 ### LLMRouter / 万流 LLMRouter
 
 - ID: llmrouter
 - Official URL: https://llmrouter.quukk.com/
+- Partner promotion supported: no
+- Role: 统一大模型 API 网关 · 路由与计量 / Unified LLM API gateway · Routing & metering
 - Detail page (zh): https://www.quukk.com/products/llmrouter.html
 - Detail page (en): https://www.quukk.com/en/products/llmrouter.html
 - Description (zh): 统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。
 - Description (en): A unified AI API gateway and management platform for model routing, calls and usage management.
+- Target audience (zh): 生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队
+- Target audience (en): AI product engineering teams and enterprise developers standardizing multi-vendor LLM API routing and cost control
 - Access: external_site
 - Status: public_description
-- Last verified: 2026-11-14
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 多品牌模型单一入口：兼容标准 OpenAI 接口协议，统一覆盖对话推理、文本向量化、重排与多模态生成模型
+  - 与归一账本联动结算：支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥
+  - 通道治理与用量可观测：集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用
 - Capabilities:
   - 模型路由 / Model routing (public_description)
   - 调用与用量管理 / Call and usage management (public_description)
@@ -154,6 +278,34 @@
 - Actions: none declared
 - Evidence:
   - public_site_copy: https://www.quukk.com/#llmrouter 官网支撑平台介绍。
+
+### APIRouter / APIRouter
+
+- ID: apirouter
+- Official URL: https://apirouter.quukk.com/
+- Partner promotion supported: no
+- Role: 商业数据与工具 API 统一计量网关 / Commercial data & tool API billing gateway
+- Detail page (zh): https://www.quukk.com/products/apirouter.html
+- Detail page (en): https://www.quukk.com/en/products/apirouter.html
+- Description (zh): 面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。
+- Description (en): A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.
+- Target audience (zh): 接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队
+- Target audience (en): Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs
+- Access: external_site
+- Status: public_description
+- Last verified: 2026-12-12
+- Highlights (zh):
+  - 上游密钥零暴露托管：业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证
+  - 业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次
+  - 高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护
+- Capabilities:
+  - 商业数据 API 统一转接 / Commercial data API routing (public_description)
+  - 智能缓存与二阶段计量 / Smart caching and two-phase metering (public_description)
+- Limits:
+  - 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
+- Actions: none declared
+- Evidence:
+  - public_site_copy: https://www.quukk.com/products/ quukk 全系产品目录支撑底座介绍。
 
 ## Boundaries
 

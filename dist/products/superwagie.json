@@ -7,13 +7,28 @@
     "犇马",
     "SuperWagie"
   ],
+  "role": "AI 桌面工作台 · 任务执行",
+  "tagline": "在本地工作区把资料检索、内容创作与代码开发推进到可交付成果。",
   "description": "本地 AI 办公与编程智能体，面向工作和创作任务。",
+  "audience": "职场办公人群、内容创作者、独立开发者，以及需要本地 AI 工作台的中小企业与研发团队",
+  "highlights": [
+    "本地项目工作区：围绕本地项目目录开展任务，资料梳理、长文起草与代码实现同台推进",
+    "多模型与多模态协同：统一接入主流大模型能力，覆盖研究检索、文档处理与多模态图像创作",
+    "个人与企业灵活订阅：支持个人会员卡、按需加量积分包及企业团队共享席位管理"
+  ],
+  "partner_supported": true,
   "url": "https://www.superwagie.com/",
   "detail_page": "https://www.quukk.com/products/superwagie.html",
+  "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
     {
       "id": "work-and-creation",
       "name": "工作与创作",
+      "status": "public_description"
+    },
+    {
+      "id": "local-project-workspace",
+      "name": "本地项目工作区",
       "status": "public_description"
     }
   ],
@@ -23,17 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "页面中的工作台图像标注为演示数据。"
+      "note_zh": "页面中的工作台图像标注为演示数据。",
+      "note_en": "Workbench screenshot on homepage is marked as demo data."
     }
   ]
 }

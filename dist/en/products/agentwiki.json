@@ -7,13 +7,28 @@
     "天枢",
     "AgentWiki"
   ],
+  "role": "Human-agent wiki · Information exchange",
+  "tagline": "A shared, traceable wiki where people and agents read, search and grow project knowledge together.",
   "description": "A knowledge collaboration platform for people and agents to exchange knowledge and maintain project information.",
+  "audience": "Product and engineering teams, consulting practices, and organizations sharing structured project context with AI agents",
+  "highlights": [
+    "Shared by people and agents: maintain project docs, decisions and context with local tool sync",
+    "Natural-language semantic search: search by meaning and trace straight back to full source pages",
+    "Knowledge graph exploration: visualize links across topics so new team members ramp up quickly"
+  ],
+  "partner_supported": true,
   "url": "https://AgentWiki.quukk.com/",
   "detail_page": "https://www.quukk.com/en/products/agentwiki.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "knowledge-collaboration",
       "name": "Knowledge collaboration",
+      "status": "public_description"
+    },
+    {
+      "id": "knowledge-graph-search",
+      "name": "Semantic search and knowledge graph",
       "status": "public_description"
     }
   ],
@@ -23,17 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "页面中的阅读界面标注为界面示例。"
+      "note_zh": "页面中的阅读界面标注为界面示例。",
+      "note_en": "Reading interface on homepage is marked as an interface example."
     }
   ]
 }

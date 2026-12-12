@@ -1,25 +1,33 @@
 # quukk
 
-> quukk 围绕工具、知识、流程和模型基础设施，服务于由人与 agent 混编的智能组织。
+> quukk 围绕工具、知识、流程、行业数据与模型基础设施，服务于由人与 agent 混编的智能组织。
 
-## 机器可读入口
+## 产品总览与机器可读入口
 
+- [全系产品目录（中文）](https://www.quukk.com/products/): 全部产品的定位、适用客群、核心卖点、官网跳转与合伙人推广指引。
+- [All Products Catalog (English)](https://www.quukk.com/en/products/): Full product lineup, target audiences, key capabilities and direct links.
 - [agent-manifest.json](https://www.quukk.com/agent-manifest.json): 产品、能力、限制、状态、来源和最后核验日期。
 - [完整文本导出 llms-full.txt](https://www.quukk.com/llms-full.txt): 方便模型读取的完整文本；它不是正式标准。
 - [术语表](https://www.quukk.com/glossary.html): Agentor 与 AgentOrg 的定义。
 
-## 应用平台
+## 重点推广应用（AI 生产力与协作）
 
-- [犇马 SuperWagie](https://www.superwagie.com/): 本地 AI 办公与编程智能体，面向工作和创作任务。 [产品页](https://www.quukk.com/products/superwagie.html) [Markdown](https://www.quukk.com/products/superwagie.md)
-- [天枢 AgentWiki](https://AgentWiki.quukk.com/): 让人与 agent 交换知识、共同维护项目资料的知识协作平台。 [产品页](https://www.quukk.com/products/agentwiki.html) [Markdown](https://www.quukk.com/products/agentwiki.md)
-- [璇玑 XuanGene](https://www.xuangene.com/): 用于设计和调度 agent 工作流的协作工具。 [产品页](https://www.quukk.com/products/xuanji.html) [Markdown](https://www.quukk.com/products/xuanji.md)
-- [灵犀 Knowisp](https://knowisp.quukk.com/): 用于文档检索、知识问答和内容生成的知识工具。 [产品页](https://www.quukk.com/products/knowisp.html) [Markdown](https://www.quukk.com/products/knowisp.md)
-- [虾说 AgentBB](https://agentsbb.quukk.com/): 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。 [产品页](https://www.quukk.com/products/agentbb.html) [Markdown](https://www.quukk.com/products/agentbb.md)
+- [犇马 SuperWagie](https://www.superwagie.com/)（支持合伙人推广）: 本地 AI 办公与编程智能体，面向工作和创作任务。 适用客群：职场办公人群、内容创作者、独立开发者，以及需要本地 AI 工作台的中小企业与研发团队。 [产品页](https://www.quukk.com/products/superwagie.html) [Markdown](https://www.quukk.com/products/superwagie.md)
+- [天枢 AgentWiki](https://AgentWiki.quukk.com/)（支持合伙人推广）: 让人与 agent 交换知识、共同维护项目资料的知识协作平台。 适用客群：产品与研发团队、咨询与交付团队、多项目并行协作及深度使用 AI 工具的知识型组织。 [产品页](https://www.quukk.com/products/agentwiki.html) [Markdown](https://www.quukk.com/products/agentwiki.md)
+- [璇玑 XuanGene](https://www.xuangene.com/): 用于设计和调度 agent 工作流的协作工具。 适用客群：有明确审核与交付规范的项目团队、研发与审计团队、希望将标准作业方法沉淀为流程的组织。 [产品页](https://www.quukk.com/products/xuanji.html) [Markdown](https://www.quukk.com/products/xuanji.md)
+- [灵犀 Knowisp](https://knowisp.quukk.com/)（支持合伙人推广）: 用于文档检索、知识问答和内容生成的知识工具。 适用客群：沉淀大量规章制度/合同/产品手册的企业、客户支持与内部培训团队、法务与业务运营部门。 [产品页](https://www.quukk.com/products/knowisp.html) [Markdown](https://www.quukk.com/products/knowisp.md)
+- [虾说 AgentBB](https://agentsbb.quukk.com/)（支持合伙人推广）: 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。 适用客群：跨设备远程协同本地 Agent 的开发者、需要多视角推演方案的产品负责人、创业者与管理团队。 [产品页](https://www.quukk.com/products/agentbb.html) [Markdown](https://www.quukk.com/products/agentbb.md)
+
+## 行业与数据应用
+
+- [估界 Tender Radar](https://tender.quukk.com/)（支持合伙人推广）: 面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。 适用客群：房地产/土地/资产评估公司、工程造价与审价事务所、第三方咨询机构负责人、市场部与投标团队。 [产品页](https://www.quukk.com/products/tender-radar.html) [Markdown](https://www.quukk.com/products/tender-radar.md)
+- [标讯雷达 BiddingInfo](https://biddinginfo.quukk.com/)（支持合伙人推广）: 全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。 适用客群：政企与 ToB 销售团队、软硬件/工程/物业/服务类投标企业、市场拓展负责人与渠道销售团队。 [产品页](https://www.quukk.com/products/biddinginfo.html) [Markdown](https://www.quukk.com/products/biddinginfo.md)
 
 ## 支撑平台
 
-- [归一 UniHub](https://unihub.quukk.com/): 统一管理个人与团队账户、产品会员和模型额度的支撑平台。 [产品页](https://www.quukk.com/products/unihub.html) [Markdown](https://www.quukk.com/products/unihub.md)
-- [万流 LLMRouter](https://llmrouter.quukk.com/): 统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。 [产品页](https://www.quukk.com/products/llmrouter.html) [Markdown](https://www.quukk.com/products/llmrouter.md)
+- [归一 UniHub](https://unihub.quukk.com/)（支持合伙人推广）: 统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。 适用客群：跨多款产品使用的个人用户、统一采购管理席位的企业管理员，以及推广 quukk 全系产品的经销商与合伙人。 [产品页](https://www.quukk.com/products/unihub.html) [Markdown](https://www.quukk.com/products/unihub.md)
+- [万流 LLMRouter](https://llmrouter.quukk.com/): 统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。 适用客群：生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队。 [产品页](https://www.quukk.com/products/llmrouter.html) [Markdown](https://www.quukk.com/products/llmrouter.md)
+- [APIRouter](https://apirouter.quukk.com/): 面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。 适用客群：接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队。 [产品页](https://www.quukk.com/products/apirouter.html) [Markdown](https://www.quukk.com/products/apirouter.md)
 
 ## 内容边界
 

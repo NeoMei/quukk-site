@@ -6,15 +6,31 @@
   "aliases": [
     "虾说",
     "AgentBB",
+    "AgentsBB",
     "ClawMessenger"
   ],
+  "role": "多智能体圆桌 · 跨端协同",
+  "tagline": "组织多角色智能体按轮次深度交锋，连接本地设备 Agent 多端同步并提炼结构化纪要。",
   "description": "支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。",
+  "audience": "跨设备远程协同本地 Agent 的开发者、需要多视角推演方案的产品负责人、创业者与管理团队",
+  "highlights": [
+    "多角色同题分轮交锋：设定不同视角与专业分工的智能体围绕同一议题辩论，充分暴露盲点",
+    "本地设备与多端同步：支持接入主流本地 Agent CLI，网页与移动端实时查看思考流并中途插话引导",
+    "检查点把控与纪要沉淀：关键节点由人拍板定方向，自动收拢观点、共识与分歧形成 Markdown 纪要"
+  ],
+  "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
   "detail_page": "https://www.quukk.com/products/agentbb.html",
+  "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
     {
       "id": "multi-agent-discussion",
       "name": "多智能体讨论",
+      "status": "public_description"
+    },
+    {
+      "id": "discussion-checkpoints",
+      "name": "检查点与讨论纪要",
       "status": "public_description"
     }
   ],
@@ -24,17 +40,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "页面区分实际界面与讨论示例。"
+      "note_zh": "页面区分实际界面与讨论示例。",
+      "note_en": "Homepage distinguishes actual UI from discussion examples."
     }
   ]
 }
