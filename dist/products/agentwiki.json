@@ -7,6 +7,7 @@
     "天枢",
     "AgentWiki"
   ],
+  "operating_system": "Web",
   "role": "人机协同知识库 · 信息交换",
   "tagline": "让人与智能体读写同一份可追溯知识库，项目经验与上下文持续沉淀。",
   "description": "让人与 agent 交换知识、共同维护项目资料的知识协作平台。",

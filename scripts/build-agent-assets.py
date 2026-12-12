@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate deterministic product catalog and agent discovery assets from data/agent-products.json."""
+"""Generate deterministic product catalog, SEO metadata, and agent discovery assets from data/agent-products.json."""
 from __future__ import annotations
 
 import json
@@ -19,6 +19,15 @@ ET.register_namespace("xhtml", XHTML_NS)
 
 VALID_CATEGORIES = ("application", "industry", "support")
 
+PREVIEW_DIMENSIONS: dict[str, tuple[int, int, str]] = {
+    "/assets/products/superwagie-workbench.jpg": (1440, 900, "image/jpeg"),
+    "/assets/products/agentwiki-reading.png": (3380, 1866, "image/png"),
+    "/assets/products/xuanji-workflow.jpg": (1440, 865, "image/jpeg"),
+    "/assets/products/lingxi-knowledge-demo.jpg": (1280, 860, "image/jpeg"),
+    "/assets/products/xiashuo-live.jpg": (1800, 1003, "image/jpeg"),
+    "/assets/quukk-warm-sculpture.jpg": (1254, 1254, "image/jpeg"),
+}
+
 
 def load_source() -> dict[str, Any]:
     data = json.loads(SOURCE.read_text(encoding="utf-8"))
@@ -29,6 +38,7 @@ def load_source() -> dict[str, Any]:
     ids: set[str] = set()
     required = {
         "id", "category", "name_zh", "name_en", "url", "display_domain",
+        "operating_system", "seo_headline_zh", "seo_headline_en",
         "partner_supported", "logo_kind", "logo_src", "role_zh", "role_en",
         "tagline_zh", "tagline_en", "audience_zh", "audience_en",
         "highlights_zh", "highlights_en", "description_zh", "description_en",
@@ -62,8 +72,88 @@ def app_category_schema(category: str) -> str:
     if category == "application":
         return "AI application"
     if category == "industry":
-        return "Business intelligence application"
-    return "AI infrastructure"
+        return "BusinessApplication"
+    return "DeveloperApplication"
+
+
+def category_label(category: str, is_english: bool) -> str:
+    if category == "application":
+        return "Featured AI App" if is_english else "重点 AI 应用"
+    if category == "industry":
+        return "Industry & Data App" if is_english else "行业与数据应用"
+    return "Core Infrastructure" if is_english else "支撑底座"
+
+
+def resolve_og_image(product: dict[str, Any] | None, is_english: bool) -> dict[str, Any]:
+    rel = (product.get("preview_image") if product else None) or "/assets/quukk-warm-sculpture.jpg"
+    width, height, mime = PREVIEW_DIMENSIONS.get(rel, (1254, 1254, "image/jpeg"))
+    if product and product.get("preview_image"):
+        name = product["name_en"] if is_english else product["name_zh"]
+        alt = f"{name} product interface preview" if is_english else f"{name} 产品界面预览"
+    else:
+        alt = "quukk Q brand mark" if is_english else "quukk Q 品牌图形"
+    return {
+        "url": f"https://www.quukk.com{rel}",
+        "width": width,
+        "height": height,
+        "mime": mime,
+        "alt": alt,
+    }
+
+
+def base_org_and_site_graph(latest: str) -> list[dict[str, Any]]:
+    return [
+        {
+            "@type": "Organization",
+            "@id": "https://www.quukk.com/#organization",
+            "name": "quukk",
+            "url": "https://www.quukk.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.quukk.com/assets/brand/quukk-symbol-warm.svg",
+                "width": 224,
+                "height": 224,
+            },
+            "email": "quukk2026@agent.qq.com",
+            "dateModified": latest,
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://www.quukk.com/#website",
+            "name": "quukk",
+            "url": "https://www.quukk.com/",
+            "inLanguage": ["zh-CN", "en"],
+            "publisher": {"@id": "https://www.quukk.com/#organization"},
+            "dateModified": latest,
+        },
+    ]
+
+
+def software_entity(product: dict[str, Any], language: str, website_id: str = "https://www.quukk.com/#website") -> dict[str, Any]:
+    is_english = language == "en"
+    page = detail_url(product, language)
+    og_img = resolve_og_image(product, is_english)
+    return {
+        "@type": "SoftwareApplication",
+        "@id": f"{page}#software",
+        "name": product["name_en"] if is_english else product["name_zh"],
+        "alternateName": product.get("aliases", []),
+        "description": product["tagline_en"] if is_english else product["tagline_zh"],
+        "url": page,
+        "sameAs": product["url"],
+        "applicationCategory": app_category_schema(product["category"]),
+        "operatingSystem": product["operating_system"],
+        "inLanguage": ["zh-CN", "en"],
+        "image": og_img["url"],
+        "audience": {
+            "@type": "BusinessAudience",
+            "audienceType": product["audience_en"] if is_english else product["audience_zh"],
+        },
+        "featureList": [item["name_en"] if is_english else item["name_zh"] for item in product["capabilities"]],
+        "publisher": {"@id": "https://www.quukk.com/#organization"},
+        "dateModified": product["last_verified"],
+        "isPartOf": {"@id": website_id},
+    }
 
 
 def split_highlight(item: str) -> tuple[str, str]:
@@ -86,6 +176,7 @@ def manifest(data: dict[str, Any]) -> dict[str, Any]:
                 "aliases": product.get("aliases", []),
                 "url": product["url"],
                 "display_domain": product["display_domain"],
+                "operating_system": product["operating_system"],
                 "partner_supported": bool(product["partner_supported"]),
                 "role": {"zh-CN": product["role_zh"], "en": product["role_en"]},
                 "tagline": {"zh-CN": product["tagline_zh"], "en": product["tagline_en"]},
@@ -216,6 +307,7 @@ def full_llms(data: dict[str, Any]) -> str:
                     "",
                     f"- ID: {product['id']}",
                     f"- Official URL: {product['url']}",
+                    f"- Operating system: {product['operating_system']}",
                     f"- Partner promotion supported: {'yes' if product['partner_supported'] else 'no'}",
                     f"- Role: {product['role_zh']} / {product['role_en']}",
                     f"- Detail page (zh): https://www.quukk.com/products/{product['id']}.html",
@@ -265,6 +357,7 @@ def product_json(product: dict[str, Any], language: str) -> dict[str, Any]:
         "category": product["category"],
         "name": product["name_en"] if is_english else product["name_zh"],
         "aliases": product.get("aliases", []),
+        "operating_system": product["operating_system"],
         "role": product["role_en"] if is_english else product["role_zh"],
         "tagline": product["tagline_en"] if is_english else product["tagline_zh"],
         "description": product["description_en"] if is_english else product["description_zh"],
@@ -316,6 +409,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             "capabilities": "Capabilities",
             "limits": "Limits",
             "access": "Access",
+            "os": "Platform",
             "partner": "Partner promotion",
             "partner_val": "Supported via UniHub Partner Center (https://unihub.quukk.com/partner)" if product["partner_supported"] else "Direct product access",
             "status": "Evidence status",
@@ -332,6 +426,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             "capabilities": "能力",
             "limits": "边界",
             "access": "访问方式",
+            "os": "运行形态",
             "partner": "合伙人推广支持",
             "partner_val": "已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）" if product["partner_supported"] else "产品官网直达",
             "status": "证据状态",
@@ -364,6 +459,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             limits,
             "",
             f"- **{labels['official']}**: {product['url']}",
+            f"- **{labels['os']}**: {product['operating_system']}",
             f"- **{labels['partner']}**: {labels['partner_val']}",
             f"- **{labels['catalog']}**: {catalog_url(language)}",
             f"- **{labels['access']}**: {product.get('access', 'external_site')}",
@@ -381,27 +477,62 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
     )
 
 
+def product_seo_meta(product: dict[str, Any], language: str) -> tuple[str, str, str]:
+    is_english = language == "en"
+    if is_english:
+        title = f"{product['name_en']} — {product['seo_headline_en']} | quukk Products"
+        desc = f"{product['tagline_en']} Built for {product['audience_en']}. Official access: {product['display_domain']}."
+        kw_parts = [
+            product["name_en"],
+            *product.get("aliases", []),
+            product["role_en"],
+            *[c["name_en"] for c in product["capabilities"]],
+            "quukk",
+        ]
+    else:
+        title = f"{product['name_zh']} — {product['seo_headline_zh']}｜quukk 产品目录"
+        desc = f"{product['tagline_zh']}适用客群：{product['audience_zh']}。官方入口：{product['display_domain']}。"
+        kw_parts = [
+            product["name_zh"],
+            *product.get("aliases", []),
+            product["role_zh"].replace(" · ", ","),
+            *[c["name_zh"] for c in product["capabilities"]],
+            "quukk",
+            "quukk产品列表",
+        ]
+    seen: set[str] = set()
+    dedup_kw: list[str] = []
+    for k in kw_parts:
+        for sub in k.split(","):
+            clean = sub.strip()
+            if clean and clean.lower() not in seen:
+                seen.add(clean.lower())
+                dedup_kw.append(clean)
+    return title, desc, ",".join(dedup_kw)
+
+
 def product_jsonld(product: dict[str, Any], language: str) -> dict[str, Any]:
     is_english = language == "en"
     page = detail_url(product, language)
     name = product["name_en"] if is_english else product["name_zh"]
-    description = product["description_en"] if is_english else product["description_zh"]
+    title, seo_desc, _ = product_seo_meta(product, language)
     return {
         "@context": "https://schema.org",
         "@graph": [
+            *base_org_and_site_graph(product["last_verified"]),
             {
-                "@type": "SoftwareApplication",
-                "@id": f"{page}#software",
-                "name": name,
-                "alternateName": product.get("aliases", []),
-                "description": description,
+                "@type": "WebPage",
+                "@id": f"{page}#webpage",
                 "url": page,
-                "sameAs": product["url"],
-                "applicationCategory": app_category_schema(product["category"]),
-                "featureList": [item["name_en"] if is_english else item["name_zh"] for item in product["capabilities"]],
+                "name": title,
+                "description": seo_desc,
+                "inLanguage": "en" if is_english else "zh-CN",
                 "dateModified": product["last_verified"],
                 "isPartOf": {"@id": "https://www.quukk.com/#website"},
+                "mainEntity": {"@id": f"{page}#software"},
+                "breadcrumb": {"@id": f"{page}#breadcrumb"},
             },
+            software_entity(product, language),
             {
                 "@type": "BreadcrumbList",
                 "@id": f"{page}#breadcrumb",
@@ -415,12 +546,16 @@ def product_jsonld(product: dict[str, Any], language: str) -> dict[str, Any]:
     }
 
 
-def product_html(product: dict[str, Any], language: str) -> str:
+def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], language: str) -> str:
     is_english = language == "en"
     page = detail_url(product, language)
     name = product["name_en"] if is_english else product["name_zh"]
+    tagline = product["tagline_en"] if is_english else product["tagline_zh"]
     description = product["description_en"] if is_english else product["description_zh"]
     audience = product["audience_en"] if is_english else product["audience_zh"]
+    title, seo_desc, seo_keywords = product_seo_meta(product, language)
+    og_img = resolve_og_image(product, is_english)
+
     highlights = "".join(
         f"<li>{escape(item)}</li>"
         for item in (product["highlights_en"] if is_english else product["highlights_zh"])
@@ -436,86 +571,152 @@ def product_html(product: dict[str, Any], language: str) -> str:
         + "</li>"
         for item in product["evidence"]
     )
+
+    # Related internal links (same category peers + UniHub hub if not already self)
+    related_candidates = [p for p in all_products if p["id"] != product["id"] and p["category"] == product["category"]]
+    if product["id"] != "unihub" and not any(p["id"] == "unihub" for p in related_candidates):
+        unihub_prod = next((p for p in all_products if p["id"] == "unihub"), None)
+        if unihub_prod:
+            related_candidates.append(unihub_prod)
+    for fallback_p in all_products:
+        if len(related_candidates) >= 4:
+            break
+        if fallback_p["id"] != product["id"] and all(r["id"] != fallback_p["id"] for r in related_candidates):
+            related_candidates.append(fallback_p)
+
+    related_prefix = "/en/products/" if is_english else "/products/"
+    related_html = "".join(
+        f'<li><a href="{related_prefix}{escape(rp["id"])}.html"><strong>{escape(rp["name_en"] if is_english else rp["name_zh"])}</strong></a>'
+        f' — {escape(rp["role_en"] if is_english else rp["role_zh"])}</li>'
+        for rp in related_candidates[:5]
+    )
+
     if is_english:
-        title = f"{name} | quukk product details"
         labels = {
             "home": "quukk home",
             "catalog": "All products",
             "other": "中文",
+            "open_cta": f"Visit {name}",
+            "partner_cta": "UniHub Partner Center",
             "audience": "Target audience",
             "highlights": "Key selling points",
             "capabilities": "Capabilities",
             "limits": "Limits",
             "access": "Access",
+            "os": "Platform",
             "partner": "Partner promotion",
             "partner_yes": "Supported — generate referral links in UniHub Partner Center",
             "partner_no": "Direct product access",
             "status": "Evidence status",
             "verified": "Last verified",
             "evidence": "Evidence",
-            "official": "Open official product",
+            "official": "Official product URL",
             "actions": "Public actions",
             "none": "None declared",
+            "related": "Related quukk products",
             "note": "This page records public descriptions and evidence boundaries; it is not a production acceptance report.",
         }
         other_page = detail_url(product, "zh")
         catalog_href = "/en/products/"
+        og_locale = "en_US"
+        og_alt_locale = "zh_CN"
     else:
-        title = f"{name}｜quukk 产品说明"
         labels = {
             "home": "quukk 首页",
             "catalog": "产品列表",
             "other": "EN",
+            "open_cta": f"打开 {name} 官网",
+            "partner_cta": "前往归一获取推广链接",
             "audience": "适用客群",
             "highlights": "核心卖点",
             "capabilities": "能力",
             "limits": "边界",
             "access": "访问方式",
+            "os": "运行形态",
             "partner": "合伙人推广支持",
             "partner_yes": "支持合伙人推广（可前往归一 UniHub 获取专属推广链接）",
             "partner_no": "产品官网直达",
             "status": "证据状态",
             "verified": "最后核验",
             "evidence": "证据",
-            "official": "打开官方产品入口",
+            "official": "官方产品入口",
             "actions": "公开动作",
             "none": "当前未声明公开动作",
+            "related": "相关产品与生态底座",
             "note": "本页记录公开介绍及证据边界，不是生产环境验收报告。",
         }
         other_page = detail_url(product, "en")
         catalog_href = "/products/"
+        og_locale = "zh_CN"
+        og_alt_locale = "en_US"
+
     jsonld = json.dumps(product_jsonld(product, language), ensure_ascii=False, indent=2)
     partner_dd = (
         f'<a href="https://unihub.quukk.com/partner" target="_blank" rel="noopener noreferrer">{escape(labels["partner_yes"])} ↗</a>'
         if product["partner_supported"]
         else escape(labels["partner_no"])
     )
+    partner_cta_btn = (
+        f'<a class="cta-secondary" href="https://unihub.quukk.com/partner" target="_blank" rel="noopener noreferrer">{escape(labels["partner_cta"])} ↗</a>'
+        if product["partner_supported"]
+        else f'<a class="cta-secondary" href="{catalog_href}">{escape(labels["catalog"])} →</a>'
+    )
+
     return f'''<!doctype html>
 <html lang="{'en' if is_english else 'zh-CN'}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF7F2">
   <title>{escape(title)}</title>
-  <meta name="description" content="{escape(description)}">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="{escape(seo_desc)}">
+  <meta name="keywords" content="{escape(seo_keywords)}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{page}">
   <link rel="alternate" hreflang="zh-CN" href="{detail_url(product, 'zh')}">
   <link rel="alternate" hreflang="en" href="{detail_url(product, 'en')}">
   <link rel="alternate" hreflang="x-default" href="{detail_url(product, 'zh')}">
   <link rel="alternate" type="text/markdown" href="{page[:-5]}.md">
   <link rel="alternate" type="application/json" href="{page[:-5]}.json">
-  <script src="/language.js"></script>
+  <link rel="alternate" type="text/plain" href="/llms.txt">
+  <link rel="describedby" type="application/json" href="/agent-manifest.json">
+  <script src="/language.js?v=20261212-seo"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="quukk">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{escape(title)}">
+  <meta property="og:description" content="{escape(seo_desc)}">
+  <meta property="og:url" content="{page}">
+  <meta property="og:locale" content="{og_locale}">
+  <meta property="og:locale:alternate" content="{og_alt_locale}">
+  <meta property="og:image" content="{escape(og_img['url'])}">
+  <meta property="og:image:type" content="{escape(og_img['mime'])}">
+  <meta property="og:image:width" content="{og_img['width']}">
+  <meta property="og:image:height" content="{og_img['height']}">
+  <meta property="og:image:alt" content="{escape(og_img['alt'])}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{escape(title)}">
+  <meta name="twitter:description" content="{escape(seo_desc)}">
+  <meta name="twitter:image" content="{escape(og_img['url'])}">
+  <meta name="twitter:image:alt" content="{escape(og_img['alt'])}">
   <script type="application/ld+json">{jsonld}</script>
   <style>
-    :root {{ color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; color: #382c24; background: #faf7f2; }}
-    body {{ max-width: 880px; margin: 0 auto; padding: 32px 22px 64px; line-height: 1.7; }}
+    :root {{ color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; color: #302a25; background: #faf7f2; }}
+    body {{ max-width: 880px; margin: 0 auto; padding: 32px 22px 64px; line-height: 1.75; }}
     a {{ color: #8b482e; }}
-    header {{ border-bottom: 1px solid #ddcdbd; margin-bottom: 36px; padding-bottom: 18px; }}
+    header {{ border-bottom: 1px solid #ddcdbd; margin-bottom: 36px; padding-bottom: 24px; }}
     nav {{ display: flex; flex-wrap: wrap; gap: 16px; font-size: .95rem; }}
-    h1 {{ font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.15; margin: 20px 0 12px; }}
+    .role-kicker {{ margin: 22px 0 6px; color: #8b482e; font-size: .88rem; font-weight: 600; letter-spacing: .03em; }}
+    h1 {{ font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.18; margin: 6px 0 12px; }}
     h2 {{ margin-top: 34px; font-size: 1.35rem; }}
-    .lede {{ font-size: 1.15rem; max-width: 68ch; }}
+    .lede {{ font-size: 1.12rem; max-width: 68ch; color: #4a3f37; margin: 0 0 8px; }}
+    .sub-desc {{ color: #6c5d51; margin: 0 0 20px; }}
+    .cta-row {{ display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }}
+    .cta-primary, .cta-secondary {{ display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 5px; text-decoration: none; font-weight: 600; font-size: .95rem; }}
+    .cta-primary {{ background: #aa603f; color: #fff; border: 1px solid #aa603f; }}
+    .cta-primary:hover {{ background: #8b482e; border-color: #8b482e; }}
+    .cta-secondary {{ background: #f3e9dd; color: #7d3e25; border: 1px solid #d7bca3; }}
+    .cta-secondary:hover {{ background: #eadbc9; }}
     .meta {{ background: #f1e7dc; border-radius: 8px; padding: 18px 20px; }}
     .meta dt {{ font-weight: 700; }}
     .meta dd {{ margin: 0 0 10px; }}
@@ -527,16 +728,23 @@ def product_html(product: dict[str, Any], language: str) -> str:
 <body>
   <header>
     <nav aria-label="{escape(labels['home'])}"><a href="{'/en/' if is_english else '/'}">{escape(labels['home'])}</a><a href="{catalog_href}">{escape(labels['catalog'])}</a><a href="{escape(other_page)}" data-language="{'zh' if is_english else 'en'}" lang="{'zh-CN' if is_english else 'en'}">{escape(labels['other'])}</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="/llms.txt">llms.txt</a></nav>
+    <p class="role-kicker">{escape(product['role_en'] if is_english else product['role_zh'])}</p>
     <h1>{escape(name)}</h1>
-    <p class="lede">{escape(description)}</p>
+    <p class="lede">{escape(tagline)}</p>
+    <p class="sub-desc">{escape(description)}</p>
+    <div class="cta-row">
+      <a class="cta-primary" href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(labels['open_cta'])} ↗</a>
+      {partner_cta_btn}
+    </div>
   </header>
   <main>
     <section aria-labelledby="audience-title"><h2 id="audience-title">{escape(labels['audience'])}</h2><p>{escape(audience)}</p></section>
     <section aria-labelledby="highlights-title"><h2 id="highlights-title">{escape(labels['highlights'])}</h2><ul>{highlights}</ul></section>
     <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">{escape(labels['capabilities'])}</h2><ul>{capabilities}</ul></section>
     <section aria-labelledby="limits-title"><h2 id="limits-title">{escape(labels['limits'])}</h2><ul>{limits}</ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['url'])}</a></dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['url'])}</a></dd><dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
     <section aria-labelledby="evidence-title"><h2 id="evidence-title">{escape(labels['evidence'])}</h2><ul>{evidence}</ul><p>{escape(labels['note'])}</p></section>
+    <section aria-labelledby="related-title"><h2 id="related-title">{escape(labels['related'])}</h2><ul>{related_html}</ul></section>
   </main>
   <footer><a href="{catalog_href}">{escape(labels['catalog'])}</a> · <a href="{page[:-5]}.md">Markdown</a> · <a href="{page[:-5]}.json">JSON</a> · <a href="/sitemap.xml">sitemap.xml</a></footer>
 </body>
@@ -545,12 +753,12 @@ def product_html(product: dict[str, Any], language: str) -> str:
 
 
 def render_product_logo(product: dict[str, Any], is_english: bool) -> str:
-    alt = ""
     if product["logo_kind"] == "mask":
         return '<span class="catalog-logo catalog-logo-wiki" aria-hidden="true"></span>'
+    alt = f"{product['name_en']} logo" if is_english else f"{product['name_zh']} 标志"
     return (
         f'<img class="catalog-logo" src="{escape(product["logo_src"])}" '
-        f'alt="{alt}" width="40" height="40" loading="lazy">'
+        f'alt="{escape(alt)}" width="42" height="42" loading="lazy">'
     )
 
 
@@ -682,30 +890,195 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
         </article>'''
 
 
+def catalog_faqs(is_english: bool) -> list[tuple[str, str]]:
+    if is_english:
+        return [
+            (
+                "What products are included in the quukk ecosystem?",
+                "quukk offers 10 live products across three layers: five core AI productivity and collaboration apps (SuperWagie, AgentWiki, XuanGene, Knowisp and AgentBB), two vertical tender intelligence apps (Tender Radar for appraisal firms and BiddingInfo for all-industry bidding), and three core infrastructure platforms (UniHub, LLMRouter and APIRouter).",
+            ),
+            (
+                "What is the difference between Tender Radar and BiddingInfo?",
+                "Tender Radar (tender.quukk.com) is tailored specifically for real estate, land, asset valuation and cost audit agencies with appraisal-specific noise filtering. BiddingInfo (biddinginfo.quukk.com) covers nationwide cross-industry government and enterprise tenders for B2B sales, IT, engineering and service contractors.",
+            ),
+            (
+                "How do distributors and referral partners promote quukk products?",
+                "Partners activate once in the UniHub Partner Center (unihub.quukk.com/partner) to receive an invitation code, universal ecosystem link, product-specific referral links and customizable QR cards. When a new user binds on first registration, attribution applies automatically across connected ecosystem apps and the shared wallet.",
+            ),
+            (
+                "Can end users access multiple quukk products with a single account?",
+                "Yes. Connected apps use UniHub for unified sign-in, personal memberships, on-demand credit packs, shared wallet balance and enterprise team seat management.",
+            ),
+        ]
+    return [
+        (
+            "quukk 旗下目前有哪些产品？分别适合什么业务需求？",
+            "quukk 当前提供 10 款在线产品与平台，分为三层：5 款重点 AI 应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机知识库、璇玑 XuanGene 多智能体流程、灵犀 Knowisp 文档溯源问答、虾说 AgentBB 多角色圆桌）、2 款招投标数据应用（估界 Tender Radar 与标讯雷达 BiddingInfo），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与 APIRouter）。",
+        ),
+        (
+            "「估界」与「标讯雷达」两款招投标产品有什么区别？经销商该如何推荐？",
+            "估界（tender.quukk.com）专为房地产、土地、资产评估与造价审价咨询机构打造，内置评估专业词库与行业噪声过滤；标讯雷达（biddinginfo.quukk.com）面向全行业政企供应商、软硬件工程服务商与 ToB 销售团队，提供全国全行业招中标检索、甲方画像与竞争对手追踪。",
+        ),
+        (
+            "经销商与分销合伙人如何获取专属推广链接和二维码？",
+            "前往归一 UniHub 合伙人中心（unihub.quukk.com/partner）注册登录并登记收款方式，即可在线生成专属邀请码、全生态通用推广链接、单品定向推广链接以及可嵌入自定义头像的推广二维码。新用户首次注册完成绑定后，在全部已接入产品及共享钱包中均自动持续归因。",
+        ),
+        (
+            "客户注册一个账号能否通用多款产品与企业团队席位？",
+            "可以。已接入归一 UniHub 的产品共用同一套账号体系与共享钱包，既支持个人按需订阅会员卡和加量积分包，也支持企业管理员统一创建团队、按产品分配席位并设定成员周期额度。",
+        ),
+    ]
+
+
+def render_matrix_table(products: list[dict[str, Any]], language: str) -> str:
+    is_english = language == "en"
+    rows = []
+    for p in products:
+        name = p["name_en"] if is_english else p["name_zh"]
+        detail_href = f"/en/products/{p['id']}.html" if is_english else f"/products/{p['id']}.html"
+        cat = category_label(p["category"], is_english)
+        headline = p["seo_headline_en"] if is_english else p["seo_headline_zh"]
+        audience = p["audience_en"] if is_english else p["audience_zh"]
+        if p["partner_supported"]:
+            p_cell = f'<span class="matrix-partner-yes">{"Supported" if is_english else "支持合伙人推广"}</span>'
+        else:
+            p_cell = f'<span class="matrix-partner-no">{"Direct" if is_english else "官网直达"}</span>'
+        rows.append(
+            f'            <tr>'
+            f'<th scope="row" class="matrix-prod-name"><a href="{detail_href}">{escape(name)}</a></th>'
+            f'<td><span class="matrix-cat-tag">{escape(cat)}</span></td>'
+            f'<td>{escape(headline)}</td>'
+            f'<td>{escape(audience)}</td>'
+            f'<td>{p_cell}</td>'
+            f'<td><a class="matrix-jump" href="{escape(p["url"])}" target="_blank" rel="noopener noreferrer">{escape(p["display_domain"])} ↗</a></td>'
+            f'</tr>'
+        )
+    rows_html = "\n".join(rows)
+    if is_english:
+        return f'''    <section id="catalog-matrix" class="catalog-matrix frame" aria-labelledby="matrix-title">
+      <div class="catalog-section-head">
+        <div>
+          <span class="catalog-section-index">Quick Comparison &amp; Selection Matrix</span>
+          <h2 id="matrix-title">Side-by-side product overview</h2>
+        </div>
+        <p>Compare positioning, primary customer segments, partner program eligibility and live domains across all {len(products)} quukk products in one table.</p>
+      </div>
+      <div class="matrix-table-wrap">
+        <table class="matrix-table">
+          <caption class="sr-only">quukk full product comparison table</caption>
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col">Category</th>
+              <th scope="col">Core positioning</th>
+              <th scope="col">Primary target customers</th>
+              <th scope="col">Partner referral</th>
+              <th scope="col">Official link</th>
+            </tr>
+          </thead>
+          <tbody>
+{rows_html}
+          </tbody>
+        </table>
+      </div>
+    </section>'''
+
+    return f'''    <section id="catalog-matrix" class="catalog-matrix frame" aria-labelledby="matrix-title">
+      <div class="catalog-section-head">
+        <div>
+          <span class="catalog-section-index">选品与推广速查矩阵</span>
+          <h2 id="matrix-title">全系产品对比一览表</h2>
+        </div>
+        <p>一表对照全部 {len(products)} 款产品的所属分类、核心定位、目标客户群体、合伙人推广支持状态与官方直达域名，便于快速选品与发给客户参考。</p>
+      </div>
+      <div class="matrix-table-wrap">
+        <table class="matrix-table">
+          <caption class="sr-only">quukk 全系 10 款产品定位、适用客群与直达链接对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">产品名称</th>
+              <th scope="col">所属分类</th>
+              <th scope="col">核心功能定位</th>
+              <th scope="col">主要适用客群</th>
+              <th scope="col">推广支持</th>
+              <th scope="col">官方直达入口</th>
+            </tr>
+          </thead>
+          <tbody>
+{rows_html}
+          </tbody>
+        </table>
+      </div>
+    </section>'''
+
+
+def render_faq_section(language: str) -> str:
+    is_english = language == "en"
+    faqs = catalog_faqs(is_english)
+    items_html = "\n".join(
+        f'        <article class="faq-item"><h3>{escape(q)}</h3><p>{escape(a)}</p></article>'
+        for q, a in faqs
+    )
+    if is_english:
+        return f'''    <section id="catalog-faq" class="catalog-faq frame" aria-labelledby="faq-title">
+      <div class="catalog-section-head">
+        <div>
+          <span class="catalog-section-index">FAQ</span>
+          <h2 id="faq-title">Product selection &amp; partner questions</h2>
+        </div>
+        <p>Common questions from enterprise buyers and channel distribution partners.</p>
+      </div>
+      <div class="faq-list">
+{items_html}
+      </div>
+    </section>'''
+
+    return f'''    <section id="catalog-faq" class="catalog-faq frame" aria-labelledby="faq-title">
+      <div class="catalog-section-head">
+        <div>
+          <span class="catalog-section-index">常见问题解答</span>
+          <h2 id="faq-title">产品选型与推广常见问题</h2>
+        </div>
+        <p>汇总企业采购选型与渠道经销商在推广过程中最常关心的核心问题。</p>
+      </div>
+      <div class="faq-list">
+{items_html}
+      </div>
+    </section>'''
+
+
 def catalog_jsonld(data: dict[str, Any], language: str) -> dict[str, Any]:
     is_english = language == "en"
     page_url = catalog_url(language)
     home_url = "https://www.quukk.com/en/" if is_english else "https://www.quukk.com/"
     products = data["products"]
     latest = max(p["last_verified"] for p in products)
+    faqs = catalog_faqs(is_english)
     return {
         "@context": "https://schema.org",
         "@graph": [
+            *base_org_and_site_graph(latest),
             {
                 "@type": "CollectionPage",
                 "@id": f"{page_url}#webpage",
                 "url": page_url,
-                "name": "All quukk Products & Partner Promotion Directory" if is_english else "quukk 全系产品目录与推广导航",
-                "description": (
-                    "Complete directory of quukk AI applications, vertical tender intelligence products, and core account & API infrastructure with direct links and partner promotion guidance."
+                "name": (
+                    "quukk Product Catalog | AI Workspace, Team Wiki, Tender Radar & Unified LLM Gateways"
                     if is_english
-                    else "汇总 quukk 旗下全部 AI 生产力应用、招投标行业应用与统一账户网关底座，清晰呈现产品定位、适用客群、核心卖点、直达入口与合伙人推广指南。"
+                    else "quukk 产品列表与推广目录｜AI 办公智能体、企业知识库、招投标商机雷达与大模型网关"
+                ),
+                "description": (
+                    "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, XuanGene workflows, Knowisp cited Q&A, AgentBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
+                    if is_english
+                    else "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/APIRouter 网关。"
                 ),
                 "inLanguage": "en" if is_english else "zh-CN",
                 "dateModified": latest,
                 "isPartOf": {"@id": "https://www.quukk.com/#website"},
+                "about": {"@id": "https://www.quukk.com/#organization"},
                 "mainEntity": {"@id": f"{page_url}#catalog-list"},
                 "breadcrumb": {"@id": f"{page_url}#breadcrumb"},
+                "hasPart": [{"@id": f"{detail_url(p, language)}#software"} for p in products],
             },
             {
                 "@type": "ItemList",
@@ -730,22 +1103,19 @@ def catalog_jsonld(data: dict[str, Any], language: str) -> dict[str, Any]:
                     {"@type": "ListItem", "position": 2, "name": "All products" if is_english else "产品列表", "item": page_url},
                 ],
             },
-            *[
-                {
-                    "@type": "SoftwareApplication",
-                    "@id": f"{detail_url(p, language)}#software",
-                    "name": p["name_en"] if is_english else p["name_zh"],
-                    "alternateName": p.get("aliases", []),
-                    "description": p["description_en"] if is_english else p["description_zh"],
-                    "url": detail_url(p, language),
-                    "sameAs": p["url"],
-                    "applicationCategory": app_category_schema(p["category"]),
-                    "featureList": [c["name_en"] if is_english else c["name_zh"] for c in p["capabilities"]],
-                    "dateModified": p["last_verified"],
-                    "isPartOf": {"@id": "https://www.quukk.com/#website"},
-                }
-                for p in products
-            ],
+            {
+                "@type": "FAQPage",
+                "@id": f"{page_url}#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a},
+                    }
+                    for q, a in faqs
+                ],
+            },
+            *[software_entity(p, language) for p in products],
         ],
     }
 
@@ -761,43 +1131,61 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
     apps_cards = "\n".join(render_catalog_card(p, language) for p in apps)
     industry_cards = "\n".join(render_catalog_card(p, language) for p in industry)
     support_cards = "\n".join(render_catalog_card(p, language) for p in support)
+    matrix_section = render_matrix_table(products, language)
+    faq_section = render_faq_section(language)
     jsonld = json.dumps(catalog_jsonld(data, language), ensure_ascii=False, indent=2)
 
     if is_english:
+        en_title = "quukk Product Catalog | AI Workspace, Team Wiki, Tender Radar & Unified LLM Gateways"
+        en_desc = (
+            "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, "
+            "XuanGene workflows, Knowisp cited Q&A, AgentBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
+        )
+        en_keywords = (
+            "quukk products,AI workspace,local coding agent,team AI wiki,multi-agent workflow,cited document Q&A,"
+            "multi-agent roundtable,China tender radar,appraisal bidding intelligence,unified LLM API gateway,"
+            "AI software partner program,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentBB,Tender Radar,BiddingInfo,UniHub,LLMRouter,APIRouter"
+        )
         return f'''<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FAF7F2">
-  <title>All Products &amp; Partner Catalog | quukk AI Applications, Tender Radar &amp; Core Platforms</title>
+  <title>{escape(en_title)}</title>
   <link rel="canonical" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
-  <script src="/language.js?v=20261212-catalog"></script>
+  <script src="/language.js?v=20261212-seo"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
   <link rel="stylesheet" href="/hero-refresh.css">
   <link rel="stylesheet" href="/language.css">
-  <link rel="stylesheet" href="/products-catalog.css?v=20261212-catalog">
-  <script src="/products-catalog.js?v=20261212-catalog" defer></script>
-  <meta name="description" content="Explore all {len(products)} quukk products in one directory: SuperWagie, AgentWiki, XuanGene, Knowisp, AgentBB, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter — with target customers, selling points, direct links and partner promotion entry.">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261212-seo">
+  <script src="/products-catalog.js?v=20261212-seo" defer></script>
+  <meta name="description" content="{escape(en_desc)}">
+  <meta name="keywords" content="{escape(en_keywords)}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:site_name" content="quukk">
-  <meta property="og:title" content="All Products &amp; Partner Catalog | quukk">
-  <meta property="og:description" content="Complete lineup of quukk AI productivity apps, tender intelligence platforms and unified account/gateway infrastructure with direct access and partner promotion entry.">
+  <meta property="og:title" content="{escape(en_title)}">
+  <meta property="og:description" content="{escape(en_desc)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.quukk.com/en/products/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1254">
+  <meta property="og:image:height" content="1254">
+  <meta property="og:image:alt" content="quukk Q brand mark">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="All Products &amp; Partner Catalog | quukk">
-  <meta name="twitter:description" content="Explore all {len(products)} quukk products, target customers, core capabilities, direct links and partner referral portal.">
+  <meta name="twitter:title" content="{escape(en_title)}">
+  <meta name="twitter:description" content="{escape(en_desc)}">
   <meta name="twitter:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta name="twitter:image:alt" content="quukk Q brand mark">
   <script type="application/ld+json">
 {jsonld}
   </script>
@@ -811,6 +1199,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       <a href="#section-application">AI apps</a>
       <a href="#section-industry">Industry apps</a>
       <a href="#section-support">Infrastructure</a>
+      <a href="#catalog-matrix">Comparison</a>
       <a href="#partner-guide">Partner guide</a>
       <a href="/en/">Home</a>
     </nav>
@@ -907,6 +1296,8 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       </div>
     </section>
 
+{matrix_section}
+
     <section id="partner-guide" class="partner-guide frame" aria-labelledby="partner-guide-title">
       <div class="partner-guide-inner">
         <div class="partner-guide-head">
@@ -942,51 +1333,68 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
         </div>
       </div>
     </section>
+
+{faq_section}
   </main>
 
-  <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="Close full-size image">Close <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" alt=""></div><p class="viewer-hint">Scroll to explore the full interface</p></dialog>
+  <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="Close full-size image">Close <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" src="/assets/quukk-warm-sculpture.jpg" alt="" width="1440" height="900"></div><p class="viewer-hint">Scroll to explore the full interface</p></dialog>
 
   <footer class="site-footer"><div class="frame">
-    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>Put AI to work.</span><a href="/en/">Home</a><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/en/brand.html">Brand &amp; logo</a><a href="/llms.txt">Agent index</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>Put AI to work.</span><a href="/en/">Home</a><a href="/en/glossary.html">Glossary</a><a href="/en/brand.html">Brand &amp; logo</a><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/llms.txt">Agent index</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">Back to top ↑</a></div>
   </div></footer>
 </body>
 </html>'''
 
+    zh_title = "quukk 产品列表与推广目录｜AI 办公智能体、企业知识库、招投标商机雷达与大模型网关"
+    zh_desc = (
+        "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、"
+        "璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/APIRouter 网关。"
+    )
+    zh_keywords = (
+        "quukk产品列表,quukk推广目录,AI办公智能体,本地AI编程工具,企业AI知识库,多智能体工作流,文档问答知识库,多智能体圆桌,"
+        "全国招投标信息查询,评估行业招投标商机雷达,大模型API网关,AI软件分销合伙人,犇马 SuperWagie,天枢 AgentWiki,"
+        "璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,APIRouter"
+    )
     return f'''<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FAF7F2">
-  <title>全系产品列表与推广目录｜quukk AI 应用、招投标雷达与支撑平台一览</title>
+  <title>{escape(zh_title)}</title>
   <link rel="canonical" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
-  <script src="/language.js?v=20261212-catalog"></script>
+  <script src="/language.js?v=20261212-seo"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
   <link rel="stylesheet" href="/hero-refresh.css">
   <link rel="stylesheet" href="/language.css">
-  <link rel="stylesheet" href="/products-catalog.css?v=20261212-catalog">
-  <script src="/products-catalog.js?v=20261212-catalog" defer></script>
-  <meta name="description" content="一页看清 quukk 全系 {len(products)} 款产品与平台：犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentBB、估界 Tender Radar、标讯雷达 BiddingInfo、归一 UniHub、万流 LLMRouter 与 APIRouter，包含产品定位、适用客群、核心卖点、官网跳转与经销商合伙人推广入口。">
-  <meta name="keywords" content="quukk产品列表,quukk推广目录,分销合伙人,犇马 SuperWagie,天枢 AgentWiki,璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,APIRouter">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261212-seo">
+  <script src="/products-catalog.js?v=20261212-seo" defer></script>
+  <meta name="description" content="{escape(zh_desc)}">
+  <meta name="keywords" content="{escape(zh_keywords)}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:site_name" content="quukk">
-  <meta property="og:title" content="全系产品列表与推广目录｜quukk">
-  <meta property="og:description" content="集中展示 quukk 旗下 AI 生产力应用、招投标行业情报产品与统一账户网关底座，方便经销商与企业客户快速了解定位、客群并一键直达。">
+  <meta property="og:title" content="{escape(zh_title)}">
+  <meta property="og:description" content="{escape(zh_desc)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.quukk.com/products/">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1254">
+  <meta property="og:image:height" content="1254">
+  <meta property="og:image:alt" content="quukk Q 品牌图形">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="全系产品列表与推广目录｜quukk">
-  <meta name="twitter:description" content="集中展示 quukk 全系 {len(products)} 款产品定位、适用客群、核心卖点、官网直达入口与合伙人推广指引。">
+  <meta name="twitter:title" content="{escape(zh_title)}">
+  <meta name="twitter:description" content="{escape(zh_desc)}">
   <meta name="twitter:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta name="twitter:image:alt" content="quukk Q 品牌图形">
   <script type="application/ld+json">
 {jsonld}
   </script>
@@ -1000,6 +1408,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       <a href="#section-application">重点应用</a>
       <a href="#section-industry">行业应用</a>
       <a href="#section-support">支撑底座</a>
+      <a href="#catalog-matrix">对比速查</a>
       <a href="#partner-guide">推广指南</a>
       <a href="/">官网首页</a>
     </nav>
@@ -1096,6 +1505,8 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       </div>
     </section>
 
+{matrix_section}
+
     <section id="partner-guide" class="partner-guide frame" aria-labelledby="partner-guide-title">
       <div class="partner-guide-inner">
         <div class="partner-guide-head">
@@ -1131,25 +1542,28 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
         </div>
       </div>
     </section>
+
+{faq_section}
   </main>
 
-  <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="关闭大图">关闭 <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" alt=""></div><p class="viewer-hint">可滚动查看完整界面</p></dialog>
+  <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="关闭大图">关闭 <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" src="/assets/quukk-warm-sculpture.jpg" alt="" width="1440" height="900"></div><p class="viewer-hint">可滚动查看完整界面</p></dialog>
 
   <footer class="site-footer"><div class="frame">
-    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>让智能，成为生产力。</span><a href="/">官网首页</a><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/brand.html">品牌与标志</a><a href="/llms.txt">Agent 入口</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">回到顶部 ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>让智能，成为生产力。</span><a href="/">官网首页</a><a href="/glossary.html">术语说明</a><a href="/brand.html">品牌与标志</a><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/llms.txt">Agent 入口</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">回到顶部 ↑</a></div>
   </div></footer>
 </body>
 </html>'''
 
 
 def write_product_derivatives(data: dict[str, Any]) -> None:
+    all_products = data["products"]
     for language in ("zh", "en"):
         directory = DIST / ("en/products" if language == "en" else "products")
         directory.mkdir(parents=True, exist_ok=True)
         write(directory / "index.html", catalog_html(data, language))
-        for product in data["products"]:
+        for product in all_products:
             stem = directory / product["id"]
-            write(stem.with_suffix(".html"), product_html(product, language))
+            write(stem.with_suffix(".html"), product_html(product, all_products, language))
             write(stem.with_suffix(".md"), product_markdown(product, language))
             write(stem.with_suffix(".json"), json.dumps(product_json(product, language), ensure_ascii=False, indent=2) + "\n")
 
@@ -1172,8 +1586,8 @@ def write_sitemap(data: dict[str, Any]) -> None:
 
     add_pair("/", "/en/", latest)
     add_pair("/products/", "/en/products/", latest)
-    add_pair("/glossary.html", "/en/glossary.html", "2026-11-14")
-    add_pair("/brand.html", "/en/brand.html", "2026-11-08")
+    add_pair("/glossary.html", "/en/glossary.html", latest)
+    add_pair("/brand.html", "/en/brand.html", latest)
     for product in data["products"]:
         add_pair(f"/products/{product['id']}.html", f"/en/products/{product['id']}.html", product["last_verified"])
 
@@ -1197,6 +1611,9 @@ def update_homepage_jsonld(data: dict[str, Any]) -> None:
             if not (isinstance(node, dict) and node.get("@type") == "SoftwareApplication")
         ]
         homepage = "https://www.quukk.com/en/" if language == "en" else "https://www.quukk.com/"
+        website_node = next((node for node in graph if isinstance(node, dict) and node.get("@type") == "WebSite"), None)
+        website_id = website_node.get("@id", "https://www.quukk.com/#website") if website_node else "https://www.quukk.com/#website"
+
         webpage = next((node for node in graph if node.get("@type") == "CollectionPage"), None)
         if webpage is not None:
             webpage["dateModified"] = latest
@@ -1262,23 +1679,8 @@ def update_homepage_jsonld(data: dict[str, Any]) -> None:
                 graph.append(node_payload)
 
         for product in data["products"]:
-            detail = f"https://www.quukk.com/{'en/' if language == 'en' else ''}products/{product['id']}.html"
-            entity_id = detail + "#software"
-            graph.append(
-                {
-                    "@type": "SoftwareApplication",
-                    "@id": entity_id,
-                    "name": product["name_en"] if language == "en" else product["name_zh"],
-                    "alternateName": product.get("aliases", []),
-                    "description": product["description_en"] if language == "en" else product["description_zh"],
-                    "url": detail,
-                    "sameAs": product["url"],
-                    "applicationCategory": app_category_schema(product["category"]),
-                    "featureList": [item["name_en"] if language == "en" else item["name_zh"] for item in product["capabilities"]],
-                    "dateModified": product["last_verified"],
-                    "isPartOf": {"@id": "https://www.quukk.com/#website"},
-                }
-            )
+            graph.append(software_entity(product, language, website_id=website_id))
+
         payload["@graph"] = graph
         replacement = json.dumps(payload, ensure_ascii=False, indent=2)
         path.write_text(text[:match.start(2)] + replacement + text[match.end(2):], encoding="utf-8")

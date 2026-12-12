@@ -7,6 +7,7 @@
     "璇玑",
     "XuanGene"
   ],
+  "operating_system": "Web",
   "role": "多智能体工作流 · 流程调度",
   "tagline": "把角色分工、审核把关与返工分支编排成可视化、可复用的智能体协作流程。",
   "description": "用于设计和调度 agent 工作流的协作工具。",

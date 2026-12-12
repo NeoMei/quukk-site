@@ -7,6 +7,7 @@
     "万流",
     "LLMRouter"
   ],
+  "operating_system": "Web",
   "role": "统一大模型 API 网关 · 路由与计量",
   "tagline": "以单一标准接口汇聚多家主流大模型，集中完成智能路由、调用鉴权与精细化 Token 用量核算。",
   "description": "统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。",

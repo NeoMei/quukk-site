@@ -9,6 +9,7 @@
     "AgentsBB",
     "ClawMessenger"
   ],
+  "operating_system": "Web",
   "role": "Multi-agent roundtable · Cross-device sync",
   "tagline": "Run multi-role AI roundtable debates in rounds, sync local device agents across screens, and capture checkpoint minutes.",
   "description": "A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.",

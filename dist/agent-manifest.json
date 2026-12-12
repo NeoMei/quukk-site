@@ -53,6 +53,7 @@
       ],
       "url": "https://www.superwagie.com/",
       "display_domain": "www.superwagie.com",
+      "operating_system": "macOS, Windows, Linux",
       "partner_supported": true,
       "role": {
         "zh-CN": "AI 桌面工作台 · 任务执行",
@@ -141,6 +142,7 @@
       ],
       "url": "https://AgentWiki.quukk.com/",
       "display_domain": "agentwiki.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "人机协同知识库 · 信息交换",
@@ -229,6 +231,7 @@
       ],
       "url": "https://www.xuangene.com/",
       "display_domain": "www.xuangene.com",
+      "operating_system": "Web",
       "partner_supported": false,
       "role": {
         "zh-CN": "多智能体工作流 · 流程调度",
@@ -312,6 +315,7 @@
       ],
       "url": "https://knowisp.quukk.com/",
       "display_domain": "knowisp.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "组织公共资料库 · 溯源问答",
@@ -402,6 +406,7 @@
       ],
       "url": "https://agentsbb.quukk.com/",
       "display_domain": "agentsbb.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "多智能体圆桌 · 跨端协同",
@@ -492,6 +497,7 @@
       ],
       "url": "https://tender.quukk.com/",
       "display_domain": "tender.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "评估行业标讯雷达 · 垂直商机情报",
@@ -582,6 +588,7 @@
       ],
       "url": "https://biddinginfo.quukk.com/",
       "display_domain": "biddinginfo.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "全行业招投标情报台 · 商机与竞品分析",
@@ -670,6 +677,7 @@
       ],
       "url": "https://unihub.quukk.com/",
       "display_domain": "unihub.quukk.com",
+      "operating_system": "Web",
       "partner_supported": true,
       "role": {
         "zh-CN": "统一账户、共享钱包与合伙人推广底座",
@@ -758,6 +766,7 @@
       ],
       "url": "https://llmrouter.quukk.com/",
       "display_domain": "llmrouter.quukk.com",
+      "operating_system": "Web",
       "partner_supported": false,
       "role": {
         "zh-CN": "统一大模型 API 网关 · 路由与计量",
@@ -840,6 +849,7 @@
       ],
       "url": "https://apirouter.quukk.com/",
       "display_domain": "apirouter.quukk.com",
+      "operating_system": "Web",
       "partner_supported": false,
       "role": {
         "zh-CN": "商业数据与工具 API 统一计量网关",

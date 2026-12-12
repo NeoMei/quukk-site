@@ -7,6 +7,7 @@
     "APIRouter",
     "APIRouter 数据接口网关"
   ],
+  "operating_system": "Web",
   "role": "商业数据与工具 API 统一计量网关",
   "tagline": "面向第三方收费商业数据与工具 API 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。",
   "description": "面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。",

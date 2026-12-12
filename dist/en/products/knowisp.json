@@ -8,6 +8,7 @@
     "Knowisp",
     "LingXi"
   ],
+  "operating_system": "Web",
   "role": "Document knowledge base · Cited Q&A",
   "tagline": "Search organizational documents and ask questions with passage-level source citations and grounded drafting.",
   "description": "A knowledge tool for document search, question answering and content generation.",

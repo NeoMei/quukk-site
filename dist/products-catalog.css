@@ -653,10 +653,136 @@
   text-underline-offset: 4px;
 }
 
+/* Quick Selection Matrix Table & FAQ Section */
+.catalog-matrix {
+  margin-top: 80px;
+}
+
+.matrix-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #dfd2c4;
+  border-radius: 8px;
+  background: #fffdfa;
+}
+
+.matrix-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.matrix-table thead {
+  background: #f3eae0;
+  border-bottom: 1px solid #dccbb9;
+}
+
+.matrix-table th {
+  padding: 13px 16px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.matrix-table td {
+  padding: 13px 16px;
+  border-top: 1px solid #ede4da;
+  color: var(--muted);
+  vertical-align: top;
+}
+
+.matrix-table tbody tr:hover {
+  background: #faf4ec;
+}
+
+.matrix-prod-name {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.matrix-prod-name a:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+.matrix-cat-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #f2ebe2;
+  color: #6b5a4c;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.matrix-partner-yes {
+  color: #7d3e25;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.matrix-partner-no {
+  color: #7a6d62;
+  white-space: nowrap;
+}
+
+.matrix-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-dark);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.matrix-jump:hover {
+  text-decoration: underline;
+}
+
+.catalog-faq {
+  margin-top: 72px;
+  margin-bottom: 88px;
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.faq-item {
+  padding: 24px 26px;
+  background: #fffdfa;
+  border: 1px solid #dfd3c6;
+  border-radius: 8px;
+}
+
+.faq-item h3 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.faq-item p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.faq-item a {
+  color: var(--accent-dark);
+  border-bottom: 1px solid #c9a388;
+}
+
 /* Partner Guide Section */
 .partner-guide {
-  margin-top: 88px;
-  margin-bottom: 88px;
+  margin-top: 80px;
+  margin-bottom: 0;
 }
 
 .partner-guide-inner {
@@ -813,6 +939,9 @@
   .partner-steps {
     grid-template-columns: 1fr;
   }
+  .faq-list {
+    grid-template-columns: 1fr;
+  }
   .partner-mail-link {
     margin-left: 0;
   }
@@ -870,8 +999,18 @@
     padding-top: 4px;
   }
   .partner-guide {
-    margin-top: 60px;
+    margin-top: 56px;
+    margin-bottom: 0;
+  }
+  .catalog-matrix,
+  .catalog-faq {
+    margin-top: 52px;
+  }
+  .catalog-faq {
     margin-bottom: 60px;
+  }
+  .faq-item {
+    padding: 20px 18px;
   }
   .partner-guide-inner {
     padding: 26px 20px;

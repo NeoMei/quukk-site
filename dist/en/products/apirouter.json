@@ -7,6 +7,7 @@
     "APIRouter",
     "APIRouter 数据接口网关"
   ],
+  "operating_system": "Web",
   "role": "Commercial data & tool API billing gateway",
   "tagline": "Unified proxy, smart burst caching and two-phase metered settlement gateway for third-party commercial data APIs.",
   "description": "A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.",

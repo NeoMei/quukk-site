@@ -7,6 +7,7 @@
     "璇玑",
     "XuanGene"
   ],
+  "operating_system": "Web",
   "role": "Multi-agent workflow · Process orchestration",
   "tagline": "Visually orchestrate role handoffs, review gates and reusable subflows for multi-agent team workflows.",
   "description": "A collaboration tool for designing and orchestrating agent workflows.",

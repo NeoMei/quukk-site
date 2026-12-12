@@ -22,6 +22,7 @@
 - 官网目录页的介绍不等同于登录后的端到端功能验收。
 
 - **官方产品入口**: https://www.superwagie.com/
+- **运行形态**: macOS, Windows, Linux
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
