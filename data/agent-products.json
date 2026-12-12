@@ -80,6 +80,7 @@
       "aliases": ["天枢", "AgentWiki"],
       "url": "https://AgentWiki.quukk.com/",
       "display_domain": "agentwiki.quukk.com",
+      "brand_pages": {"zh": "https://agentwiki.quukk.com/brand/", "en": "https://agentwiki.quukk.com/en/brand/"},
       "operating_system": "Web",
       "seo_headline_zh": "人与 Agent 共用的团队知识协作平台",
       "seo_headline_en": "Shared Knowledge Wiki & Graph for Teams and AI Agents",
@@ -220,6 +221,7 @@
       "aliases": ["虾说", "AgentBB", "AgentsBB", "ClawMessenger"],
       "url": "https://agentsbb.quukk.com/",
       "display_domain": "agentsbb.quukk.com",
+      "brand_pages": {"zh": "https://agentsbb.quukk.com/brand/", "en": "https://agentsbb.quukk.com/en/brand/"},
       "operating_system": "Web",
       "seo_headline_zh": "多 AI 智能体圆桌讨论与跨端协同平台",
       "seo_headline_en": "Multi-Agent Roundtable Discussion & Cross-Device Sync Platform",
@@ -359,6 +361,7 @@
       "aliases": ["归一", "UniHub"],
       "url": "https://unihub.quukk.com/",
       "display_domain": "unihub.quukk.com",
+      "brand_pages": {"zh": "https://unihub.quukk.com/brand", "en": "https://unihub.quukk.com/brand"},
       "operating_system": "Web",
       "seo_headline_zh": "统一账户、共享钱包、企业席位与分销合伙人推广中心",
       "seo_headline_en": "Unified Account, Shared Wallet, Team Seats & Partner Referral Hub",
@@ -405,6 +408,7 @@
       "aliases": ["万流", "LLMRouter"],
       "url": "https://llmrouter.quukk.com/",
       "display_domain": "llmrouter.quukk.com",
+      "brand_pages": {"zh": "https://llmrouter.quukk.com/brand/", "en": "https://llmrouter.quukk.com/en/brand/"},
       "operating_system": "Web",
       "seo_headline_zh": "统一大模型 API 网关、模型路由与用量管理平台",
       "seo_headline_en": "Unified Multi-Vendor LLM API Gateway, Routing & Token Metering",
@@ -450,12 +454,13 @@
       "aliases": ["百源", "APIRouter", "百源 APIRouter", "APIRouter 数据接口网关"],
       "url": "https://apirouter.quukk.com/",
       "display_domain": "apirouter.quukk.com",
+      "brand_pages": {"zh": "https://apirouter.quukk.com/brand/", "en": "https://apirouter.quukk.com/en/brand/"},
       "operating_system": "Web",
       "seo_headline_zh": "第三方商业数据与工具 API 统一缓存与二阶段计费网关",
       "seo_headline_en": "Third-Party Commercial Data & Tool API Caching and Metered Gateway",
       "partner_supported": false,
       "logo_kind": "image",
-      "logo_src": "/assets/apirouter-symbol.svg",
+      "logo_src": "/assets/apirouter-symbol.svg?v=20261212-brand",
       "role_zh": "商业数据与工具 API 统一计量网关",
       "role_en": "Commercial data & tool API billing gateway",
       "tagline_zh": "面向第三方收费商业数据与工具 API 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。",
@@ -485,7 +490,8 @@
       "last_verified": "2026-12-12",
       "evidence": [
         {"kind": "public_site_copy", "url": "https://www.quukk.com/#apirouter", "note_zh": "官网支撑平台介绍。", "note_en": "Official homepage support platform introduction."},
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/products/", "note_zh": "quukk 全系产品目录支撑底座介绍。", "note_en": "Public product catalog infrastructure description on quukk."}
+        {"kind": "public_site_copy", "url": "https://www.quukk.com/products/", "note_zh": "quukk 全系产品目录支撑底座介绍。", "note_en": "Public product catalog infrastructure description on quukk."},
+        {"kind": "public_site_copy", "url": "https://apirouter.quukk.com/brand/", "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。", "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."}
       ]
     }
   ]

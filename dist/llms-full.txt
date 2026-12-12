@@ -317,6 +317,7 @@
 - Evidence:
   - public_site_copy: https://www.quukk.com/#apirouter 官网支撑平台介绍。
   - public_site_copy: https://www.quukk.com/products/ quukk 全系产品目录支撑底座介绍。
+  - public_site_copy: https://apirouter.quukk.com/brand/ 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。
 
 ## Boundaries
 

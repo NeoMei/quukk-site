@@ -22,6 +22,7 @@
 - 官网目录页的介绍不等同于账户权限或真实支付流程验收。
 
 - **官方产品入口**: https://unihub.quukk.com/
+- **品牌与标志规范**: https://unihub.quukk.com/brand
 - **运行形态**: Web
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **返回全系产品列表**: https://www.quukk.com/products/

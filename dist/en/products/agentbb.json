@@ -21,6 +21,10 @@
   ],
   "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
+  "brand_pages": {
+    "zh": "https://agentsbb.quukk.com/brand/",
+    "en": "https://agentsbb.quukk.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/agentbb.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

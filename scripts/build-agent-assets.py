@@ -176,6 +176,7 @@ def manifest(data: dict[str, Any]) -> dict[str, Any]:
                 "aliases": product.get("aliases", []),
                 "url": product["url"],
                 "display_domain": product["display_domain"],
+                **({"brand_pages": product["brand_pages"]} if product.get("brand_pages") else {}),
                 "operating_system": product["operating_system"],
                 "partner_supported": bool(product["partner_supported"]),
                 "role": {"zh-CN": product["role_zh"], "en": product["role_en"]},
@@ -365,6 +366,7 @@ def product_json(product: dict[str, Any], language: str) -> dict[str, Any]:
         "highlights": product["highlights_en"] if is_english else product["highlights_zh"],
         "partner_supported": bool(product["partner_supported"]),
         "url": product["url"],
+        **({"brand_pages": product["brand_pages"]} if product.get("brand_pages") else {}),
         "detail_page": detail_url(product, language),
         "catalog_page": catalog_url(language),
         "capabilities": [
@@ -415,6 +417,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             "status": "Evidence status",
             "verified": "Last verified",
             "official": "Official product URL",
+            "brand_guide": "Brand & mark guide",
             "catalog": "Full product catalog",
             "actions": "Public actions",
         }
@@ -432,6 +435,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             "status": "证据状态",
             "verified": "最后核验",
             "official": "官方产品入口",
+            "brand_guide": "品牌与标志规范",
             "catalog": "返回全系产品列表",
             "actions": "公开动作",
         }
@@ -459,6 +463,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             limits,
             "",
             f"- **{labels['official']}**: {product['url']}",
+            *([f"- **{labels['brand_guide']}**: {product['brand_pages']['en' if is_english else 'zh']}"] if product.get("brand_pages") else []),
             f"- **{labels['os']}**: {product['operating_system']}",
             f"- **{labels['partner']}**: {labels['partner_val']}",
             f"- **{labels['catalog']}**: {catalog_url(language)}",
@@ -611,6 +616,7 @@ def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], la
             "verified": "Last verified",
             "evidence": "Evidence",
             "official": "Official product URL",
+            "brand_guide": "Brand & mark",
             "actions": "Public actions",
             "none": "None declared",
             "related": "Related quukk products",
@@ -640,6 +646,7 @@ def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], la
             "verified": "最后核验",
             "evidence": "证据",
             "official": "官方产品入口",
+            "brand_guide": "品牌与标志",
             "actions": "公开动作",
             "none": "当前未声明公开动作",
             "related": "相关产品与生态底座",
@@ -660,6 +667,18 @@ def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], la
         f'<a class="cta-secondary" href="https://unihub.quukk.com/partner" target="_blank" rel="noopener noreferrer">{escape(labels["partner_cta"])} ↗</a>'
         if product["partner_supported"]
         else f'<a class="cta-secondary" href="{catalog_href}">{escape(labels["catalog"])} →</a>'
+    )
+
+    brand_href = (product.get("brand_pages") or {}).get("en" if is_english else "zh")
+    brand_cta_btn = (
+        f'<a class="cta-secondary" href="{escape(brand_href)}" target="_blank" rel="noopener noreferrer">{escape(labels["brand_guide"])} ↗</a>'
+        if brand_href
+        else ""
+    )
+    brand_meta_row = (
+        f'<dt>{escape(labels["brand_guide"])}</dt><dd><a href="{escape(brand_href)}" target="_blank" rel="noopener noreferrer">{escape(brand_href)}</a></dd>'
+        if brand_href
+        else ""
     )
 
     return f'''<!doctype html>
@@ -735,6 +754,7 @@ def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], la
     <div class="cta-row">
       <a class="cta-primary" href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(labels['open_cta'])} ↗</a>
       {partner_cta_btn}
+      {brand_cta_btn}
     </div>
   </header>
   <main>
@@ -742,7 +762,7 @@ def product_html(product: dict[str, Any], all_products: list[dict[str, Any]], la
     <section aria-labelledby="highlights-title"><h2 id="highlights-title">{escape(labels['highlights'])}</h2><ul>{highlights}</ul></section>
     <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">{escape(labels['capabilities'])}</h2><ul>{capabilities}</ul></section>
     <section aria-labelledby="limits-title"><h2 id="limits-title">{escape(labels['limits'])}</h2><ul>{limits}</ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['url'])}</a></dd><dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['url'])}</a></dd>{brand_meta_row}<dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
     <section aria-labelledby="evidence-title"><h2 id="evidence-title">{escape(labels['evidence'])}</h2><ul>{evidence}</ul><p>{escape(labels['note'])}</p></section>
     <section aria-labelledby="related-title"><h2 id="related-title">{escape(labels['related'])}</h2><ul>{related_html}</ul></section>
   </main>

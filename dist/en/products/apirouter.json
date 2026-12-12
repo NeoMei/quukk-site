@@ -21,6 +21,10 @@
   ],
   "partner_supported": false,
   "url": "https://apirouter.quukk.com/",
+  "brand_pages": {
+    "zh": "https://apirouter.quukk.com/brand/",
+    "en": "https://apirouter.quukk.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/apirouter.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
@@ -54,6 +58,12 @@
       "url": "https://www.quukk.com/products/",
       "note_zh": "quukk 全系产品目录支撑底座介绍。",
       "note_en": "Public product catalog infrastructure description on quukk."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://apirouter.quukk.com/brand/",
+      "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。",
+      "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."
     }
   ]
 }

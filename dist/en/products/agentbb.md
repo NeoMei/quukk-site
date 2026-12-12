@@ -22,6 +22,7 @@ Developers coordinating local Agent CLIs across devices, product leads, founders
 - 官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。
 
 - **Official product URL**: https://agentsbb.quukk.com/
+- **Brand & mark guide**: https://agentsbb.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/
