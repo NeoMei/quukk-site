@@ -8,6 +8,7 @@
     "Knowisp",
     "LingXi"
   ],
+  "operating_system": "Web",
   "role": "组织公共资料库 · 溯源问答",
   "tagline": "围绕企业文档开展检索与问答，每条结论附带原文片段引用，有据可查。",
   "description": "用于文档检索、知识问答和内容生成的知识工具。",

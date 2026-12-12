@@ -7,6 +7,7 @@
     "天枢",
     "AgentWiki"
   ],
+  "operating_system": "Web",
   "role": "Human-agent wiki · Information exchange",
   "tagline": "A shared, traceable wiki where people and agents read, search and grow project knowledge together.",
   "description": "A knowledge collaboration platform for people and agents to exchange knowledge and maintain project information.",

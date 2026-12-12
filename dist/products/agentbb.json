@@ -9,6 +9,7 @@
     "AgentsBB",
     "ClawMessenger"
   ],
+  "operating_system": "Web",
   "role": "多智能体圆桌 · 跨端协同",
   "tagline": "组织多角色智能体按轮次深度交锋，连接本地设备 Agent 多端同步并提炼结构化纪要。",
   "description": "支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。",

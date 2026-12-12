@@ -114,6 +114,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```sh
 python3 scripts/build-agent-assets.py
 python3 scripts/verify-agent-friendly-site.py
+python3 scripts/verify-seo.py
 ```
 
 验证脚本会检查产品目录是否一致、生成文件是否完整、产品页是否含静态事实和 JSON-LD、sitemap 是否覆盖产品页，以及是否残留过时的“四款工具”描述。网站不提供未实现的 API 或 MCP 动作；`actions` 只有在真实业务接口存在并完成认证、授权和审计设计后才可填写。

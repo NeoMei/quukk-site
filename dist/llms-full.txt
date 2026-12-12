@@ -20,6 +20,7 @@
 
 - ID: superwagie
 - Official URL: https://www.superwagie.com/
+- Operating system: macOS, Windows, Linux
 - Partner promotion supported: yes
 - Role: AI 桌面工作台 · 任务执行 / AI desktop workspace · Task execution
 - Detail page (zh): https://www.quukk.com/products/superwagie.html
@@ -49,6 +50,7 @@
 
 - ID: agentwiki
 - Official URL: https://AgentWiki.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 人机协同知识库 · 信息交换 / Human-agent wiki · Information exchange
 - Detail page (zh): https://www.quukk.com/products/agentwiki.html
@@ -78,6 +80,7 @@
 
 - ID: xuanji
 - Official URL: https://www.xuangene.com/
+- Operating system: Web
 - Partner promotion supported: no
 - Role: 多智能体工作流 · 流程调度 / Multi-agent workflow · Process orchestration
 - Detail page (zh): https://www.quukk.com/products/xuanji.html
@@ -106,6 +109,7 @@
 
 - ID: knowisp
 - Official URL: https://knowisp.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 组织公共资料库 · 溯源问答 / Document knowledge base · Cited Q&A
 - Detail page (zh): https://www.quukk.com/products/knowisp.html
@@ -135,6 +139,7 @@
 
 - ID: agentbb
 - Official URL: https://agentsbb.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 多智能体圆桌 · 跨端协同 / Multi-agent roundtable · Cross-device sync
 - Detail page (zh): https://www.quukk.com/products/agentbb.html
@@ -166,6 +171,7 @@
 
 - ID: tender-radar
 - Official URL: https://tender.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 评估行业标讯雷达 · 垂直商机情报 / Appraisal industry tender radar · Vertical intelligence
 - Detail page (zh): https://www.quukk.com/products/tender-radar.html
@@ -195,6 +201,7 @@
 
 - ID: biddinginfo
 - Official URL: https://biddinginfo.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 全行业招投标情报台 · 商机与竞品分析 / Cross-industry tender intelligence · Market & competitor radar
 - Detail page (zh): https://www.quukk.com/products/biddinginfo.html
@@ -226,6 +233,7 @@
 
 - ID: unihub
 - Official URL: https://unihub.quukk.com/
+- Operating system: Web
 - Partner promotion supported: yes
 - Role: 统一账户、共享钱包与合伙人推广底座 / Unified identity, shared wallet & partner hub
 - Detail page (zh): https://www.quukk.com/products/unihub.html
@@ -255,6 +263,7 @@
 
 - ID: llmrouter
 - Official URL: https://llmrouter.quukk.com/
+- Operating system: Web
 - Partner promotion supported: no
 - Role: 统一大模型 API 网关 · 路由与计量 / Unified LLM API gateway · Routing & metering
 - Detail page (zh): https://www.quukk.com/products/llmrouter.html
@@ -283,6 +292,7 @@
 
 - ID: apirouter
 - Official URL: https://apirouter.quukk.com/
+- Operating system: Web
 - Partner promotion supported: no
 - Role: 商业数据与工具 API 统一计量网关 / Commercial data & tool API billing gateway
 - Detail page (zh): https://www.quukk.com/products/apirouter.html

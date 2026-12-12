@@ -22,6 +22,7 @@
 - 官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。
 
 - **官方产品入口**: https://llmrouter.quukk.com/
+- **运行形态**: Web
 - **合伙人推广支持**: 产品官网直达
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site

@@ -22,6 +22,7 @@ Vertical SaaS applications and backend teams integrating paid commercial data fe
 - 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
 
 - **Official product URL**: https://apirouter.quukk.com/
+- **Platform**: Web
 - **Partner promotion**: Direct product access
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
