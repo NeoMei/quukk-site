@@ -55,9 +55,9 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 | 应用平台 | 虾说 AgentBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论与跨端协同 |
 | 行业应用 | 估界 Tender Radar | https://tender.quukk.com/ | 面向评估与咨询机构的招投标商机雷达 |
 | 行业应用 | 标讯雷达 BiddingInfo | https://biddinginfo.quukk.com/ | 全国全行业招投标大数据检索与竞品分析 |
-| 支撑平台 | UniHub | https://unihub.quukk.com/ | 统一身份、共享钱包与分销合伙人中心 |
-| 支撑平台 | LLMRouter | https://llmrouter.quukk.com/ | 统一 AI API 网关与管理平台 |
-| 支撑平台 | APIRouter | https://apirouter.quukk.com/ | 第三方商业数据与工具 API 计量网关 |
+| 支撑平台 | 归一 UniHub | https://unihub.quukk.com/ | 统一身份、共享钱包与分销合伙人中心 |
+| 支撑平台 | 万流 LLMRouter | https://llmrouter.quukk.com/ | 统一 AI API 网关与管理平台 |
+| 支撑平台 | 百源 APIRouter | https://apirouter.quukk.com/ | 第三方商业数据与工具 API 计量网关 |
 
 产品中英文名称和官网地址按用户 2026-10-25 的确认统一；五款应用分别为犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentBB。联系邮箱 `quukk2026@agent.qq.com` 由用户指定。璇玑入口保留用户原始 HTTP 地址。
 

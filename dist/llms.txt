@@ -27,7 +27,7 @@
 
 - [归一 UniHub](https://unihub.quukk.com/)（支持合伙人推广）: 统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。 适用客群：跨多款产品使用的个人用户、统一采购管理席位的企业管理员，以及推广 quukk 全系产品的经销商与合伙人。 [产品页](https://www.quukk.com/products/unihub.html) [Markdown](https://www.quukk.com/products/unihub.md)
 - [万流 LLMRouter](https://llmrouter.quukk.com/): 统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。 适用客群：生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队。 [产品页](https://www.quukk.com/products/llmrouter.html) [Markdown](https://www.quukk.com/products/llmrouter.md)
-- [APIRouter](https://apirouter.quukk.com/): 面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。 适用客群：接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队。 [产品页](https://www.quukk.com/products/apirouter.html) [Markdown](https://www.quukk.com/products/apirouter.md)
+- [百源 APIRouter](https://apirouter.quukk.com/): 面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。 适用客群：接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队。 [产品页](https://www.quukk.com/products/apirouter.html) [Markdown](https://www.quukk.com/products/apirouter.md)
 
 ## 内容边界
 

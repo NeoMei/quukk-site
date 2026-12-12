@@ -1,4 +1,4 @@
-# APIRouter
+# 百源 APIRouter
 
 面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。
 
@@ -32,6 +32,7 @@
 
 ## Evidence / 证据
 
+- `public_site_copy`: https://www.quukk.com/#apirouter — 官网支撑平台介绍。
 - `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品目录支撑底座介绍。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

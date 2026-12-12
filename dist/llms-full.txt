@@ -288,7 +288,7 @@
 - Evidence:
   - public_site_copy: https://www.quukk.com/#llmrouter 官网支撑平台介绍。
 
-### APIRouter / APIRouter
+### APIRouter / 百源 APIRouter
 
 - ID: apirouter
 - Official URL: https://apirouter.quukk.com/
@@ -315,6 +315,7 @@
   - 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
 - Actions: none declared
 - Evidence:
+  - public_site_copy: https://www.quukk.com/#apirouter 官网支撑平台介绍。
   - public_site_copy: https://www.quukk.com/products/ quukk 全系产品目录支撑底座介绍。
 
 ## Boundaries

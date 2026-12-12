@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="APIRouter">
-  <title>APIRouter</title>
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="#EFE5D8" stroke="#D8C4B0" stroke-width="2"/>
-  <path d="M20 20h10l6 12-6 12H20" fill="none" stroke="#AA603F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 32h12" stroke="#302A25" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="17" cy="20" r="4" fill="#AA603F"/>
-  <circle cx="17" cy="32" r="4" fill="#AA603F"/>
-  <circle cx="17" cy="44" r="4" fill="#AA603F"/>
-  <rect x="44" y="26" width="8" height="12" rx="2.5" fill="#302A25"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="百源 APIRouter"><title>百源 APIRouter</title><desc>Multiple external data sources route cleanly into one metered API hub.</desc><g fill="none" stroke="#AA603F" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M56 64h44l36 64-36 64H56"/><path d="M56 128h80"/><path d="M136 128h68"/></g><circle cx="44" cy="64" r="18" fill="#AA603F"/><circle cx="44" cy="128" r="18" fill="#AA603F"/><circle cx="44" cy="192" r="18" fill="#AA603F"/><rect x="184" y="96" width="44" height="64" rx="12" fill="#302A25"/></svg>

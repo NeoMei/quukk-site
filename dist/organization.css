@@ -109,11 +109,11 @@
 .rail-body p { color: #5f544b; font-size: 13px; line-height: 1.95; }
 
 /* 底座 */
-.orgbase { display: grid; grid-template-columns: 268px minmax(0, 1fr); align-items: stretch; gap: 16px 24px; padding: 20px 24px 22px; background: var(--sand); border-radius: 9px; }
+.orgbase { display: grid; grid-template-columns: 248px minmax(0, 1fr); align-items: stretch; gap: 16px 24px; padding: 20px 24px 22px; background: var(--sand); border-radius: 9px; }
 .orgbase-intro { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 .orgbase-tag { padding: 2px 9px; background: #fffdfa; border-radius: 999px; color: var(--accent-dark); font-size: 10.5px; letter-spacing: .06em; }
 .orgbase-intro p { color: #5f544b; font-size: 12.5px; line-height: 1.9; }
-.orgbase-items { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.orgbase-items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .base-card { display: flex; flex-direction: column; padding: 16px 18px 17px; background: #fffdfa; border: 1px solid #e0cbb4; border-radius: 8px; }
 .base-card header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .base-card header > .oicon { color: #a9785a; }
@@ -147,6 +147,7 @@
 @media (max-width: 1199px) {
   .flow-loop { grid-column: 1; }
   .dept h3 { font-size: 14px; }
+  .orgbase { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 1199px) {
   /* 中等宽度：横版会被压缩，改用竖版并限制放大倍数 */
