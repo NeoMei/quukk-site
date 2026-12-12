@@ -21,6 +21,7 @@
 - 工作流编辑器截图不表示工作流已经成功执行。
 
 - **官方产品入口**: https://www.xuangene.com/
+- **品牌与标志规范**: https://www.xuangene.com/brand/
 - **运行形态**: Web
 - **合伙人推广支持**: 产品官网直达
 - **返回全系产品列表**: https://www.quukk.com/products/

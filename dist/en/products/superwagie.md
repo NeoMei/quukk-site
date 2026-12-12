@@ -22,6 +22,7 @@ Knowledge workers, content creators, independent developers, and teams needing a
 - 官网目录页的介绍不等同于登录后的端到端功能验收。
 
 - **Official product URL**: https://www.superwagie.com/
+- **Brand & mark guide**: https://www.superwagie.com/en/brand/
 - **Platform**: macOS, Windows, Linux
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/

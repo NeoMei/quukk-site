@@ -53,6 +53,10 @@
       ],
       "url": "https://www.superwagie.com/",
       "display_domain": "www.superwagie.com",
+      "brand_pages": {
+        "zh": "https://www.superwagie.com/brand/",
+        "en": "https://www.superwagie.com/en/brand/"
+      },
       "operating_system": "macOS, Windows, Linux",
       "partner_supported": true,
       "role": {
@@ -235,6 +239,10 @@
       ],
       "url": "https://www.xuangene.com/",
       "display_domain": "www.xuangene.com",
+      "brand_pages": {
+        "zh": "https://www.xuangene.com/brand/",
+        "en": "https://www.xuangene.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": false,
       "role": {
@@ -319,6 +327,10 @@
       ],
       "url": "https://knowisp.quukk.com/",
       "display_domain": "knowisp.quukk.com",
+      "brand_pages": {
+        "zh": "https://www.quukk.com/brands/knowisp/",
+        "en": "https://www.quukk.com/en/brands/knowisp/"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -505,6 +517,10 @@
       ],
       "url": "https://tender.quukk.com/",
       "display_domain": "tender.quukk.com",
+      "brand_pages": {
+        "zh": "https://tender.quukk.com/brand/",
+        "en": "https://tender.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -596,6 +612,10 @@
       ],
       "url": "https://biddinginfo.quukk.com/",
       "display_domain": "biddinginfo.quukk.com",
+      "brand_pages": {
+        "zh": "https://biddinginfo.quukk.com/brand/",
+        "en": "https://biddinginfo.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -687,7 +707,7 @@
       "display_domain": "unihub.quukk.com",
       "brand_pages": {
         "zh": "https://unihub.quukk.com/brand",
-        "en": "https://unihub.quukk.com/brand"
+        "en": "https://unihub.quukk.com/en/brand/"
       },
       "operating_system": "Web",
       "partner_supported": true,

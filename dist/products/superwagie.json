@@ -19,6 +19,10 @@
   ],
   "partner_supported": true,
   "url": "https://www.superwagie.com/",
+  "brand_pages": {
+    "zh": "https://www.superwagie.com/brand/",
+    "en": "https://www.superwagie.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/products/superwagie.html",
   "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
