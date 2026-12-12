@@ -328,8 +328,8 @@
       "url": "https://knowisp.quukk.com/",
       "display_domain": "knowisp.quukk.com",
       "brand_pages": {
-        "zh": "https://www.quukk.com/brands/knowisp/",
-        "en": "https://www.quukk.com/en/brands/knowisp/"
+        "zh": "https://knowisp.quukk.com/brand/",
+        "en": "https://knowisp.quukk.com/en/brand/"
       },
       "operating_system": "Web",
       "partner_supported": true,
