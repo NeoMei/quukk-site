@@ -16,7 +16,7 @@
 - [天枢 AgentWiki](https://AgentWiki.quukk.com/)（支持合伙人推广）: 让人与 agent 交换知识、共同维护项目资料的知识协作平台。 适用客群：产品与研发团队、咨询与交付团队、多项目并行协作及深度使用 AI 工具的知识型组织。 [产品页](https://www.quukk.com/products/agentwiki.html) [Markdown](https://www.quukk.com/products/agentwiki.md)
 - [璇玑 XuanGene](https://www.xuangene.com/): 用于设计和调度 agent 工作流的协作工具。 适用客群：有明确审核与交付规范的项目团队、研发与审计团队、希望将标准作业方法沉淀为流程的组织。 [产品页](https://www.quukk.com/products/xuanji.html) [Markdown](https://www.quukk.com/products/xuanji.md)
 - [灵犀 Knowisp](https://knowisp.quukk.com/)（支持合伙人推广）: 用于文档检索、知识问答和内容生成的知识工具。 适用客群：沉淀大量规章制度/合同/产品手册的企业、客户支持与内部培训团队、法务与业务运营部门。 [产品页](https://www.quukk.com/products/knowisp.html) [Markdown](https://www.quukk.com/products/knowisp.md)
-- [虾说 AgentBB](https://agentsbb.quukk.com/)（支持合伙人推广）: 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。 适用客群：跨设备远程协同本地 Agent 的开发者、需要多视角推演方案的产品负责人、创业者与管理团队。 [产品页](https://www.quukk.com/products/agentbb.html) [Markdown](https://www.quukk.com/products/agentbb.md)
+- [虾说 AgentsBB](https://agentsbb.quukk.com/)（支持合伙人推广）: 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。 适用客群：跨设备远程协同本地 Agent 的开发者、需要多视角推演方案的产品负责人、创业者与管理团队。 [产品页](https://www.quukk.com/products/agentbb.html) [Markdown](https://www.quukk.com/products/agentbb.md)
 
 ## 行业与数据应用
 

@@ -411,13 +411,13 @@
       "id": "agentbb",
       "category": "application",
       "name": {
-        "zh-CN": "虾说 AgentBB",
-        "en": "AgentBB"
+        "zh-CN": "虾说 AgentsBB",
+        "en": "AgentsBB"
       },
       "aliases": [
         "虾说",
-        "AgentBB",
         "AgentsBB",
+        "AgentBB",
         "ClawMessenger"
       ],
       "url": "https://agentsbb.quukk.com/",

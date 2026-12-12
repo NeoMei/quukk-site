@@ -2,11 +2,11 @@
   "schema_version": "1",
   "id": "agentbb",
   "category": "application",
-  "name": "AgentBB",
+  "name": "AgentsBB",
   "aliases": [
     "虾说",
-    "AgentBB",
     "AgentsBB",
+    "AgentBB",
     "ClawMessenger"
   ],
   "operating_system": "Web",

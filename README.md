@@ -52,14 +52,14 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 | 应用平台 | 天枢 AgentWiki | https://AgentWiki.quukk.com/ | 多 Agent 协作的共同大脑 |
 | 应用平台 | 璇玑 XuanGene | 用户提供的产品入口 http://113.249.120.24:3001/cuiqiang/issues 、产品说明与工作流编辑器截图 | 人与智能体项目协作、多智能体工作流设计 |
 | 应用平台 | 灵犀 Knowisp | https://knowisp.quukk.com/ | 文档检索与知识问答 |
-| 应用平台 | 虾说 AgentBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论与跨端协同 |
+| 应用平台 | 虾说 AgentsBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论与跨端协同 |
 | 行业应用 | 估界 Tender Radar | https://tender.quukk.com/ | 面向评估与咨询机构的招投标商机雷达 |
 | 行业应用 | 标讯雷达 BiddingInfo | https://biddinginfo.quukk.com/ | 全国全行业招投标大数据检索与竞品分析 |
 | 支撑平台 | 归一 UniHub | https://unihub.quukk.com/ | 统一身份、共享钱包与分销合伙人中心 |
 | 支撑平台 | 万流 LLMRouter | https://llmrouter.quukk.com/ | 统一 AI API 网关与管理平台 |
 | 支撑平台 | 百源 APIRouter | https://apirouter.quukk.com/ | 第三方商业数据与工具 API 计量网关 |
 
-产品中英文名称和官网地址按用户 2026-10-25 的确认统一；五款应用分别为犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentBB。联系邮箱 `quukk2026@agent.qq.com` 由用户指定。璇玑入口保留用户原始 HTTP 地址。
+产品中英文名称和官网地址按用户 2026-10-25 的确认统一；五款应用分别为犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentsBB。联系邮箱 `quukk2026@agent.qq.com` 由用户指定。璇玑入口保留用户原始 HTTP 地址。
 
 ## 界面素材
 
@@ -69,7 +69,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 - **天枢 AgentWiki**：产品仓库已有的真实知识库阅读验收截图，内容为通用“页面管理”说明，账户为“设计验收”，并非最新版本验收声明。
 - **璇玑 XuanGene**：用户提供的真实工作流编辑器截图，仅保留编辑器区域，去掉浏览器和工作空间侧栏。节点离线状态原样保留，不表示工作流执行成功。
 - **灵犀**：依据用户登录后的真实三栏界面制作静态界面示例，按用户要求加入通用文档、问答引用和内容生成示例。图内、图注及大图标题均标注示例；不是生产模型运行结果。
-- **虾说 AgentBB**：默认使用用户切换账号后提供的真实智能体会话界面，截取时避开顶部账号栏。可切换到按真实布局制作的多角色讨论示例，明确标注“界面示例”。未提交讨论话题或发起真实模型调用。
+- **虾说 AgentsBB**：默认使用用户切换账号后提供的真实智能体会话界面，截取时避开顶部账号栏。可切换到按真实布局制作的多角色讨论示例，明确标注“界面示例”。未提交讨论话题或发起真实模型调用。
 
 示例源文件与素材说明见 `design/product-refresh/`，不随静态站点部署。只有 `dist/` 的审阅后图片被部署。
 
