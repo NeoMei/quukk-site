@@ -3,7 +3,10 @@
   "site": {
     "name": "quukk",
     "url": "https://www.quukk.com/",
-    "languages": ["zh-CN", "en"],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
     "description_zh": "quukk 围绕工具、知识、流程、行业数据与模型基础设施，服务于由人与 agent 混编的智能组织。",
     "description_en": "quukk builds tools, knowledge, workflow, vertical data intelligence and model infrastructure for organizations where people and agents work together.",
     "catalog": {
@@ -30,10 +33,16 @@
       "category": "application",
       "name_zh": "犇马 SuperWagie",
       "name_en": "SuperWagie",
-      "aliases": ["犇马", "SuperWagie"],
+      "aliases": [
+        "犇马",
+        "SuperWagie"
+      ],
       "url": "https://www.superwagie.com/",
       "display_domain": "www.superwagie.com",
-      "brand_pages": {"zh": "https://www.superwagie.com/brand/", "en": "https://www.superwagie.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://www.superwagie.com/brand/",
+        "en": "https://www.superwagie.com/en/brand/"
+      },
       "operating_system": "macOS, Windows, Linux",
       "seo_headline_zh": "本地 AI 办公创作与编程工作台",
       "seo_headline_en": "Local AI Work, Writing & Coding Workspace",
@@ -60,17 +69,39 @@
       "description_zh": "本地 AI 办公与编程智能体，面向工作和创作任务。",
       "description_en": "A local AI work and coding agent for work and creation tasks.",
       "capabilities": [
-        {"id": "work-and-creation", "name_zh": "工作与创作", "name_en": "Work and creation", "status": "public_description"},
-        {"id": "local-project-workspace", "name_zh": "本地项目工作区", "name_en": "Local project workspace", "status": "public_description"}
+        {
+          "id": "work-and-creation",
+          "name_zh": "工作与创作",
+          "name_en": "Work and creation",
+          "status": "public_description"
+        },
+        {
+          "id": "local-project-workspace",
+          "name_zh": "本地项目工作区",
+          "name_en": "Local project workspace",
+          "status": "public_description"
+        }
       ],
-      "limits": ["官网目录页的介绍不等同于登录后的端到端功能验收。"],
+      "limits": [
+        "官网目录页的介绍不等同于登录后的端到端功能验收。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#superwagie", "note_zh": "官网产品介绍。", "note_en": "Official homepage product introduction."},
-        {"kind": "interface_example", "url": "https://www.quukk.com/#superwagie", "note_zh": "页面中的工作台图像标注为演示数据。", "note_en": "Workbench screenshot on homepage is marked as demo data."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#superwagie",
+          "note_zh": "官网产品介绍。",
+          "note_en": "Official homepage product introduction."
+        },
+        {
+          "kind": "interface_example",
+          "url": "https://www.quukk.com/#superwagie",
+          "note_zh": "页面中的工作台图像标注为演示数据。",
+          "note_en": "Workbench screenshot on homepage is marked as demo data."
+        }
       ]
     },
     {
@@ -78,10 +109,16 @@
       "category": "application",
       "name_zh": "天枢 AgentWiki",
       "name_en": "AgentWiki",
-      "aliases": ["天枢", "AgentWiki"],
+      "aliases": [
+        "天枢",
+        "AgentWiki"
+      ],
       "url": "https://AgentWiki.quukk.com/",
       "display_domain": "agentwiki.quukk.com",
-      "brand_pages": {"zh": "https://agentwiki.quukk.com/brand/", "en": "https://agentwiki.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://agentwiki.quukk.com/brand/",
+        "en": "https://agentwiki.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "人与 Agent 共用的团队知识协作平台",
       "seo_headline_en": "Shared Knowledge Wiki & Graph for Teams and AI Agents",
@@ -108,17 +145,39 @@
       "description_zh": "让人与 agent 交换知识、共同维护项目资料的知识协作平台。",
       "description_en": "A knowledge collaboration platform for people and agents to exchange knowledge and maintain project information.",
       "capabilities": [
-        {"id": "knowledge-collaboration", "name_zh": "知识协作", "name_en": "Knowledge collaboration", "status": "public_description"},
-        {"id": "knowledge-graph-search", "name_zh": "语义检索与知识图谱", "name_en": "Semantic search and knowledge graph", "status": "public_description"}
+        {
+          "id": "knowledge-collaboration",
+          "name_zh": "知识协作",
+          "name_en": "Knowledge collaboration",
+          "status": "public_description"
+        },
+        {
+          "id": "knowledge-graph-search",
+          "name_zh": "语义检索与知识图谱",
+          "name_en": "Semantic search and knowledge graph",
+          "status": "public_description"
+        }
       ],
-      "limits": ["公开页面不代表特定账户、权限或最新版本功能已经验收。"],
+      "limits": [
+        "公开页面不代表特定账户、权限或最新版本功能已经验收。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#agentwiki", "note_zh": "官网产品介绍。", "note_en": "Official homepage product introduction."},
-        {"kind": "interface_example", "url": "https://www.quukk.com/#agentwiki", "note_zh": "页面中的阅读界面标注为界面示例。", "note_en": "Reading interface on homepage is marked as an interface example."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#agentwiki",
+          "note_zh": "官网产品介绍。",
+          "note_en": "Official homepage product introduction."
+        },
+        {
+          "kind": "interface_example",
+          "url": "https://www.quukk.com/#agentwiki",
+          "note_zh": "页面中的阅读界面标注为界面示例。",
+          "note_en": "Reading interface on homepage is marked as an interface example."
+        }
       ]
     },
     {
@@ -126,10 +185,16 @@
       "category": "application",
       "name_zh": "璇玑 XuanGene",
       "name_en": "XuanGene",
-      "aliases": ["璇玑", "XuanGene"],
+      "aliases": [
+        "璇玑",
+        "XuanGene"
+      ],
       "url": "https://www.xuangene.com/",
       "display_domain": "www.xuangene.com",
-      "brand_pages": {"zh": "https://www.xuangene.com/brand/", "en": "https://www.xuangene.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://www.xuangene.com/brand/",
+        "en": "https://www.xuangene.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "可视化多智能体工作流与项目协作调度工具",
       "seo_headline_en": "Visual Multi-Agent Workflow & Project Orchestration Tool",
@@ -156,16 +221,33 @@
       "description_zh": "用于设计和调度 agent 工作流的协作工具。",
       "description_en": "A collaboration tool for designing and orchestrating agent workflows.",
       "capabilities": [
-        {"id": "agent-workflows", "name_zh": "agent 工作流", "name_en": "Agent workflows", "status": "public_description"}
+        {
+          "id": "agent-workflows",
+          "name_zh": "agent 工作流",
+          "name_en": "Agent workflows",
+          "status": "public_description"
+        }
       ],
-      "limits": ["工作流编辑器截图不表示工作流已经成功执行。"],
+      "limits": [
+        "工作流编辑器截图不表示工作流已经成功执行。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#xuanji", "note_zh": "官网产品介绍。", "note_en": "Official homepage product introduction."},
-        {"kind": "user_provided_product_material", "url": "https://www.quukk.com/#xuanji", "note_zh": "工作流编辑器截图中的离线状态按原样保留。", "note_en": "Workflow editor screenshot preserves its original offline indicator."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#xuanji",
+          "note_zh": "官网产品介绍。",
+          "note_en": "Official homepage product introduction."
+        },
+        {
+          "kind": "user_provided_product_material",
+          "url": "https://www.quukk.com/#xuanji",
+          "note_zh": "工作流编辑器截图中的离线状态按原样保留。",
+          "note_en": "Workflow editor screenshot preserves its original offline indicator."
+        }
       ]
     },
     {
@@ -173,10 +255,17 @@
       "category": "application",
       "name_zh": "灵犀 Knowisp",
       "name_en": "Knowisp",
-      "aliases": ["灵犀", "Knowisp", "LingXi"],
+      "aliases": [
+        "灵犀",
+        "Knowisp",
+        "LingXi"
+      ],
       "url": "https://knowisp.quukk.com/",
       "display_domain": "knowisp.quukk.com",
-      "brand_pages": {"zh": "https://www.quukk.com/brands/knowisp/", "en": "https://www.quukk.com/en/brands/knowisp/"},
+      "brand_pages": {
+        "zh": "https://www.quukk.com/brands/knowisp/",
+        "en": "https://www.quukk.com/en/brands/knowisp/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "企业文档智能检索、原文溯源问答与内容生成知识库",
       "seo_headline_en": "Enterprise Document Search & Cited Knowledge Q&A Tool",
@@ -203,28 +292,58 @@
       "description_zh": "用于文档检索、知识问答和内容生成的知识工具。",
       "description_en": "A knowledge tool for document search, question answering and content generation.",
       "capabilities": [
-        {"id": "document-search", "name_zh": "文档检索", "name_en": "Document search", "status": "public_description"},
-        {"id": "knowledge-qa", "name_zh": "知识问答", "name_en": "Knowledge Q&A", "status": "public_description"}
+        {
+          "id": "document-search",
+          "name_zh": "文档检索",
+          "name_en": "Document search",
+          "status": "public_description"
+        },
+        {
+          "id": "knowledge-qa",
+          "name_zh": "知识问答",
+          "name_en": "Knowledge Q&A",
+          "status": "public_description"
+        }
       ],
-      "limits": ["官网中的界面按示例展示，不代表生产模型调用结果。"],
+      "limits": [
+        "官网中的界面按示例展示，不代表生产模型调用结果。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#lingxi", "note_zh": "官网产品介绍。", "note_en": "Official homepage product introduction."},
-        {"kind": "interface_example", "url": "https://www.quukk.com/#lingxi", "note_zh": "知识问答和内容生成图像标注为界面示例。", "note_en": "Q&A and content generation image is marked as an interface example."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#lingxi",
+          "note_zh": "官网产品介绍。",
+          "note_en": "Official homepage product introduction."
+        },
+        {
+          "kind": "interface_example",
+          "url": "https://www.quukk.com/#lingxi",
+          "note_zh": "知识问答和内容生成图像标注为界面示例。",
+          "note_en": "Q&A and content generation image is marked as an interface example."
+        }
       ]
     },
     {
       "id": "agentbb",
       "category": "application",
-      "name_zh": "虾说 AgentBB",
-      "name_en": "AgentBB",
-      "aliases": ["虾说", "AgentBB", "AgentsBB", "ClawMessenger"],
+      "name_zh": "虾说 AgentsBB",
+      "name_en": "AgentsBB",
+      "aliases": [
+        "虾说",
+        "AgentsBB",
+        "AgentBB",
+        "ClawMessenger"
+      ],
       "url": "https://agentsbb.quukk.com/",
       "display_domain": "agentsbb.quukk.com",
-      "brand_pages": {"zh": "https://agentsbb.quukk.com/brand/", "en": "https://agentsbb.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://agentsbb.quukk.com/brand/",
+        "en": "https://agentsbb.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "多 AI 智能体圆桌讨论与跨端协同平台",
       "seo_headline_en": "Multi-Agent Roundtable Discussion & Cross-Device Sync Platform",
@@ -251,17 +370,39 @@
       "description_zh": "支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。",
       "description_en": "A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.",
       "capabilities": [
-        {"id": "multi-agent-discussion", "name_zh": "多智能体讨论", "name_en": "Multi-agent discussion", "status": "public_description"},
-        {"id": "discussion-checkpoints", "name_zh": "检查点与讨论纪要", "name_en": "Checkpoints and discussion minutes", "status": "public_description"}
+        {
+          "id": "multi-agent-discussion",
+          "name_zh": "多智能体讨论",
+          "name_en": "Multi-agent discussion",
+          "status": "public_description"
+        },
+        {
+          "id": "discussion-checkpoints",
+          "name_zh": "检查点与讨论纪要",
+          "name_en": "Checkpoints and discussion minutes",
+          "status": "public_description"
+        }
       ],
-      "limits": ["官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。"],
+      "limits": [
+        "官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#xiashuo", "note_zh": "官网产品介绍。", "note_en": "Official homepage product introduction."},
-        {"kind": "interface_example", "url": "https://www.quukk.com/#xiashuo", "note_zh": "页面区分实际界面与讨论示例。", "note_en": "Homepage distinguishes actual UI from discussion examples."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#xiashuo",
+          "note_zh": "官网产品介绍。",
+          "note_en": "Official homepage product introduction."
+        },
+        {
+          "kind": "interface_example",
+          "url": "https://www.quukk.com/#xiashuo",
+          "note_zh": "页面区分实际界面与讨论示例。",
+          "note_en": "Homepage distinguishes actual UI from discussion examples."
+        }
       ]
     },
     {
@@ -269,10 +410,18 @@
       "category": "industry",
       "name_zh": "估界 Tender Radar",
       "name_en": "Tender Radar",
-      "aliases": ["估界", "估界·招投标商机助手", "估界·招投标商机雷达", "Tender Radar"],
+      "aliases": [
+        "估界",
+        "估界·招投标商机助手",
+        "估界·招投标商机雷达",
+        "Tender Radar"
+      ],
       "url": "https://tender.quukk.com/",
       "display_domain": "tender.quukk.com",
-      "brand_pages": {"zh": "https://tender.quukk.com/brand/", "en": "https://tender.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://tender.quukk.com/brand/",
+        "en": "https://tender.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "评估与造价咨询行业全国招投标商机雷达",
       "seo_headline_en": "Appraisal & Valuation Industry National Tender Intelligence Radar",
@@ -298,17 +447,39 @@
       "description_zh": "面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。",
       "description_en": "A national tender monitoring, award intelligence and company profiling system for appraisal, valuation and consulting firms.",
       "capabilities": [
-        {"id": "appraisal-tender-monitoring", "name_zh": "评估行业标讯盯盘", "name_en": "Appraisal tender monitoring", "status": "public_description"},
-        {"id": "buyer-competitor-profiling", "name_zh": "甲乙方与同行画像", "name_en": "Buyer and competitor profiling", "status": "public_description"}
+        {
+          "id": "appraisal-tender-monitoring",
+          "name_zh": "评估行业标讯盯盘",
+          "name_en": "Appraisal tender monitoring",
+          "status": "public_description"
+        },
+        {
+          "id": "buyer-competitor-profiling",
+          "name_zh": "甲乙方与同行画像",
+          "name_en": "Buyer and competitor profiling",
+          "status": "public_description"
+        }
       ],
-      "limits": ["标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。"],
+      "limits": [
+        "标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/products/", "note_zh": "quukk 全系产品目录公开介绍。", "note_en": "Public product catalog description on quukk."},
-        {"kind": "public_site_copy", "url": "https://tender.quukk.com/", "note_zh": "估界产品正式站点入口。", "note_en": "Official Tender Radar web application entry."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/products/",
+          "note_zh": "quukk 全系产品目录公开介绍。",
+          "note_en": "Public product catalog description on quukk."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://tender.quukk.com/",
+          "note_zh": "估界产品正式站点入口。",
+          "note_en": "Official Tender Radar web application entry."
+        }
       ]
     },
     {
@@ -316,10 +487,18 @@
       "category": "industry",
       "name_zh": "标讯雷达 BiddingInfo",
       "name_en": "BiddingInfo",
-      "aliases": ["标讯雷达", "标讯雷达·招投标情报台", "通用招投标信息查询", "BiddingInfo"],
+      "aliases": [
+        "标讯雷达",
+        "标讯雷达·招投标情报台",
+        "通用招投标信息查询",
+        "BiddingInfo"
+      ],
       "url": "https://biddinginfo.quukk.com/",
       "display_domain": "biddinginfo.quukk.com",
-      "brand_pages": {"zh": "https://biddinginfo.quukk.com/brand/", "en": "https://biddinginfo.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://biddinginfo.quukk.com/brand/",
+        "en": "https://biddinginfo.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "全国全行业招投标信息查询与竞争对手分析平台",
       "seo_headline_en": "Nationwide Cross-Industry Tender Search & Competitor Analysis Platform",
@@ -345,17 +524,39 @@
       "description_zh": "全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。",
       "description_en": "A nationwide cross-industry tender search, project lifecycle tracking and competitor analysis platform.",
       "capabilities": [
-        {"id": "national-tender-search", "name_zh": "全行业招中标检索", "name_en": "Cross-industry tender and award search", "status": "public_description"},
-        {"id": "project-lifecycle-tracking", "name_zh": "项目周期与竞品追踪", "name_en": "Project lifecycle and competitor tracking", "status": "public_description"}
+        {
+          "id": "national-tender-search",
+          "name_zh": "全行业招中标检索",
+          "name_en": "Cross-industry tender and award search",
+          "status": "public_description"
+        },
+        {
+          "id": "project-lifecycle-tracking",
+          "name_zh": "项目周期与竞品追踪",
+          "name_en": "Project lifecycle and competitor tracking",
+          "status": "public_description"
+        }
       ],
-      "limits": ["标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"],
+      "limits": [
+        "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/products/", "note_zh": "quukk 全系产品目录公开介绍。", "note_en": "Public product catalog description on quukk."},
-        {"kind": "public_site_copy", "url": "https://biddinginfo.quukk.com/", "note_zh": "标讯雷达产品正式站点入口。", "note_en": "Official BiddingInfo web application entry."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/products/",
+          "note_zh": "quukk 全系产品目录公开介绍。",
+          "note_en": "Public product catalog description on quukk."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://biddinginfo.quukk.com/",
+          "note_zh": "标讯雷达产品正式站点入口。",
+          "note_en": "Official BiddingInfo web application entry."
+        }
       ]
     },
     {
@@ -363,10 +564,16 @@
       "category": "support",
       "name_zh": "归一 UniHub",
       "name_en": "UniHub",
-      "aliases": ["归一", "UniHub"],
+      "aliases": [
+        "归一",
+        "UniHub"
+      ],
       "url": "https://unihub.quukk.com/",
       "display_domain": "unihub.quukk.com",
-      "brand_pages": {"zh": "https://unihub.quukk.com/brand", "en": "https://unihub.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://unihub.quukk.com/brand",
+        "en": "https://unihub.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "统一账户、共享钱包、企业席位与分销合伙人推广中心",
       "seo_headline_en": "Unified Account, Shared Wallet, Team Seats & Partner Referral Hub",
@@ -392,17 +599,39 @@
       "description_zh": "统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。",
       "description_en": "A support platform for managing personal and team accounts, product memberships, shared wallets, quotas and partner referrals.",
       "capabilities": [
-        {"id": "identity-and-access", "name_zh": "身份与访问", "name_en": "Identity and access", "status": "public_description"},
-        {"id": "partner-distribution", "name_zh": "共享钱包与合伙人推广", "name_en": "Shared wallet and partner distribution", "status": "public_description"}
+        {
+          "id": "identity-and-access",
+          "name_zh": "身份与访问",
+          "name_en": "Identity and access",
+          "status": "public_description"
+        },
+        {
+          "id": "partner-distribution",
+          "name_zh": "共享钱包与合伙人推广",
+          "name_en": "Shared wallet and partner distribution",
+          "status": "public_description"
+        }
       ],
-      "limits": ["官网目录页的介绍不等同于账户权限或真实支付流程验收。"],
+      "limits": [
+        "官网目录页的介绍不等同于账户权限或真实支付流程验收。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#unihub", "note_zh": "官网支撑平台介绍。", "note_en": "Official homepage support platform introduction."},
-        {"kind": "public_site_copy", "url": "https://unihub.quukk.com/partner", "note_zh": "归一全生态分销合伙人公开入口。", "note_en": "UniHub ecosystem partner program landing page."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#unihub",
+          "note_zh": "官网支撑平台介绍。",
+          "note_en": "Official homepage support platform introduction."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://unihub.quukk.com/partner",
+          "note_zh": "归一全生态分销合伙人公开入口。",
+          "note_en": "UniHub ecosystem partner program landing page."
+        }
       ]
     },
     {
@@ -410,10 +639,16 @@
       "category": "support",
       "name_zh": "万流 LLMRouter",
       "name_en": "LLMRouter",
-      "aliases": ["万流", "LLMRouter"],
+      "aliases": [
+        "万流",
+        "LLMRouter"
+      ],
       "url": "https://llmrouter.quukk.com/",
       "display_domain": "llmrouter.quukk.com",
-      "brand_pages": {"zh": "https://llmrouter.quukk.com/brand/", "en": "https://llmrouter.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://llmrouter.quukk.com/brand/",
+        "en": "https://llmrouter.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "统一大模型 API 网关、模型路由与用量管理平台",
       "seo_headline_en": "Unified Multi-Vendor LLM API Gateway, Routing & Token Metering",
@@ -439,16 +674,33 @@
       "description_zh": "统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。",
       "description_en": "A unified AI API gateway and management platform for model routing, calls and usage management.",
       "capabilities": [
-        {"id": "model-routing", "name_zh": "模型路由", "name_en": "Model routing", "status": "public_description"},
-        {"id": "usage-management", "name_zh": "调用与用量管理", "name_en": "Call and usage management", "status": "public_description"}
+        {
+          "id": "model-routing",
+          "name_zh": "模型路由",
+          "name_en": "Model routing",
+          "status": "public_description"
+        },
+        {
+          "id": "usage-management",
+          "name_zh": "调用与用量管理",
+          "name_en": "Call and usage management",
+          "status": "public_description"
+        }
       ],
-      "limits": ["官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。"],
+      "limits": [
+        "官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://www.quukk.com/#llmrouter", "note_zh": "官网支撑平台介绍。", "note_en": "Official homepage support platform introduction."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#llmrouter",
+          "note_zh": "官网支撑平台介绍。",
+          "note_en": "Official homepage support platform introduction."
+        }
       ]
     },
     {
@@ -456,10 +708,18 @@
       "category": "support",
       "name_zh": "百源 APIRouter",
       "name_en": "APIRouter",
-      "aliases": ["百源", "APIRouter", "百源 APIRouter", "APIRouter 数据接口网关"],
+      "aliases": [
+        "百源",
+        "APIRouter",
+        "百源 APIRouter",
+        "APIRouter 数据接口网关"
+      ],
       "url": "https://apirouter.quukk.com/",
       "display_domain": "apirouter.quukk.com",
-      "brand_pages": {"zh": "https://apirouter.quukk.com/brand/", "en": "https://apirouter.quukk.com/en/brand/"},
+      "brand_pages": {
+        "zh": "https://apirouter.quukk.com/brand/",
+        "en": "https://apirouter.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "seo_headline_zh": "第三方商业数据与工具 API 统一缓存与二阶段计费网关",
       "seo_headline_en": "Third-Party Commercial Data & Tool API Caching and Metered Gateway",
@@ -485,18 +745,45 @@
       "description_zh": "面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。",
       "description_en": "A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.",
       "capabilities": [
-        {"id": "commercial-api-routing", "name_zh": "商业数据 API 统一转接", "name_en": "Commercial data API routing", "status": "public_description"},
-        {"id": "metered-api-caching", "name_zh": "智能缓存与二阶段计量", "name_en": "Smart caching and two-phase metering", "status": "public_description"}
+        {
+          "id": "commercial-api-routing",
+          "name_zh": "商业数据 API 统一转接",
+          "name_en": "Commercial data API routing",
+          "status": "public_description"
+        },
+        {
+          "id": "metered-api-caching",
+          "name_zh": "智能缓存与二阶段计量",
+          "name_en": "Smart caching and two-phase metering",
+          "status": "public_description"
+        }
       ],
-      "limits": ["公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。"],
+      "limits": [
+        "公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。"
+      ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
       "last_verified": "2026-12-12",
       "evidence": [
-        {"kind": "public_site_copy", "url": "https://apirouter.quukk.com/", "note_zh": "百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。", "note_en": "Official Baiyuan APIRouter product homepage and 14-route commercial data catalog."},
-        {"kind": "public_site_copy", "url": "https://apirouter.quukk.com/docs/", "note_zh": "百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。", "note_en": "Baiyuan APIRouter developer documentation and integration reference."},
-        {"kind": "public_site_copy", "url": "https://apirouter.quukk.com/brand/", "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。", "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."}
+        {
+          "kind": "public_site_copy",
+          "url": "https://apirouter.quukk.com/",
+          "note_zh": "百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。",
+          "note_en": "Official Baiyuan APIRouter product homepage and 14-route commercial data catalog."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://apirouter.quukk.com/docs/",
+          "note_zh": "百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。",
+          "note_en": "Baiyuan APIRouter developer documentation and integration reference."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://apirouter.quukk.com/brand/",
+          "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。",
+          "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."
+        }
       ]
     }
   ]

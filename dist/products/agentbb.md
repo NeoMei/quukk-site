@@ -1,4 +1,4 @@
-# 虾说 AgentBB
+# 虾说 AgentsBB
 
 支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。
 

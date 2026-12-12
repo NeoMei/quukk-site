@@ -27,13 +27,13 @@ const products = {
   superwagie: { name: isEnglish ? 'SuperWagie' : '犇马 SuperWagie', url: 'https://www.superwagie.com/' },
   agentwiki: { name: isEnglish ? 'AgentWiki' : '天枢 AgentWiki', url: 'https://AgentWiki.quukk.com/' },
   xuanji: { name: isEnglish ? 'XuanGene' : '璇玑 XuanGene', url: 'https://www.xuangene.com/' },
-  xiashuo: { name: isEnglish ? 'AgentBB' : '虾说 AgentBB', url: 'https://agentsbb.quukk.com/' },
+  xiashuo: { name: isEnglish ? 'AgentsBB' : '虾说 AgentsBB', url: 'https://agentsbb.quukk.com/' },
   lingxi: { name: isEnglish ? 'Knowisp' : '灵犀 Knowisp', url: 'https://knowisp.quukk.com/' }
 };
 const scenarios = isEnglish ? {
-  create: { title: 'Work is piling up and nobody has a clear next step.', description: 'Discuss the open questions in AgentBB, then take the task into SuperWagie and drive it to something deliverable.', products: ['xiashuo', 'superwagie'] },
+  create: { title: 'Work is piling up and nobody has a clear next step.', description: 'Discuss the open questions in AgentsBB, then take the task into SuperWagie and drive it to something deliverable.', products: ['xiashuo', 'superwagie'] },
   knowledge: { title: 'Answers exist somewhere. Nobody can find them.', description: 'Put decisions and project context into AgentWiki so people and agents read the same material; use Knowisp to reach specific documents with traceable sources.', products: ['agentwiki', 'lingxi'] },
-  team: { title: 'Everyone is busy. It is unclear who owns what.', description: 'Settle roles, inputs and outputs in XuanGene, keep the reasoning in AgentBB, and record decisions in AgentWiki.', products: ['xuanji', 'xiashuo', 'agentwiki'] },
+  team: { title: 'Everyone is busy. It is unclear who owns what.', description: 'Settle roles, inputs and outputs in XuanGene, keep the reasoning in AgentsBB, and record decisions in AgentWiki.', products: ['xuanji', 'xiashuo', 'agentwiki'] },
   build: { title: 'The same job is solved from scratch every time.', description: 'Fix the method in XuanGene with roles, review and rework branches, and reuse it as a subflow for the next task.', products: ['xuanji', 'agentwiki'] }
 } : {
   create: { title: '活堆着，下一步没人说得清。', description: '先用虾说把待定问题摊开，再把任务带进犇马，推进到能拿得出手的交付物。', products: ['xiashuo', 'superwagie'] },

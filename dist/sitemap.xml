@@ -57,6 +57,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.quukk.com/brand.html" />
   </url>
   <url>
+    <loc>https://www.quukk.com/brands/knowisp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/brands/knowisp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.quukk.com/en/brands/knowisp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.quukk.com/brands/knowisp/" />
+  </url>
+  <url>
+    <loc>https://www.quukk.com/en/brands/knowisp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/brands/knowisp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.quukk.com/en/brands/knowisp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.quukk.com/brands/knowisp/" />
+  </url>
+  <url>
     <loc>https://www.quukk.com/products/superwagie.html</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/superwagie.html" />
@@ -195,13 +209,5 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/apirouter.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.quukk.com/en/products/apirouter.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/apirouter.html" />
-  </url>
-  <url>
-    <loc>https://www.quukk.com/brands/knowisp/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.quukk.com/en/brands/knowisp/</loc>
-    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

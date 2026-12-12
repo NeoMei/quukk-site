@@ -135,7 +135,7 @@
   - public_site_copy: https://www.quukk.com/#lingxi 官网产品介绍。
   - interface_example: https://www.quukk.com/#lingxi 知识问答和内容生成图像标注为界面示例。
 
-### AgentBB / 虾说 AgentBB
+### AgentsBB / 虾说 AgentsBB
 
 - ID: agentbb
 - Official URL: https://agentsbb.quukk.com/

@@ -925,7 +925,7 @@ def catalog_faqs(is_english: bool) -> list[tuple[str, str]]:
         return [
             (
                 "What products are included in the quukk ecosystem?",
-                "quukk offers 10 live products across three layers: five core AI productivity and collaboration apps (SuperWagie, AgentWiki, XuanGene, Knowisp and AgentBB), two vertical tender intelligence apps (Tender Radar for appraisal firms and BiddingInfo for all-industry bidding), and three core infrastructure platforms (UniHub, LLMRouter and APIRouter).",
+                "quukk offers 10 live products across three layers: five core AI productivity and collaboration apps (SuperWagie, AgentWiki, XuanGene, Knowisp and AgentsBB), two vertical tender intelligence apps (Tender Radar for appraisal firms and BiddingInfo for all-industry bidding), and three core infrastructure platforms (UniHub, LLMRouter and APIRouter).",
             ),
             (
                 "What is the difference between Tender Radar and BiddingInfo?",
@@ -943,7 +943,7 @@ def catalog_faqs(is_english: bool) -> list[tuple[str, str]]:
     return [
         (
             "quukk 旗下目前有哪些产品？分别适合什么业务需求？",
-            "quukk 当前提供 10 款在线产品与平台，分为三层：5 款重点 AI 应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机知识库、璇玑 XuanGene 多智能体流程、灵犀 Knowisp 文档溯源问答、虾说 AgentBB 多角色圆桌）、2 款招投标数据应用（估界 Tender Radar 与标讯雷达 BiddingInfo），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。",
+            "quukk 当前提供 10 款在线产品与平台，分为三层：5 款重点 AI 应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机知识库、璇玑 XuanGene 多智能体流程、灵犀 Knowisp 文档溯源问答、虾说 AgentsBB 多角色圆桌）、2 款招投标数据应用（估界 Tender Radar 与标讯雷达 BiddingInfo），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。",
         ),
         (
             "「估界」与「标讯雷达」两款招投标产品有什么区别？经销商该如何推荐？",
@@ -1098,7 +1098,7 @@ def catalog_jsonld(data: dict[str, Any], language: str) -> dict[str, Any]:
                     else "quukk 产品列表与推广目录｜AI 办公智能体、企业知识库、招投标商机雷达与大模型网关"
                 ),
                 "description": (
-                    "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, XuanGene workflows, Knowisp cited Q&A, AgentBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
+                    "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, XuanGene workflows, Knowisp cited Q&A, AgentsBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
                     if is_english
                     else "quukk 全系 10 款 AI 与企业数据产品总览：涵盖犇马 SuperWagie 本地办公编程智能体、天枢 AgentWiki 人机知识库、璇玑多智能体工作流、灵犀文档溯源问答、虾说多角色圆桌、估界评估标讯雷达、标讯雷达全行业招投标查询，以及归一 UniHub 统一账户分销与万流/百源网关。"
                 ),
@@ -1169,12 +1169,12 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
         en_title = "quukk Product Catalog | AI Workspace, Team Wiki, Tender Radar & Unified LLM Gateways"
         en_desc = (
             "Browse all 10 quukk products: SuperWagie local AI agent, AgentWiki knowledge platform, "
-            "XuanGene workflows, Knowisp cited Q&A, AgentBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
+            "XuanGene workflows, Knowisp cited Q&A, AgentsBB roundtables, Tender Radar, BiddingInfo, UniHub, LLMRouter and APIRouter."
         )
         en_keywords = (
             "quukk products,AI workspace,local coding agent,team AI wiki,multi-agent workflow,cited document Q&A,"
             "multi-agent roundtable,China tender radar,appraisal bidding intelligence,unified LLM API gateway,"
-            "AI software partner program,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentBB,Tender Radar,BiddingInfo,UniHub,LLMRouter,APIRouter"
+            "AI software partner program,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentsBB,Tender Radar,BiddingInfo,UniHub,LLMRouter,APIRouter"
         )
         return f'''<!doctype html>
 <html lang="en">
@@ -1256,7 +1256,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
         <dl class="catalog-board-groups">
           <div>
             <dt><a href="#section-application">01 · Core AI applications ({len(apps)})</a></dt>
-            <dd>SuperWagie · AgentWiki · XuanGene · Knowisp · AgentBB</dd>
+            <dd>SuperWagie · AgentWiki · XuanGene · Knowisp · AgentsBB</dd>
           </div>
           <div>
             <dt><a href="#section-industry">02 · Industry &amp; data apps ({len(industry)})</a></dt>
@@ -1347,7 +1347,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
           <li>
             <span class="step-num">02</span>
             <h3>Share targeted or universal links</h3>
-            <p>Select any connected app (SuperWagie, AgentWiki, Knowisp, AgentBB, Tender Radar or BiddingInfo) to generate a product-specific referral link &amp; QR code, or share one universal ecosystem link.</p>
+            <p>Select any connected app (SuperWagie, AgentWiki, Knowisp, AgentsBB, Tender Radar or BiddingInfo) to generate a product-specific referral link &amp; QR code, or share one universal ecosystem link.</p>
           </li>
           <li>
             <span class="step-num">03</span>
@@ -1383,7 +1383,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
     zh_keywords = (
         "quukk产品列表,quukk推广目录,AI办公智能体,本地AI编程工具,企业AI知识库,多智能体工作流,文档问答知识库,多智能体圆桌,"
         "全国招投标信息查询,评估行业招投标商机雷达,大模型API网关,AI软件分销合伙人,犇马 SuperWagie,天枢 AgentWiki,"
-        "璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,百源 APIRouter"
+        "璇玑 XuanGene,灵犀 Knowisp,虾说 AgentsBB,估界 Tender Radar,标讯雷达 BiddingInfo,归一 UniHub,万流 LLMRouter,百源 APIRouter"
     )
     return f'''<!doctype html>
 <html lang="zh-CN">
@@ -1465,7 +1465,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
         <dl class="catalog-board-groups">
           <div>
             <dt><a href="#section-application">01 · 重点推广应用（{len(apps)} 款）</a></dt>
-            <dd>犇马 SuperWagie · 天枢 AgentWiki · 璇玑 XuanGene · 灵犀 Knowisp · 虾说 AgentBB</dd>
+            <dd>犇马 SuperWagie · 天枢 AgentWiki · 璇玑 XuanGene · 灵犀 Knowisp · 虾说 AgentsBB</dd>
           </div>
           <div>
             <dt><a href="#section-industry">02 · 行业与数据应用（{len(industry)} 款）</a></dt>
@@ -1618,6 +1618,7 @@ def write_sitemap(data: dict[str, Any]) -> None:
     add_pair("/products/", "/en/products/", latest)
     add_pair("/glossary.html", "/en/glossary.html", latest)
     add_pair("/brand.html", "/en/brand.html", latest)
+    add_pair("/brands/knowisp/", "/en/brands/knowisp/", latest)
     for product in data["products"]:
         add_pair(f"/products/{product['id']}.html", f"/en/products/{product['id']}.html", product["last_verified"])
 
