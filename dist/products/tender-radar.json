@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "id": "tender-radar",
+  "category": "industry",
+  "name": "估界 Tender Radar",
+  "aliases": [
+    "估界",
+    "估界·招投标商机助手",
+    "估界·招投标商机雷达",
+    "Tender Radar"
+  ],
+  "role": "评估行业标讯雷达 · 垂直商机情报",
+  "tagline": "专为评估、估价、审价与咨询机构打造的全国招投标商机自动盯盘、中标情报与企业画像系统。",
+  "description": "面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。",
+  "audience": "房地产/土地/资产评估公司、工程造价与审价事务所、第三方咨询机构负责人、市场部与投标团队",
+  "highlights": [
+    "评估行业专属去噪：内置评估/估价/审价专业场景预设与噪声过滤，精准捕捉全国每日新增评估采购商机",
+    "招中标全链路穿透：覆盖招标公告、预算金额、标书附件、中标成交结果及深度结构化评审信息",
+    "业主与竞争对手画像：一键追踪甲方历史发标规律、同行机构中标战绩与上下游客商合作关系"
+  ],
+  "partner_supported": true,
+  "url": "https://tender.quukk.com/",
+  "detail_page": "https://www.quukk.com/products/tender-radar.html",
+  "catalog_page": "https://www.quukk.com/products/",
+  "capabilities": [
+    {
+      "id": "appraisal-tender-monitoring",
+      "name": "评估行业标讯盯盘",
+      "status": "public_description"
+    },
+    {
+      "id": "buyer-competitor-profiling",
+      "name": "甲乙方与同行画像",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-12",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/products/",
+      "note_zh": "quukk 全系产品目录公开介绍。",
+      "note_en": "Public product catalog description on quukk."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://tender.quukk.com/",
+      "note_zh": "估界产品正式站点入口。",
+      "note_en": "Official Tender Radar web application entry."
+    }
+  ]
+}

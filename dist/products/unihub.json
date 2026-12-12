@@ -7,13 +7,28 @@
     "归一",
     "UniHub"
   ],
-  "description": "统一管理个人与团队账户、产品会员和模型额度的支撑平台。",
+  "role": "统一账户、共享钱包与合伙人推广底座",
+  "tagline": "一个身份连接全生态产品，集中承载会员订购、共享钱包、企业席位管控与分销合伙人推广结算。",
+  "description": "统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。",
+  "audience": "跨多款产品使用的个人用户、统一采购管理席位的企业管理员，以及推广 quukk 全系产品的经销商与合伙人",
+  "highlights": [
+    "统一身份与共享钱包：一套账号单点通行已接入生态应用，集中管理个人钱包余额、产品会员与积分加量包",
+    "企业团队席位与额度管控：支持创建企业组织、按产品分配成员席位、设定周期消费限额与查看财务账单",
+    "全生态分销合伙人中心：自助开通获取专属邀请码、单品定向推广链接与可嵌头像二维码，一次绑定全生态通用"
+  ],
+  "partner_supported": true,
   "url": "https://unihub.quukk.com/",
   "detail_page": "https://www.quukk.com/products/unihub.html",
+  "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
     {
       "id": "identity-and-access",
       "name": "身份与访问",
+      "status": "public_description"
+    },
+    {
+      "id": "partner-distribution",
+      "name": "共享钱包与合伙人推广",
       "status": "public_description"
     }
   ],
@@ -23,12 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#unihub",
-      "note_zh": "官网支撑平台介绍。"
+      "note_zh": "官网支撑平台介绍。",
+      "note_en": "Official homepage support platform introduction."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://unihub.quukk.com/partner",
+      "note_zh": "归一全生态分销合伙人公开入口。",
+      "note_en": "UniHub ecosystem partner program landing page."
     }
   ]
 }

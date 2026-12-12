@@ -1,0 +1,50 @@
+{
+  "schema_version": "1",
+  "id": "apirouter",
+  "category": "support",
+  "name": "APIRouter",
+  "aliases": [
+    "APIRouter",
+    "APIRouter 数据接口网关"
+  ],
+  "role": "Commercial data & tool API billing gateway",
+  "tagline": "Unified proxy, smart burst caching and two-phase metered settlement gateway for third-party commercial data APIs.",
+  "description": "A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.",
+  "audience": "Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs",
+  "highlights": [
+    "Zero raw-key exposure: proxy commercial data APIs through unified UniHub credentials instead of raw vendor keys",
+    "Business-status assertion & hold release: auto-release credit holds on upstream errors and bill polling tasks once",
+    "Singleflight & smart response cache: deduplicate concurrent lookups to cut latency and protect upstream quotas"
+  ],
+  "partner_supported": false,
+  "url": "https://apirouter.quukk.com/",
+  "detail_page": "https://www.quukk.com/en/products/apirouter.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
+  "capabilities": [
+    {
+      "id": "commercial-api-routing",
+      "name": "Commercial data API routing",
+      "status": "public_description"
+    },
+    {
+      "id": "metered-api-caching",
+      "name": "Smart caching and two-phase metering",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-12",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/products/",
+      "note_zh": "quukk 全系产品目录支撑底座介绍。",
+      "note_en": "Public product catalog infrastructure description on quukk."
+    }
+  ]
+}

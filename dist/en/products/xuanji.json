@@ -7,9 +7,19 @@
     "璇玑",
     "XuanGene"
   ],
+  "role": "Multi-agent workflow · Process orchestration",
+  "tagline": "Visually orchestrate role handoffs, review gates and reusable subflows for multi-agent team workflows.",
   "description": "A collaboration tool for designing and orchestrating agent workflows.",
+  "audience": "Project teams with review standards, engineering and audit groups, and organizations turning SOPs into reusable workflows",
+  "highlights": [
+    "Tasks and workflows together: manage assignments, progress tracking and agent workflows in one project",
+    "Explicit review & rework branches: connect execution and audit nodes with clear approval or revision paths",
+    "Modular subflow reuse: package recurring workflow stages as subflows to reuse across future projects"
+  ],
+  "partner_supported": false,
   "url": "https://www.xuangene.com/",
   "detail_page": "https://www.quukk.com/en/products/xuanji.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "agent-workflows",
@@ -23,17 +33,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "user_provided_product_material",
       "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "工作流编辑器截图中的离线状态按原样保留。"
+      "note_zh": "工作流编辑器截图中的离线状态按原样保留。",
+      "note_en": "Workflow editor screenshot preserves its original offline indicator."
     }
   ]
 }

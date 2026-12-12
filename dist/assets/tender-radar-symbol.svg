@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="估界 Tender Radar">
+  <title>估界 Tender Radar</title>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1E293B"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#F59E0B" stroke-width="2.4" opacity="0.32"/>
+  <circle cx="32" cy="32" r="11.5" fill="none" stroke="#F59E0B" stroke-width="2.4" opacity="0.65"/>
+  <path d="M32 32 L45.5 18.5 A19 19 0 0 1 51 32 Z" fill="#F59E0B" opacity="0.28"/>
+  <path d="M32 32 L45.5 18.5" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3.6" fill="#FBBF24"/>
+  <circle cx="41" cy="23" r="2.6" fill="#FEF3C7"/>
+</svg>

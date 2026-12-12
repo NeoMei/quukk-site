@@ -7,9 +7,19 @@
     "万流",
     "LLMRouter"
   ],
+  "role": "Unified LLM API gateway · Routing & metering",
+  "tagline": "Aggregate mainstream foundation models behind one OpenAI-compatible gateway with unified routing and token metering.",
   "description": "A unified AI API gateway and management platform for model routing, calls and usage management.",
+  "audience": "AI product engineering teams and enterprise developers standardizing multi-vendor LLM API routing and cost control",
+  "highlights": [
+    "Many models, one endpoint: access chat, reasoning, embedding, rerank and multimodal models via standard APIs",
+    "UniHub billing integration: authenticate with app-scoped keys and two-phase credit holds without scattered keys",
+    "Channel health & usage observability: track route availability, latency and token consumption in one console"
+  ],
+  "partner_supported": false,
   "url": "https://llmrouter.quukk.com/",
   "detail_page": "https://www.quukk.com/en/products/llmrouter.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "model-routing",
@@ -28,12 +38,13 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#llmrouter",
-      "note_zh": "官网支撑平台介绍。"
+      "note_zh": "官网支撑平台介绍。",
+      "note_en": "Official homepage support platform introduction."
     }
   ]
 }

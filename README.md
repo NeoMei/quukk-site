@@ -14,8 +14,10 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 ## 文件
 
-- `dist/index.html`：公司介绍、七款产品与联系入口。
+- `dist/index.html`：公司介绍、智能组织与重点产品入口。
 - `dist/en/index.html`：完整英文首页，独立静态页面。
+- `dist/products/index.html`、`dist/en/products/index.html`：中英文全系产品列表与渠道推广目录页（`/products/` 与 `/en/products/`），按重点推广应用、行业与数据应用、支撑底座三大分区展示 10 款产品的定位、适用客群、核心卖点、直达链接与归一合伙人推广入口。
+- `dist/products-catalog.css`、`dist/products-catalog.js`：产品列表页响应式排版、按分类/合伙人推广状态即时筛选、关键词检索、一键复制网址与界面大图预览。
 - `dist/language.js`、`dist/language.css`：语言切换、偏好记忆、章节位置保留及英文排版。
 - `dist/styles.css`：基础响应式样式。
 - `dist/hero-refresh.css`、`dist/product-shots.css`：新版产品展台首屏、能力说明与使用示例、辅助截图和大图查看器。
@@ -50,9 +52,12 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 | 应用平台 | 天枢 AgentWiki | https://AgentWiki.quukk.com/ | 多 Agent 协作的共同大脑 |
 | 应用平台 | 璇玑 XuanGene | 用户提供的产品入口 http://113.249.120.24:3001/cuiqiang/issues 、产品说明与工作流编辑器截图 | 人与智能体项目协作、多智能体工作流设计 |
 | 应用平台 | 灵犀 Knowisp | https://knowisp.quukk.com/ | 文档检索与知识问答 |
-| 应用平台 | 虾说 AgentBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论 |
-| 支撑平台 | UniHub | https://unihub.quukk.com/ | 统一身份与账户中心 |
+| 应用平台 | 虾说 AgentBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论与跨端协同 |
+| 行业应用 | 估界 Tender Radar | https://tender.quukk.com/ | 面向评估与咨询机构的招投标商机雷达 |
+| 行业应用 | 标讯雷达 BiddingInfo | https://biddinginfo.quukk.com/ | 全国全行业招投标大数据检索与竞品分析 |
+| 支撑平台 | UniHub | https://unihub.quukk.com/ | 统一身份、共享钱包与分销合伙人中心 |
 | 支撑平台 | LLMRouter | https://llmrouter.quukk.com/ | 统一 AI API 网关与管理平台 |
+| 支撑平台 | APIRouter | https://apirouter.quukk.com/ | 第三方商业数据与工具 API 计量网关 |
 
 产品中英文名称和官网地址按用户 2026-10-25 的确认统一；五款应用分别为犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentBB。联系邮箱 `quukk2026@agent.qq.com` 由用户指定。璇玑入口保留用户原始 HTTP 地址。
 
@@ -102,7 +107,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 - `dist/llms.txt`：简明的人工策展索引；它是社区约定，不是权限控制或训练退出机制。
 - `dist/llms-full.txt`：方便模型批量读取的扩展文本，仍需以页面和证据为准。
 - `dist/agent-manifest.json`：产品、能力、限制、官方入口、证据类型和最后核验日期的机器可读目录。
-- `dist/products/`、`dist/en/products/`：每个产品的中英文 HTML、Markdown 和 JSON 衍生页。
+- `dist/products/`、`dist/en/products/`：中英文全系产品列表总览页（`index.html`）以及每个产品的 HTML、Markdown 和 JSON 衍生页。
 
 更新产品事实后运行：
 

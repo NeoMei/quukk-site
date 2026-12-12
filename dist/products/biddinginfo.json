@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "id": "biddinginfo",
+  "category": "industry",
+  "name": "标讯雷达 BiddingInfo",
+  "aliases": [
+    "标讯雷达",
+    "标讯雷达·招投标情报台",
+    "通用招投标信息查询",
+    "BiddingInfo"
+  ],
+  "role": "全行业招投标情报台 · 商机与竞品分析",
+  "tagline": "全国全行业招投标大数据实时检索、找商机、看中标、查甲方、盯对手的一站式市场情报平台。",
+  "description": "全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。",
+  "audience": "政企与 ToB 销售团队、软硬件/工程/物业/服务类投标企业、市场拓展负责人与渠道销售团队",
+  "highlights": [
+    "全国全行业多维检索：支持按省市地区、预算门槛、采购方式、时间范围与 AI 智能找标组合筛选",
+    "项目生命周期与附件直查：串联采购意向、招标公告、更正答疑与中标结果，直达公告原文与项目附件",
+    "重点客户与同行盯盘工作台：持续跟踪目标甲方招标动态与竞争对手中标份额，辅助投标决策与商机拓客"
+  ],
+  "partner_supported": true,
+  "url": "https://biddinginfo.quukk.com/",
+  "detail_page": "https://www.quukk.com/products/biddinginfo.html",
+  "catalog_page": "https://www.quukk.com/products/",
+  "capabilities": [
+    {
+      "id": "national-tender-search",
+      "name": "全行业招中标检索",
+      "status": "public_description"
+    },
+    {
+      "id": "project-lifecycle-tracking",
+      "name": "项目周期与竞品追踪",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-12",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/products/",
+      "note_zh": "quukk 全系产品目录公开介绍。",
+      "note_en": "Public product catalog description on quukk."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://biddinginfo.quukk.com/",
+      "note_zh": "标讯雷达产品正式站点入口。",
+      "note_en": "Official BiddingInfo web application entry."
+    }
+  ]
+}

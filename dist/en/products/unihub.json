@@ -7,13 +7,28 @@
     "归一",
     "UniHub"
   ],
-  "description": "A support platform for managing personal and team accounts, product memberships and model quotas.",
+  "role": "Unified identity, shared wallet & partner hub",
+  "tagline": "One identity connecting ecosystem apps with memberships, shared wallets, enterprise seat governance and partner referrals.",
+  "description": "A support platform for managing personal and team accounts, product memberships, shared wallets, quotas and partner referrals.",
+  "audience": "Multi-product individual users, enterprise admins managing team seats and budgets, and channel distribution partners",
+  "highlights": [
+    "Unified identity & shared wallet: sign in across connected apps and manage balance, memberships and credit packs",
+    "Enterprise seats & spending caps: organize teams, assign per-product seats, set cycle limits and review billing",
+    "Ecosystem partner center: generate referral codes, product-targeted links and branded QR codes with live tracking"
+  ],
+  "partner_supported": true,
   "url": "https://unihub.quukk.com/",
   "detail_page": "https://www.quukk.com/en/products/unihub.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "identity-and-access",
       "name": "Identity and access",
+      "status": "public_description"
+    },
+    {
+      "id": "partner-distribution",
+      "name": "Shared wallet and partner distribution",
       "status": "public_description"
     }
   ],
@@ -23,12 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#unihub",
-      "note_zh": "官网支撑平台介绍。"
+      "note_zh": "官网支撑平台介绍。",
+      "note_en": "Official homepage support platform introduction."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://unihub.quukk.com/partner",
+      "note_zh": "归一全生态分销合伙人公开入口。",
+      "note_en": "UniHub ecosystem partner program landing page."
     }
   ]
 }

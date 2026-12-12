@@ -9,7 +9,7 @@
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/">
-  <script src="/language.js"></script>
+  <script src="/language.js?v=20261212-catalog"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="/hero-refresh.css">
   <link rel="stylesheet" href="/language.css">
   <link rel="stylesheet" href="/organization.css">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261212-catalog">
   <script src="/app.js?v=20261030-knowisp-product" defer></script>
   <meta name="description" content="quukk 是智能组织（AgentOrg）的 AI 基础架构：让智人（Agentor）带一支自己的 agent 队伍，用犇马 SuperWagie 推进任务、天枢 AgentWiki 交换信息、璇玑 XuanGene 调度流程、灵犀 Knowisp 取用资料，归一 UniHub 与万流 LLMRouter 统一身份、权限与 token。">
   <meta name="keywords" content="智能组织,AgentOrg,智人,Agentor,用 agent 做事的人,智能组织形态,agent 编排,多智能体协作,犇马 SuperWagie,天枢 AgentWiki,璇玑 XuanGene,灵犀 Knowisp,虾说 AgentBB,归一 UniHub,万流 LLMRouter,quukk">
@@ -132,7 +133,7 @@
       "mainEntity": {
         "@id": "https://www.quukk.com/#product-list"
       },
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "hasPart": [
         {
           "@id": "https://www.quukk.com/products/superwagie.html#software"
@@ -150,10 +151,19 @@
           "@id": "https://www.quukk.com/products/agentbb.html#software"
         },
         {
+          "@id": "https://www.quukk.com/products/tender-radar.html#software"
+        },
+        {
+          "@id": "https://www.quukk.com/products/biddinginfo.html#software"
+        },
+        {
           "@id": "https://www.quukk.com/products/unihub.html#software"
         },
         {
           "@id": "https://www.quukk.com/products/llmrouter.html#software"
+        },
+        {
+          "@id": "https://www.quukk.com/products/apirouter.html#software"
         }
       ]
     },
@@ -229,7 +239,7 @@
       "@type": "ItemList",
       "@id": "https://www.quukk.com/#support-list",
       "name": "支撑平台",
-      "numberOfItems": 2,
+      "numberOfItems": 3,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -242,6 +252,44 @@
           "position": 2,
           "name": "万流 LLMRouter",
           "url": "https://www.quukk.com/products/llmrouter.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "APIRouter",
+          "url": "https://www.quukk.com/products/apirouter.html"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.quukk.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "quukk",
+          "item": "https://www.quukk.com/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.quukk.com/#industry-list",
+      "name": "行业与数据应用",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "估界 Tender Radar",
+          "url": "https://www.quukk.com/products/tender-radar.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "标讯雷达 BiddingInfo",
+          "url": "https://www.quukk.com/products/biddinginfo.html"
         }
       ]
     },
@@ -258,9 +306,10 @@
       "sameAs": "https://www.superwagie.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "工作与创作"
+        "工作与创作",
+        "本地项目工作区"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -278,9 +327,10 @@
       "sameAs": "https://AgentWiki.quukk.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "知识协作"
+        "知识协作",
+        "语义检索与知识图谱"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -300,7 +350,7 @@
       "featureList": [
         "agent 工作流"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -322,7 +372,7 @@
         "文档检索",
         "知识问答"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -334,6 +384,7 @@
       "alternateName": [
         "虾说",
         "AgentBB",
+        "AgentsBB",
         "ClawMessenger"
       ],
       "description": "支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。",
@@ -341,9 +392,56 @@
       "sameAs": "https://agentsbb.quukk.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "多智能体讨论"
+        "多智能体讨论",
+        "检查点与讨论纪要"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/products/tender-radar.html#software",
+      "name": "估界 Tender Radar",
+      "alternateName": [
+        "估界",
+        "估界·招投标商机助手",
+        "估界·招投标商机雷达",
+        "Tender Radar"
+      ],
+      "description": "面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。",
+      "url": "https://www.quukk.com/products/tender-radar.html",
+      "sameAs": "https://tender.quukk.com/",
+      "applicationCategory": "Business intelligence application",
+      "featureList": [
+        "评估行业标讯盯盘",
+        "甲乙方与同行画像"
+      ],
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/products/biddinginfo.html#software",
+      "name": "标讯雷达 BiddingInfo",
+      "alternateName": [
+        "标讯雷达",
+        "标讯雷达·招投标情报台",
+        "通用招投标信息查询",
+        "BiddingInfo"
+      ],
+      "description": "全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。",
+      "url": "https://www.quukk.com/products/biddinginfo.html",
+      "sameAs": "https://biddinginfo.quukk.com/",
+      "applicationCategory": "Business intelligence application",
+      "featureList": [
+        "全行业招中标检索",
+        "项目周期与竞品追踪"
+      ],
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -356,14 +454,15 @@
         "归一",
         "UniHub"
       ],
-      "description": "统一管理个人与团队账户、产品会员和模型额度的支撑平台。",
+      "description": "统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。",
       "url": "https://www.quukk.com/products/unihub.html",
       "sameAs": "https://unihub.quukk.com/",
       "applicationCategory": "AI infrastructure",
       "featureList": [
-        "身份与访问"
+        "身份与访问",
+        "共享钱包与合伙人推广"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -384,22 +483,31 @@
         "模型路由",
         "调用与用量管理"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.quukk.com/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "quukk",
-          "item": "https://www.quukk.com/"
-        }
-      ]
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/products/apirouter.html#software",
+      "name": "APIRouter",
+      "alternateName": [
+        "APIRouter",
+        "APIRouter 数据接口网关"
+      ],
+      "description": "面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。",
+      "url": "https://www.quukk.com/products/apirouter.html",
+      "sameAs": "https://apirouter.quukk.com/",
+      "applicationCategory": "AI infrastructure",
+      "featureList": [
+        "商业数据 API 统一转接",
+        "智能缓存与二阶段计量"
+      ],
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
     }
   ]
 }
@@ -420,7 +528,7 @@
 
   <header class="site-header frame">
     <a href="#" class="wordmark" aria-label="quukk 首页"><img src="/assets/brand/quukk-logo-warm.svg" alt="quukk" width="164" height="42"></a>
-    <nav id="main-nav" aria-label="主导航"><a href="#organization">智能组织</a><a href="#products">应用平台</a><a href="#scenarios">应用场景</a><a href="#platforms">支撑平台</a><a href="#about">关于我们</a></nav>
+    <nav id="main-nav" aria-label="主导航"><a href="#organization">智能组织</a><a href="#products">应用平台</a><a href="/products/">产品列表</a><a href="#scenarios">应用场景</a><a href="#platforms">支撑平台</a><a href="#about">关于我们</a></nav>
     <div class="language-switch" role="group" aria-label="语言 / Language"><a href="/" data-language="zh" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a><span aria-hidden="true">/</span><a href="/en/" data-language="en" lang="en" hreflang="en" aria-label="Switch to English">EN</a></div>
     <a class="button header-cta" href="#about">联系我们</a>
     <button class="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
@@ -434,7 +542,10 @@
         <div class="hero-story reveal">
           <p class="hero-lead">从一个人的创作，<br>到一群智能体的协作。</p>
           <p class="hero-description">quukk 提供组织 AI 转型所需的核心方法和工具，<br>让组织进化为智能组织成为可能。</p>
-          <a class="button" href="#products">探索应用<span class="glyph" aria-hidden="true">↗</span></a>
+          <div class="hero-actions">
+            <a class="button" href="#products">探索应用<span class="glyph" aria-hidden="true">↗</span></a>
+            <a class="hero-catalog-link" href="/products/">全系产品与推广目录 →</a>
+          </div>
         </div>
       </div>
       <div class="product-stage reveal" aria-label="犇马 SuperWagie 与璇玑 XuanGene 产品界面预览">
@@ -1018,6 +1129,10 @@
         <a id="unihub" class="directory-row reveal" href="https://unihub.quukk.com/" target="_blank" rel="noopener noreferrer"><div class="directory-name"><img src="/assets/unihub-logo.png" alt="" width="42" height="42" loading="lazy"><h3><span>归一</span> <span class="product-name-en" lang="en">UniHub</span></h3></div><div class="directory-description"><strong>一个身份，连接你的产品。</strong><p>集中管理个人与团队账户、产品会员和模型额度。</p></div><span class="directory-arrow glyph" aria-hidden="true">↗</span></a>
         <a id="llmrouter" class="directory-row reveal" href="https://llmrouter.quukk.com/" target="_blank" rel="noopener noreferrer"><div class="directory-name"><img src="/assets/llmrouter-confluence.svg" alt="" width="42" height="42" loading="lazy"><h3><span>万流</span> <span class="product-name-en" lang="en">LLMRouter</span></h3></div><div class="directory-description"><strong>多种模型，一个入口。</strong><p>统一 AI API 网关与管理平台，集中管理模型路由、调用与用量。</p></div><span class="directory-arrow glyph" aria-hidden="true">↗</span></a>
       </div>
+      <div class="directory-more reveal">
+        <p><strong>查看全系产品与经销商推广目录：</strong>一页汇总全部 10 款产品（含估界、标讯雷达与 APIRouter）的适用客群、核心卖点、直达入口与合伙人推广指南。</p>
+        <a class="text-link" href="/products/">打开产品列表<span class="glyph" aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section id="about" class="about section-space" aria-labelledby="about-title">
@@ -1028,7 +1143,7 @@
   <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="关闭大图">关闭 <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" alt=""></div><p class="viewer-hint">可滚动查看完整界面</p></dialog>
 
   <footer class="site-footer"><div class="frame">
-    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>让智能，成为生产力。</span><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/brand.html">品牌与标志</a><a href="/llms.txt">Agent 入口</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">回到顶部 ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>让智能，成为生产力。</span><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/products/">产品列表</a><a href="/brand.html">品牌与标志</a><a href="/llms.txt">Agent 入口</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="#" class="back-top">回到顶部 ↑</a></div>
   </div></footer>
 </body>
 </html>

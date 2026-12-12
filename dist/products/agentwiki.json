@@ -7,13 +7,28 @@
     "天枢",
     "AgentWiki"
   ],
+  "role": "人机协同知识库 · 信息交换",
+  "tagline": "让人与智能体读写同一份可追溯知识库，项目经验与上下文持续沉淀。",
   "description": "让人与 agent 交换知识、共同维护项目资料的知识协作平台。",
+  "audience": "产品与研发团队、咨询与交付团队、多项目并行协作及深度使用 AI 工具的知识型组织",
+  "highlights": [
+    "人与 Agent 共享知识源：项目背景、技术决策与经验沉淀在一处，支持桌面端与知识库插件同步",
+    "自然语言语义搜索：按实际工作问题检索关联页面，随时回到原文阅读完整细节",
+    "知识图谱关联探索：直观查看文档与主题间的拓扑连接，帮助新成员快速理清来龙去脉"
+  ],
+  "partner_supported": true,
   "url": "https://AgentWiki.quukk.com/",
   "detail_page": "https://www.quukk.com/products/agentwiki.html",
+  "catalog_page": "https://www.quukk.com/products/",
   "capabilities": [
     {
       "id": "knowledge-collaboration",
       "name": "知识协作",
+      "status": "public_description"
+    },
+    {
+      "id": "knowledge-graph-search",
+      "name": "语义检索与知识图谱",
       "status": "public_description"
     }
   ],
@@ -23,17 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "页面中的阅读界面标注为界面示例。"
+      "note_zh": "页面中的阅读界面标注为界面示例。",
+      "note_en": "Reading interface on homepage is marked as an interface example."
     }
   ]
 }

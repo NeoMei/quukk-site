@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="标讯雷达 BiddingInfo">
+  <title>标讯雷达 BiddingInfo</title>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#302A25"/>
+  <rect x="16" y="15" width="24" height="32" rx="4" fill="none" stroke="#FAF7F2" stroke-width="2.4"/>
+  <path d="M22 24h12M22 31h12M22 38h7" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="42" cy="40" r="10" fill="#AA603F" stroke="#302A25" stroke-width="2.5"/>
+  <circle cx="42" cy="40" r="5" fill="none" stroke="#FAF7F2" stroke-width="1.8"/>
+  <path d="M42 40 L46.5 35.5" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+</svg>

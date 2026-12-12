@@ -12,12 +12,13 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <script src="/language.js"></script>
+  <script src="/language.js?v=20261212-catalog"></script>
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
   <link rel="stylesheet" href="/product-shots.css?v=20261026-xuangene-logo">
   <link rel="stylesheet" href="/hero-refresh.css">
   <link rel="stylesheet" href="/language.css">
   <link rel="stylesheet" href="/organization.css">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261212-catalog">
   <script src="/app.js?v=20261030-knowisp-product" defer></script>
   <meta name="description" content="quukk is the AI infrastructure for an AgentOrg. Agentors lead their own teams of agents: SuperWagie gets work done, AgentWiki exchanges knowledge, XuanGene schedules the flow, Knowisp holds the archive, with UniHub and LLMRouter providing one identity, access and token base.">
   <meta name="keywords" content="AgentOrg,intelligent organization,Agentor,agents at work,agent orchestration,multi-agent collaboration,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentBB,UniHub,LLMRouter,quukk">
@@ -130,7 +131,7 @@
       "mainEntity": {
         "@id": "https://www.quukk.com/en/#product-list"
       },
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "hasPart": [
         {
           "@id": "https://www.quukk.com/en/products/superwagie.html#software"
@@ -148,10 +149,19 @@
           "@id": "https://www.quukk.com/en/products/agentbb.html#software"
         },
         {
+          "@id": "https://www.quukk.com/en/products/tender-radar.html#software"
+        },
+        {
+          "@id": "https://www.quukk.com/en/products/biddinginfo.html#software"
+        },
+        {
           "@id": "https://www.quukk.com/en/products/unihub.html#software"
         },
         {
           "@id": "https://www.quukk.com/en/products/llmrouter.html#software"
+        },
+        {
+          "@id": "https://www.quukk.com/en/products/apirouter.html#software"
         }
       ]
     },
@@ -227,7 +237,7 @@
       "@type": "ItemList",
       "@id": "https://www.quukk.com/en/#support-list",
       "name": "Support platforms",
-      "numberOfItems": 2,
+      "numberOfItems": 3,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -240,6 +250,44 @@
           "position": 2,
           "name": "LLMRouter",
           "url": "https://www.quukk.com/en/products/llmrouter.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "APIRouter",
+          "url": "https://www.quukk.com/en/products/apirouter.html"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.quukk.com/en/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "quukk",
+          "item": "https://www.quukk.com/en/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.quukk.com/en/#industry-list",
+      "name": "Industry and data applications",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tender Radar",
+          "url": "https://www.quukk.com/en/products/tender-radar.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "BiddingInfo",
+          "url": "https://www.quukk.com/en/products/biddinginfo.html"
         }
       ]
     },
@@ -256,11 +304,12 @@
       "sameAs": "https://www.superwagie.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "Work and creation"
+        "Work and creation",
+        "Local project workspace"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -276,11 +325,12 @@
       "sameAs": "https://AgentWiki.quukk.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "Knowledge collaboration"
+        "Knowledge collaboration",
+        "Semantic search and knowledge graph"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -298,9 +348,9 @@
       "featureList": [
         "Agent workflows"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -320,9 +370,9 @@
         "Document search",
         "Knowledge Q&A"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -332,6 +382,7 @@
       "alternateName": [
         "虾说",
         "AgentBB",
+        "AgentsBB",
         "ClawMessenger"
       ],
       "description": "A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.",
@@ -339,11 +390,58 @@
       "sameAs": "https://agentsbb.quukk.com/",
       "applicationCategory": "AI application",
       "featureList": [
-        "Multi-agent discussion"
+        "Multi-agent discussion",
+        "Checkpoints and discussion minutes"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/en/products/tender-radar.html#software",
+      "name": "Tender Radar",
+      "alternateName": [
+        "估界",
+        "估界·招投标商机助手",
+        "估界·招投标商机雷达",
+        "Tender Radar"
+      ],
+      "description": "A national tender monitoring, award intelligence and company profiling system for appraisal, valuation and consulting firms.",
+      "url": "https://www.quukk.com/en/products/tender-radar.html",
+      "sameAs": "https://tender.quukk.com/",
+      "applicationCategory": "Business intelligence application",
+      "featureList": [
+        "Appraisal tender monitoring",
+        "Buyer and competitor profiling"
+      ],
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/en/products/biddinginfo.html#software",
+      "name": "BiddingInfo",
+      "alternateName": [
+        "标讯雷达",
+        "标讯雷达·招投标情报台",
+        "通用招投标信息查询",
+        "BiddingInfo"
+      ],
+      "description": "A nationwide cross-industry tender search, project lifecycle tracking and competitor analysis platform.",
+      "url": "https://www.quukk.com/en/products/biddinginfo.html",
+      "sameAs": "https://biddinginfo.quukk.com/",
+      "applicationCategory": "Business intelligence application",
+      "featureList": [
+        "Cross-industry tender and award search",
+        "Project lifecycle and competitor tracking"
+      ],
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -354,16 +452,17 @@
         "归一",
         "UniHub"
       ],
-      "description": "A support platform for managing personal and team accounts, product memberships and model quotas.",
+      "description": "A support platform for managing personal and team accounts, product memberships, shared wallets, quotas and partner referrals.",
       "url": "https://www.quukk.com/en/products/unihub.html",
       "sameAs": "https://unihub.quukk.com/",
       "applicationCategory": "AI infrastructure",
       "featureList": [
-        "Identity and access"
+        "Identity and access",
+        "Shared wallet and partner distribution"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
@@ -382,22 +481,31 @@
         "Model routing",
         "Call and usage management"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
-        "@id": "https://www.quukk.com/en/#website"
+        "@id": "https://www.quukk.com/#website"
       }
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.quukk.com/en/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "quukk",
-          "item": "https://www.quukk.com/en/"
-        }
-      ]
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/en/products/apirouter.html#software",
+      "name": "APIRouter",
+      "alternateName": [
+        "APIRouter",
+        "APIRouter 数据接口网关"
+      ],
+      "description": "A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.",
+      "url": "https://www.quukk.com/en/products/apirouter.html",
+      "sameAs": "https://apirouter.quukk.com/",
+      "applicationCategory": "AI infrastructure",
+      "featureList": [
+        "Commercial data API routing",
+        "Smart caching and two-phase metering"
+      ],
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
     }
   ]
 }
@@ -418,7 +526,7 @@
 
   <header class="site-header frame">
     <a href="#" class="wordmark" aria-label="quukk home"><img src="/assets/brand/quukk-logo-warm.svg" alt="quukk" width="164" height="42"></a>
-    <nav id="main-nav" aria-label="Main navigation"><a href="#organization">Intelligent organization</a><a href="#products">Products</a><a href="#scenarios">Use cases</a><a href="#platforms">Core services</a><a href="#about">About</a></nav>
+    <nav id="main-nav" aria-label="Main navigation"><a href="#organization">Intelligent organization</a><a href="#products">Products</a><a href="/en/products/">All products</a><a href="#scenarios">Use cases</a><a href="#platforms">Core services</a><a href="#about">About</a></nav>
     <div class="language-switch" role="group" aria-label="Language"><a href="/" data-language="zh" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a><span aria-hidden="true">/</span><a href="/en/" data-language="en" lang="en" hreflang="en" aria-current="page">EN</a></div>
     <a class="button header-cta" href="#about">Contact us</a>
     <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
@@ -432,7 +540,10 @@
         <div class="hero-story reveal">
           <p class="hero-lead">From individual creation <br>to teams of AI agents.</p>
           <p class="hero-description">quukk provides the core methods and tools for organizational AI transformation, <br>making the shift into an intelligent organization possible.</p>
-          <a class="button" href="#products">Explore products<span class="glyph" aria-hidden="true">↗</span></a>
+          <div class="hero-actions">
+            <a class="button" href="#products">Explore products<span class="glyph" aria-hidden="true">↗</span></a>
+            <a class="hero-catalog-link" href="/en/products/">All products &amp; partner directory →</a>
+          </div>
         </div>
       </div>
       <div class="product-stage reveal" aria-label="SuperWagie and XuanGene interface previews in Chinese">
@@ -1016,6 +1127,10 @@
         <a id="unihub" class="directory-row reveal" href="https://unihub.quukk.com/" target="_blank" rel="noopener noreferrer"><div class="directory-name"><img src="/assets/unihub-logo.png" alt="" width="42" height="42" loading="lazy"><h3>UniHub</h3></div><div class="directory-description"><strong>One identity across your products.</strong><p>Manage personal and team accounts, product memberships and model quotas in one place.</p></div><span class="directory-arrow glyph" aria-hidden="true">↗</span></a>
         <a id="llmrouter" class="directory-row reveal" href="https://llmrouter.quukk.com/" target="_blank" rel="noopener noreferrer"><div class="directory-name"><img src="/assets/llmrouter-confluence.svg" alt="" width="42" height="42" loading="lazy"><h3>LLMRouter</h3></div><div class="directory-description"><strong>Many models. One gateway.</strong><p>A unified AI API gateway and management platform for model routing, requests and usage.</p></div><span class="directory-arrow glyph" aria-hidden="true">↗</span></a>
       </div>
+      <div class="directory-more reveal">
+        <p><strong>Looking for the complete product &amp; partner directory?</strong> View all 10 products — including Tender Radar, BiddingInfo and APIRouter — with target audiences, highlights and direct links.</p>
+        <a class="text-link" href="/en/products/">Open all products<span class="glyph" aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section id="about" class="about section-space" aria-labelledby="about-title">
@@ -1026,7 +1141,7 @@
   <dialog class="image-viewer" aria-labelledby="image-viewer-title"><div class="viewer-toolbar"><p id="image-viewer-title"></p><button class="viewer-close" type="button" aria-label="Close full-size image">Close <span aria-hidden="true">×</span></button></div><div class="viewer-scroll"><img id="viewer-image" alt=""></div><p class="viewer-hint">Scroll to explore the full interface</p></dialog>
 
   <footer class="site-footer"><div class="frame">
-    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>Put AI to work.</span><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/en/brand.html">Brand &amp; logo</a><a href="#" class="back-top">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> quukk</span><span>Put AI to work.</span><a href="mailto:quukk2026@agent.qq.com">quukk2026@agent.qq.com<span class="glyph" aria-hidden="true">↗</span></a><a href="/en/products/">All products</a><a href="/en/brand.html">Brand &amp; logo</a><a href="#" class="back-top">Back to top ↑</a></div>
   </div></footer>
 </body>
 </html>

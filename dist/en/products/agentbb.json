@@ -6,15 +6,31 @@
   "aliases": [
     "虾说",
     "AgentBB",
+    "AgentsBB",
     "ClawMessenger"
   ],
+  "role": "Multi-agent roundtable · Cross-device sync",
+  "tagline": "Run multi-role AI roundtable debates in rounds, sync local device agents across screens, and capture checkpoint minutes.",
   "description": "A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.",
+  "audience": "Developers coordinating local Agent CLIs across devices, product leads, founders and teams stress-testing decisions",
+  "highlights": [
+    "Multi-role roundtables: assign distinct roles to debate a topic in structured rounds and surface blind spots",
+    "Local Agent CLI & multi-screen sync: connect local device agents with Web and mobile views for live steering",
+    "Human checkpoints & Markdown minutes: guide direction at checkpoints and export consensus and open questions"
+  ],
+  "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
   "detail_page": "https://www.quukk.com/en/products/agentbb.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "multi-agent-discussion",
       "name": "Multi-agent discussion",
+      "status": "public_description"
+    },
+    {
+      "id": "discussion-checkpoints",
+      "name": "Checkpoints and discussion minutes",
       "status": "public_description"
     }
   ],
@@ -24,17 +40,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "页面区分实际界面与讨论示例。"
+      "note_zh": "页面区分实际界面与讨论示例。",
+      "note_en": "Homepage distinguishes actual UI from discussion examples."
     }
   ]
 }

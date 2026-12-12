@@ -7,13 +7,28 @@
     "犇马",
     "SuperWagie"
   ],
+  "role": "AI desktop workspace · Task execution",
+  "tagline": "Drive research, writing and coding from raw material to finished deliverables in one local workspace.",
   "description": "A local AI work and coding agent for work and creation tasks.",
+  "audience": "Knowledge workers, content creators, independent developers, and teams needing a local AI workspace for office and coding tasks",
+  "highlights": [
+    "Local project workspace: keep reference files, drafts and code together in one desktop context",
+    "Multi-model & multimodal workflow: combine research, document processing, image generation and coding",
+    "Personal & team plans: supports personal memberships, on-demand credit packs and enterprise team seats"
+  ],
+  "partner_supported": true,
   "url": "https://www.superwagie.com/",
   "detail_page": "https://www.quukk.com/en/products/superwagie.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
       "id": "work-and-creation",
       "name": "Work and creation",
+      "status": "public_description"
+    },
+    {
+      "id": "local-project-workspace",
+      "name": "Local project workspace",
       "status": "public_description"
     }
   ],
@@ -23,17 +38,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-12-12",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "官网产品介绍。"
+      "note_zh": "官网产品介绍。",
+      "note_en": "Official homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "页面中的工作台图像标注为演示数据。"
+      "note_zh": "页面中的工作台图像标注为演示数据。",
+      "note_en": "Workbench screenshot on homepage is marked as demo data."
     }
   ]
 }

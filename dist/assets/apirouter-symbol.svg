@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="APIRouter">
+  <title>APIRouter</title>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#EFE5D8" stroke="#D8C4B0" stroke-width="2"/>
+  <path d="M20 20h10l6 12-6 12H20" fill="none" stroke="#AA603F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 32h12" stroke="#302A25" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="17" cy="20" r="4" fill="#AA603F"/>
+  <circle cx="17" cy="32" r="4" fill="#AA603F"/>
+  <circle cx="17" cy="44" r="4" fill="#AA603F"/>
+  <rect x="44" y="26" width="8" height="12" rx="2.5" fill="#302A25"/>
+</svg>

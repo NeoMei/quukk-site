@@ -12,6 +12,8 @@
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/knowisp.html">
   <link rel="alternate" type="text/markdown" href="https://www.quukk.com/products/knowisp.md">
   <link rel="alternate" type="application/json" href="https://www.quukk.com/products/knowisp.json">
+  <script src="/language.js"></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -19,6 +21,11 @@
       "@type": "SoftwareApplication",
       "@id": "https://www.quukk.com/products/knowisp.html#software",
       "name": "灵犀 Knowisp",
+      "alternateName": [
+        "灵犀",
+        "Knowisp",
+        "LingXi"
+      ],
       "description": "用于文档检索、知识问答和内容生成的知识工具。",
       "url": "https://www.quukk.com/products/knowisp.html",
       "sameAs": "https://knowisp.quukk.com/",
@@ -27,7 +34,7 @@
         "文档检索",
         "知识问答"
       ],
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -45,6 +52,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "产品列表",
+          "item": "https://www.quukk.com/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "灵犀 Knowisp",
           "item": "https://www.quukk.com/products/knowisp.html"
         }
@@ -53,17 +66,17 @@
   ]
 }</script>
   <style>
-    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #382c24; background: #faf7f2; }
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; color: #382c24; background: #faf7f2; }
     body { max-width: 880px; margin: 0 auto; padding: 32px 22px 64px; line-height: 1.7; }
     a { color: #8b482e; }
     header { border-bottom: 1px solid #ddcdbd; margin-bottom: 36px; padding-bottom: 18px; }
     nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: .95rem; }
-    h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.1; margin: 20px 0 12px; }
-    h2 { margin-top: 34px; font-size: 1.45rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.15; margin: 20px 0 12px; }
+    h2 { margin-top: 34px; font-size: 1.35rem; }
     .lede { font-size: 1.15rem; max-width: 68ch; }
     .meta { background: #f1e7dc; border-radius: 8px; padding: 18px 20px; }
     .meta dt { font-weight: 700; }
-    .meta dd { margin: 0 0 8px; }
+    .meta dd { margin: 0 0 10px; }
     .status { color: #756454; font-size: .9em; }
     code { font-size: .9em; }
     footer { border-top: 1px solid #ddcdbd; margin-top: 48px; padding-top: 18px; font-size: .92rem; color: #756454; }
@@ -71,16 +84,18 @@
 </head>
 <body>
   <header>
-    <nav aria-label="quukk 首页"><a href="/">quukk 首页</a><a href="https://www.quukk.com/en/products/knowisp.html" lang="en">EN</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="/llms.txt">llms.txt</a></nav>
+    <nav aria-label="quukk 首页"><a href="/">quukk 首页</a><a href="/products/">产品列表</a><a href="https://www.quukk.com/en/products/knowisp.html" data-language="en" lang="en">EN</a><a href="/agent-manifest.json">agent-manifest.json</a><a href="/llms.txt">llms.txt</a></nav>
     <h1>灵犀 Knowisp</h1>
     <p class="lede">用于文档检索、知识问答和内容生成的知识工具。</p>
   </header>
   <main>
+    <section aria-labelledby="audience-title"><h2 id="audience-title">适用客群</h2><p>沉淀大量规章制度/合同/产品手册的企业、客户支持与内部培训团队、法务与业务运营部门</p></section>
+    <section aria-labelledby="highlights-title"><h2 id="highlights-title">核心卖点</h2><ul><li>分散资料集中建库：将手册、制度与业务文档汇入知识库，面向具体问题直接检索与提问</li><li>原文片段溯源核对：回答同步展示引用的文档段落与出处，方便随时回查原文依据</li><li>基于已有资料生成初稿：在检索核实材料后继续延展写作，快速整理培训材料、答复或摘要初稿</li></ul></section>
     <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">能力</h2><ul><li><strong>文档检索</strong> <span class="status">(public_description)</span></li><li><strong>知识问答</strong> <span class="status">(public_description)</span></li></ul></section>
     <section aria-labelledby="limits-title"><h2 id="limits-title">边界</h2><ul><li>官网中的界面按示例展示，不代表生产模型调用结果。</li></ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">证据状态</h2><dl class="meta"><dt>打开官方产品入口</dt><dd><a href="https://knowisp.quukk.com/">https://knowisp.quukk.com/</a></dd><dt>访问方式</dt><dd>external_site</dd><dt>证据状态</dt><dd>public_description</dd><dt>最后核验</dt><dd>2026-11-14</dd><dt>公开动作</dt><dd>当前未声明公开动作</dd></dl></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">证据状态</h2><dl class="meta"><dt>打开官方产品入口</dt><dd><a href="https://knowisp.quukk.com/" target="_blank" rel="noopener noreferrer">https://knowisp.quukk.com/</a></dd><dt>合伙人推广支持</dt><dd><a href="https://unihub.quukk.com/partner" target="_blank" rel="noopener noreferrer">支持合伙人推广（可前往归一 UniHub 获取专属推广链接） ↗</a></dd><dt>访问方式</dt><dd>external_site</dd><dt>证据状态</dt><dd>public_description</dd><dt>最后核验</dt><dd>2026-12-12</dd><dt>公开动作</dt><dd>当前未声明公开动作</dd></dl></section>
     <section aria-labelledby="evidence-title"><h2 id="evidence-title">证据</h2><ul><li><code>public_site_copy</code> · <a href="https://www.quukk.com/#lingxi">https://www.quukk.com/#lingxi</a> · 官网产品介绍。</li><li><code>interface_example</code> · <a href="https://www.quukk.com/#lingxi">https://www.quukk.com/#lingxi</a> · 知识问答和内容生成图像标注为界面示例。</li></ul><p>本页记录公开介绍及证据边界，不是生产环境验收报告。</p></section>
   </main>
-  <footer><a href="https://www.quukk.com/products/knowisp.md">Markdown</a> · <a href="https://www.quukk.com/products/knowisp.json">JSON</a> · <a href="/sitemap.xml">sitemap.xml</a></footer>
+  <footer><a href="/products/">产品列表</a> · <a href="https://www.quukk.com/products/knowisp.md">Markdown</a> · <a href="https://www.quukk.com/products/knowisp.json">JSON</a> · <a href="/sitemap.xml">sitemap.xml</a></footer>
 </body>
 </html>
