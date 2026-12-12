@@ -19,7 +19,7 @@
 
 ## 边界
 
-- 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
+- 公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。
 
 - **官方产品入口**: https://apirouter.quukk.com/
 - **品牌与标志规范**: https://apirouter.quukk.com/brand/
@@ -33,8 +33,8 @@
 
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/#apirouter — 官网支撑平台介绍。
-- `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品目录支撑底座介绍。
+- `public_site_copy`: https://apirouter.quukk.com/ — 百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。
+- `public_site_copy`: https://apirouter.quukk.com/docs/ — 百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。
 - `public_site_copy`: https://apirouter.quukk.com/brand/ — 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。
