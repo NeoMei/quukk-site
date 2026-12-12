@@ -22,6 +22,7 @@
 - 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
 
 - **官方产品入口**: https://apirouter.quukk.com/
+- **品牌与标志规范**: https://apirouter.quukk.com/brand/
 - **运行形态**: Web
 - **合伙人推广支持**: 产品官网直达
 - **返回全系产品列表**: https://www.quukk.com/products/
@@ -34,5 +35,6 @@
 
 - `public_site_copy`: https://www.quukk.com/#apirouter — 官网支撑平台介绍。
 - `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品目录支撑底座介绍。
+- `public_site_copy`: https://apirouter.quukk.com/brand/ — 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

@@ -22,6 +22,7 @@ AI product engineering teams and enterprise developers standardizing multi-vendo
 - 官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。
 
 - **Official product URL**: https://llmrouter.quukk.com/
+- **Brand & mark guide**: https://llmrouter.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Direct product access
 - **Full product catalog**: https://www.quukk.com/en/products/

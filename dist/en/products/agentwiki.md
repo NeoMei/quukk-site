@@ -22,6 +22,7 @@ Product and engineering teams, consulting practices, and organizations sharing s
 - 公开页面不代表特定账户、权限或最新版本功能已经验收。
 
 - **Official product URL**: https://AgentWiki.quukk.com/
+- **Brand & mark guide**: https://agentwiki.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/

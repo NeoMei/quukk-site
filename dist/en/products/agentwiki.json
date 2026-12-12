@@ -19,6 +19,10 @@
   ],
   "partner_supported": true,
   "url": "https://AgentWiki.quukk.com/",
+  "brand_pages": {
+    "zh": "https://agentwiki.quukk.com/brand/",
+    "en": "https://agentwiki.quukk.com/en/brand/"
+  },
   "detail_page": "https://www.quukk.com/en/products/agentwiki.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

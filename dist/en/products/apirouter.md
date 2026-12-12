@@ -22,6 +22,7 @@ Vertical SaaS applications and backend teams integrating paid commercial data fe
 - 网关控制台面向平台运营管理，公开目录介绍不等同于具体三方数据源的接口配额承诺。
 
 - **Official product URL**: https://apirouter.quukk.com/
+- **Brand & mark guide**: https://apirouter.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Direct product access
 - **Full product catalog**: https://www.quukk.com/en/products/
@@ -34,5 +35,6 @@ Vertical SaaS applications and backend teams integrating paid commercial data fe
 
 - `public_site_copy`: https://www.quukk.com/#apirouter — Official homepage support platform introduction.
 - `public_site_copy`: https://www.quukk.com/products/ — Public product catalog infrastructure description on quukk.
+- `public_site_copy`: https://apirouter.quukk.com/brand/ — Baiyuan APIRouter official brand & mark design guide and SVG downloads.
 
 This page records public descriptions and evidence boundaries; it is not a production acceptance report.

@@ -22,6 +22,7 @@
 - 官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。
 
 - **官方产品入口**: https://agentsbb.quukk.com/
+- **品牌与标志规范**: https://agentsbb.quukk.com/brand/
 - **运行形态**: Web
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **返回全系产品列表**: https://www.quukk.com/products/

@@ -142,6 +142,10 @@
       ],
       "url": "https://AgentWiki.quukk.com/",
       "display_domain": "agentwiki.quukk.com",
+      "brand_pages": {
+        "zh": "https://agentwiki.quukk.com/brand/",
+        "en": "https://agentwiki.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -406,6 +410,10 @@
       ],
       "url": "https://agentsbb.quukk.com/",
       "display_domain": "agentsbb.quukk.com",
+      "brand_pages": {
+        "zh": "https://agentsbb.quukk.com/brand/",
+        "en": "https://agentsbb.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -677,6 +685,10 @@
       ],
       "url": "https://unihub.quukk.com/",
       "display_domain": "unihub.quukk.com",
+      "brand_pages": {
+        "zh": "https://unihub.quukk.com/brand",
+        "en": "https://unihub.quukk.com/brand"
+      },
       "operating_system": "Web",
       "partner_supported": true,
       "role": {
@@ -766,6 +778,10 @@
       ],
       "url": "https://llmrouter.quukk.com/",
       "display_domain": "llmrouter.quukk.com",
+      "brand_pages": {
+        "zh": "https://llmrouter.quukk.com/brand/",
+        "en": "https://llmrouter.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": false,
       "role": {
@@ -851,6 +867,10 @@
       ],
       "url": "https://apirouter.quukk.com/",
       "display_domain": "apirouter.quukk.com",
+      "brand_pages": {
+        "zh": "https://apirouter.quukk.com/brand/",
+        "en": "https://apirouter.quukk.com/en/brand/"
+      },
       "operating_system": "Web",
       "partner_supported": false,
       "role": {
@@ -924,6 +944,12 @@
           "url": "https://www.quukk.com/products/",
           "note_zh": "quukk 全系产品目录支撑底座介绍。",
           "note_en": "Public product catalog infrastructure description on quukk."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://apirouter.quukk.com/brand/",
+          "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。",
+          "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."
         }
       ]
     }

@@ -22,6 +22,7 @@ Multi-product individual users, enterprise admins managing team seats and budget
 - 官网目录页的介绍不等同于账户权限或真实支付流程验收。
 
 - **Official product URL**: https://unihub.quukk.com/
+- **Brand & mark guide**: https://unihub.quukk.com/brand
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/

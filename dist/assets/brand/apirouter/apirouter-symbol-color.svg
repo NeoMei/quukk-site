@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="百源 APIRouter 标志">
+  <title>百源 APIRouter 标志</title>
+  <desc>Three discrete data origin blocks route through a structured 45-degree manifold and metered cache core into one unified API outlet.</desc>
+  <g fill="#138A6E">
+    <rect x="24" y="32" width="40" height="40" rx="11"/>
+    <rect x="24" y="108" width="40" height="40" rx="11"/>
+    <rect x="24" y="184" width="40" height="40" rx="11"/>
+    <path fill-rule="evenodd" d="M 86 36 H 102 Q 109 36 114 41 L 147 74 H 184 A 22 22 0 0 1 206 96 V 111 H 223 A 9 9 0 0 1 232 120 V 136 A 9 9 0 0 1 223 145 H 206 V 160 A 22 22 0 0 1 184 182 H 147 L 114 215 Q 109 220 102 220 H 86 A 6 6 0 0 1 80 214 V 194 A 6 6 0 0 1 86 188 H 96 L 139 145 H 86 A 6 6 0 0 1 80 139 V 117 A 6 6 0 0 1 86 111 H 139 L 96 68 H 86 A 6 6 0 0 1 80 62 V 42 A 6 6 0 0 1 86 36 Z M 166 112 H 180 A 8 8 0 0 1 188 120 V 136 A 8 8 0 0 1 180 144 H 166 A 8 8 0 0 1 158 136 V 120 A 8 8 0 0 1 166 112 Z"/>
+  </g>
+</svg>
