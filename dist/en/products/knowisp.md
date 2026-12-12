@@ -22,7 +22,7 @@ Enterprises with large policy, contract or manual archives, customer support, on
 - 官网中的界面按示例展示，不代表生产模型调用结果。
 
 - **Official product URL**: https://knowisp.quukk.com/
-- **Brand & mark guide**: https://www.quukk.com/en/brands/knowisp/
+- **Brand & mark guide**: https://knowisp.quukk.com/en/brand/
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Full product catalog**: https://www.quukk.com/en/products/
