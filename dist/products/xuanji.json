@@ -17,6 +17,22 @@
     "清晰刻画审核与返工分支：可视化连接开发、审核与交付节点，明确通过与退回修改路径",
     "模块化子流程复用：将成熟协作环节封装为子流程跨项目调用，告别每次从零搭建"
   ],
+  "agentorg_collaboration": "在智能组织中承担“流程调度与质量闸门”：把并行采集、起草、核对与人工审批连接成显式工作流；当测试未过或交付经理驳回方案时，审批意见与日志随任务自动退回上游智能体重写并再次复核，通过后触发下游交付与归档。",
+  "selection_note": "当团队需要固化标准作业程序（SOP）、并行调度多智能体并严格执行“复核—驳回修改—人工批准”闭环时选择璇玑 XuanGene；若处于方案探索期的自由多角色讨论，先用虾说 AgentsBB。",
+  "faqs": [
+    {
+      "question": "璇玑 XuanGene 主要解决多智能体协作中的什么痛点？",
+      "answer": "解决“流程不可控、漏审与返工断链”问题。通过可视化节点定义每个角色的输入输出事件、并行分支与人工复核关卡，当审核驳回或回归测试失败时，意见与日志会随任务自动退回对应智能体修订并重新送审。"
+    },
+    {
+      "question": "成熟的工作流能否跨项目复用？",
+      "answer": "可以。璇玑支持将经过验证的采集、核对或测试审核环节封装为模块化子流程，在新项目中直接调用，避免每次从零搭建。"
+    },
+    {
+      "question": "如何访问璇玑 XuanGene？",
+      "answer": "可通过官方入口 https://www.xuangene.com/ 直接访问了解产品详情与工作流能力（当前属官网直达产品）。"
+    }
+  ],
   "partner_supported": false,
   "url": "https://www.xuangene.com/",
   "brand_pages": {
@@ -28,29 +44,40 @@
   "capabilities": [
     {
       "id": "agent-workflows",
-      "name": "agent 工作流",
+      "name": "多智能体可视化工作流编排",
+      "status": "public_description"
+    },
+    {
+      "id": "review-rework-routing",
+      "name": "人工审核把关与驳回返工调度",
       "status": "public_description"
     }
   ],
   "limits": [
-    "工作流编辑器截图不表示工作流已经成功执行。"
+    "主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。"
   ],
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#xuangene",
+      "note_zh": "quukk 主站第八版璇玑产品介绍与退回修改协作示例。",
+      "note_en": "quukk v8 homepage XuanGene overview and rework gate example."
     },
     {
-      "kind": "user_provided_product_material",
-      "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "工作流编辑器截图中的离线状态按原样保留。",
-      "note_en": "Workflow editor screenshot preserves its original offline indicator."
+      "kind": "interface_example",
+      "url": "https://www.quukk.com/#xuangene",
+      "note_zh": "芯风向工作流 20 节点含复核驳回重试模拟回放截图。",
+      "note_en": "20-node Xinfengxiang workflow simulation replay screenshot."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.xuangene.com/",
+      "note_zh": "璇玑 XuanGene 官方产品网站。",
+      "note_en": "Official XuanGene product website."
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1",
+  "id": "badaimao",
+  "category": "industry",
+  "name": "扒带猫 SongReborn",
+  "aliases": [
+    "扒带猫",
+    "SongReborn",
+    "SongReborn by Emberwood",
+    "Suno 扒带与伴奏还原"
+  ],
+  "operating_system": "Web",
+  "role": "AI 音乐扒带与分轨还原 · 商用音频交付",
+  "tagline": "对照原曲和伴奏试听制作效果，由制作人逐轨听辨并还原旋律、和弦、节奏与配器，交付整曲 WAV、分轨 WAV 压缩包与可选 Studio One 工程。",
+  "description": "面向 AI 生成歌曲与原创小样的逐轨扒带与伴奏还原服务，在线对照试听并交付整曲 WAV、独立乐器分轨 WAV 与可选 Studio One 工程。",
+  "audience": "使用 Suno 等工具生成歌曲但需要干净无串音伴奏、独立乐器分轨 WAV 或可编辑宿主工程的独立音乐人、影视游戏配乐与内容创作者",
+  "highlights": [
+    "制作人逐轨重制而非简单人声分离：人工听辨旋律、和弦、节奏与配器音色逐轨还原，避免传统 AI 分轨常见的频段残留与串音伪影",
+    "整曲、分轨与宿主工程透明交付：在线对照试听原曲、扒带成品与六路无总线处理分轨，按需交付整曲 WAV、分轨 WAV 包及可改音符与包络的 Studio One 工程",
+    "大文件断点续传与订单进度可查：支持上传单首完整 WAV 或导入 Suno 导出的独立分轨与同起点 MIDI，断网后 24 小时内可选择原文件断点续传"
+  ],
+  "agentorg_collaboration": "作为 quukk 面向音乐与多模态内容创作者的商用垂直服务（见主站“其他商用产品”），承接 AI 音乐生成后的专业工业化分轨重制与宿主工程交付环节，弥补纯生成式音频难以逐音符精修的短板。",
+  "selection_note": "当创作者需要把 Suno 等 AI 歌曲或音频小样转化为无伪影的干净伴奏、独立分轨 WAV 或可在 Studio One 中修改 MIDI 音符与包络的工程时选择扒带猫 SongReborn。",
+  "faqs": [
+    {
+      "question": "扒带猫的“逐轨扒带还原”和普通 AI 人声伴奏分离有什么区别？",
+      "answer": "人声分离是从混音成品中硬切频段提取伴奏，常留有电音伪影或乐器串音；扒带猫由制作人听辨旋律、和弦、鼓组与配器逐轨重新制作，交付的每条分轨 WAV 干净独立，并可选配 Studio One 工程逐个修改 MIDI 音符与控制器包络。"
+    },
+    {
+      "question": "只有一首完整的 WAV 音频可以提交制作吗？",
+      "answer": "可以，上传单首完整 WAV 即可下单；若能同时从 Suno 导出独立乐器分轨 WAV 与相同起点的 MIDI 文件一并上传，有助于制作人更清晰地听辨各声部细节。"
+    },
+    {
+      "question": "交付成品包含哪些文件格式？",
+      "answer": "标准交付包含整曲 WAV 与各乐器独立分轨 WAV 压缩包；如需在宿主软件中更换音源、改音符或调混音包络，可按官网说明选配可编辑的 Studio One 工程文件。"
+    }
+  ],
+  "partner_supported": false,
+  "url": "https://badaimao.quukk.com/",
+  "detail_page": "https://www.quukk.com/products/badaimao.html",
+  "catalog_page": "https://www.quukk.com/products/",
+  "capabilities": [
+    {
+      "id": "track-by-track-reconstruction",
+      "name": "逐轨扒带与伴奏编曲还原",
+      "status": "public_description"
+    },
+    {
+      "id": "stems-and-daw-delivery",
+      "name": "整曲/分轨 WAV 与 Studio One 工程交付",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-23",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/#other",
+      "note_zh": "quukk 主站第八版“其他商用产品”公开入口。",
+      "note_en": "quukk v8 homepage Other Commercial Products entry."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://badaimao.quukk.com/",
+      "note_zh": "扒带猫中文正式站点、分轨试听案例与交付说明。",
+      "note_en": "Official Chinese SongReborn (Badaimao) site, stem audition and delivery guide."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://badaimao.quukk.com/en/",
+      "note_zh": "SongReborn 英文正式站点（badaimao.quukk.com/en/）。",
+      "note_en": "Official English SongReborn site (badaimao.quukk.com/en/)."
+    }
+  ]
+}

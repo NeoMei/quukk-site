@@ -1,6 +1,29 @@
 # APIRouter
 
+> Unified proxy, smart burst caching and two-phase metered settlement gateway for third-party commercial data APIs.
+
 A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.
+
+## Quick Facts
+
+- **Official product URL**: https://apirouter.quukk.com/
+- **Role in AgentOrg**: Commercial data & tool API billing gateway
+- **Platform**: Web
+- **Partner promotion**: Direct product access
+- **Brand & mark guide**: https://apirouter.quukk.com/en/brand/
+- **Full product catalog**: https://www.quukk.com/en/products/
+- **Access**: external_site
+- **Evidence status**: public_description
+- **Last verified**: 2026-12-23
+- **Public actions**: None declared.
+
+## How it collaborates in an AgentOrg
+
+Acts as the secure proxy and metering gateway for external commercial data and tool APIs in an AgentOrg: powering procurement lookups from SuperWagie agents as well as live feeds behind Tender Radar and BiddingInfo with zero raw-key exposure.
+
+## When to choose & product comparison
+
+Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.
 
 ## Target audience
 
@@ -17,19 +40,23 @@ Vertical SaaS applications and backend teams integrating paid commercial data fe
 - Commercial data API routing (`public_description`)
 - Smart caching and two-phase metering (`public_description`)
 
-## Limits
+## Frequently Asked Questions
+
+### How does APIRouter's two-phase billing and refund protection work?
+
+APIRouter places a credit hold before calling upstream vendors and inspects business-level response status: upstream timeouts or errors automatically release the hold, and async polling jobs are billed only once upon completion.
+
+### How does APIRouter reduce latency and protect upstream API quotas?
+
+Built-in singleflight request coalescing and normalized response caching deduplicate concurrent lookups so identical bursts hit upstream feeds only once.
+
+### Where can developers find APIRouter integration docs?
+
+Browse live data routes at https://apirouter.quukk.com/ and full authentication, cache-control and error-code documentation at https://apirouter.quukk.com/docs/.
+
+## Limits & boundaries
 
 - 公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。
-
-- **Official product URL**: https://apirouter.quukk.com/
-- **Brand & mark guide**: https://apirouter.quukk.com/en/brand/
-- **Platform**: Web
-- **Partner promotion**: Direct product access
-- **Full product catalog**: https://www.quukk.com/en/products/
-- **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-12
-- **Public actions**: None declared.
 
 ## Evidence / 证据
 

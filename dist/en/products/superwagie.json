@@ -17,6 +17,22 @@
     "Multi-model & multimodal workflow: combine research, document processing, image generation and coding",
     "Personal & team plans: supports personal memberships, on-demand credit packs and enterprise team seats"
   ],
+  "agentorg_collaboration": "Serves as the local task execution workbench in an AgentOrg: Agentors draft proposals, process local files and write code in SuperWagie, calling models via LLMRouter and external data via APIRouter under their UniHub identity before handing deliverables off to AgentWiki.",
+  "selection_note": "Choose SuperWagie when individuals or developers need a local desktop workspace for files, writing and coding. Pair with AgentWiki for shared online team handoffs or XuanGene for multi-stage approval workflows.",
+  "faqs": [
+    {
+      "question": "Which operating systems does SuperWagie support?",
+      "answer": "SuperWagie runs natively as a desktop workspace on macOS, Windows and Linux, keeping local project files, writing drafts and code in one context."
+    },
+    {
+      "question": "How does SuperWagie hand off work to teammates and other agents?",
+      "answer": "Deliverables drafted or coded locally in SuperWagie can be written to shared AgentWiki project spaces for context handoff or routed through XuanGene review gates."
+    },
+    {
+      "question": "How are SuperWagie accounts, seats and credits managed?",
+      "answer": "SuperWagie connects to UniHub for single sign-on, personal memberships, credit packs, shared wallet balance, enterprise team seat governance and partner referral attribution."
+    }
+  ],
   "partner_supported": true,
   "url": "https://www.superwagie.com/",
   "brand_pages": {
@@ -43,19 +59,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "note_zh": "quukk 主站第八版应用产品介绍。",
+      "note_en": "quukk v8 homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "页面中的工作台图像标注为演示数据。",
-      "note_en": "Workbench screenshot on homepage is marked as demo data."
+      "note_zh": "主站展示的犇马工作台真实组件截图（标注为演示数据）。",
+      "note_en": "Workbench component screenshot on homepage marked as demo data."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.superwagie.com/",
+      "note_zh": "犇马 SuperWagie 官方产品网站。",
+      "note_en": "Official SuperWagie product website."
     }
   ]
 }

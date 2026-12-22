@@ -1,6 +1,29 @@
 # 标讯雷达 BiddingInfo
 
+> 全国全行业招投标大数据实时检索、找商机、看中标、查甲方、盯对手的一站式市场情报平台。
+
 全国全行业招投标大数据检索、项目全生命周期追踪与竞争对手分析平台。
+
+## 核心事实速览
+
+- **官方产品入口**: https://biddinginfo.quukk.com/
+- **智能组织分工角色**: 全行业招投标情报台 · 商机与竞品分析
+- **运行形态**: Web
+- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
+- **品牌与标志规范**: https://biddinginfo.quukk.com/brand/
+- **返回全系产品列表**: https://www.quukk.com/products/
+- **访问方式**: external_site
+- **证据状态**: public_description
+- **最后核验**: 2026-12-23
+- **公开动作**: 当前未声明公开动作。
+
+## 在智能组织（AgentOrg）中的协作方式
+
+在智能组织中承担“全行业外部招投标商机与竞品情报台”：依托百源 APIRouter 的高并发商业数据接口与归一 UniHub 的账号钱包体系，供销售智人与起草智能体检索同类采购规模、跟踪重点甲方与竞争对手动态。
+
+## 选型对比与适用边界
+
+面向全国全行业政企供应商、软硬件集成商、工程物业服务商与通用 ToB 销售团队时选择标讯雷达 BiddingInfo；仅针对房地产/土地/资产评估及造价审价机构时选垂直版估界 Tender Radar。
 
 ## 适用客群
 
@@ -12,28 +35,33 @@
 - 项目生命周期与附件直查：串联采购意向、招标公告、更正答疑与中标结果，直达公告原文与项目附件
 - 重点客户与同行盯盘工作台：持续跟踪目标甲方招标动态与竞争对手中标份额，辅助投标决策与商机拓客
 
-## 能力
+## 能力清单
 
 - 全行业招中标检索 (`public_description`)
 - 项目周期与竞品追踪 (`public_description`)
 
-## 边界
+## 常见问题（FAQ）
+
+### 标讯雷达 BiddingInfo 支持哪些检索与盯盘能力？
+
+支持全国各省市地区、行业分类、预算金额门槛、采购方式与 AI 语义找标组合检索，完整串联采购意向、招标公告、更正答疑与中标结果，并提供重点甲方与竞争对手盯盘工作台。
+
+### 标讯雷达能直接查看原始公告与标书附件吗？
+
+可以。项目详情页串联全生命周期节点，支持直查公告原文与已公开的招标项目附件，辅助销售与投标团队快速研判资质与技术要求。
+
+### 标讯雷达是否支持归一账号与分销推广？
+
+支持。标讯雷达使用归一 UniHub 统一账号登录与共享钱包结算，并支持在归一合伙人中心生成单品定向推广链接。
+
+## 证据与能力边界
 
 - 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
 
-- **官方产品入口**: https://biddinginfo.quukk.com/
-- **品牌与标志规范**: https://biddinginfo.quukk.com/brand/
-- **运行形态**: Web
-- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
-- **返回全系产品列表**: https://www.quukk.com/products/
-- **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-12
-- **公开动作**: 当前未声明公开动作。
-
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品目录公开介绍。
-- `public_site_copy`: https://biddinginfo.quukk.com/ — 标讯雷达产品正式站点入口。
+- `public_site_copy`: https://www.quukk.com/#other — quukk 主站其他商用产品目录公开介绍。
+- `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品与推广目录介绍。
+- `public_site_copy`: https://biddinginfo.quukk.com/ — 标讯雷达 BiddingInfo 正式站点入口。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

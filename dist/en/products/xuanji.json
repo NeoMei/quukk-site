@@ -17,6 +17,22 @@
     "Explicit review & rework branches: connect execution and audit nodes with clear approval or revision paths",
     "Modular subflow reuse: package recurring workflow stages as subflows to reuse across future projects"
   ],
+  "agentorg_collaboration": "Provides workflow orchestration and quality gates in an AgentOrg: wiring parallel collection, drafting, verification and human sign-off into explicit DAGs where rejected work or failed tests automatically route feedback back for rework before final approval.",
+  "selection_note": "Choose XuanGene when you need repeatable multi-stage pipelines with parallel agent nodes, explicit rejection/rework loops and human approval gates. Use AgentsBB first for unstructured multi-perspective brainstorming.",
+  "faqs": [
+    {
+      "question": "What problem does XuanGene solve in multi-agent teams?",
+      "answer": "It prevents uncontrolled handoffs and broken rework loops by visually wiring agent roles, parallel tasks, automated checks and human approval gates—routing rejections and failure logs back to the responsible stage automatically."
+    },
+    {
+      "question": "Can workflows be reused across projects?",
+      "answer": "Yes. Proven stages can be packaged as modular subflows and reused across new projects without rebuilding from scratch."
+    },
+    {
+      "question": "How do teams access XuanGene?",
+      "answer": "Visit https://www.xuangene.com/ directly to explore XuanGene's visual workflow orchestration capabilities."
+    }
+  ],
   "partner_supported": false,
   "url": "https://www.xuangene.com/",
   "brand_pages": {
@@ -28,29 +44,40 @@
   "capabilities": [
     {
       "id": "agent-workflows",
-      "name": "Agent workflows",
+      "name": "Visual multi-agent workflow orchestration",
+      "status": "public_description"
+    },
+    {
+      "id": "review-rework-routing",
+      "name": "Human review gates and rework routing",
       "status": "public_description"
     }
   ],
   "limits": [
-    "工作流编辑器截图不表示工作流已经成功执行。"
+    "主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。"
   ],
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#xuangene",
+      "note_zh": "quukk 主站第八版璇玑产品介绍与退回修改协作示例。",
+      "note_en": "quukk v8 homepage XuanGene overview and rework gate example."
     },
     {
-      "kind": "user_provided_product_material",
-      "url": "https://www.quukk.com/#xuanji",
-      "note_zh": "工作流编辑器截图中的离线状态按原样保留。",
-      "note_en": "Workflow editor screenshot preserves its original offline indicator."
+      "kind": "interface_example",
+      "url": "https://www.quukk.com/#xuangene",
+      "note_zh": "芯风向工作流 20 节点含复核驳回重试模拟回放截图。",
+      "note_en": "20-node Xinfengxiang workflow simulation replay screenshot."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.xuangene.com/",
+      "note_zh": "璇玑 XuanGene 官方产品网站。",
+      "note_en": "Official XuanGene product website."
     }
   ]
 }

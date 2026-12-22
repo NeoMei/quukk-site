@@ -339,7 +339,7 @@
     primary.hidden = directory;
     $('#other').hidden = !directory;
     document.body.classList.toggle('subpage', directory);
-    document.title = directory ? '其他商用产品 · quukk' : 'quukk · 让智能，成为生产力';
+    document.title = directory ? '其他商用产品 · quukk' : 'quukk · 让智能，成为生产力｜智能组织（AgentOrg）与多智能体协作平台';
     const row = steps.find((r) => r.dataset.step === id);
     let sheet = sheets.findIndex((s) => s.id === id);
     if (id === 'story') sheet = 0;

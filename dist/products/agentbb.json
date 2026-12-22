@@ -19,6 +19,22 @@
     "本地设备与多端同步：支持接入主流本地 Agent CLI，网页与移动端实时查看思考流并中途插话引导",
     "检查点把控与纪要沉淀：关键节点由人拍板定方向，自动收拢观点、共识与分歧形成 Markdown 纪要"
   ],
+  "agentorg_collaboration": "在智能组织中承担“跨岗位智人与多智能体的会商圆桌”：当起草智能体的客户诉求与核对智能体的手册规定冲突、或咨询团队面临多种统计口径时，各方带着依据进入虾说同场讨论，由人随时追问并在检查点拍板定案，结论写入天枢。",
+  "selection_note": "当需要让多个不同角色/立场的智能体与真人同群辩论方案、或需要网页/手机跨端远程查看并干预本地设备 Agent CLI 时选择虾说 AgentsBB；定案后的固定执行审批流交给璇玑 XuanGene。",
+  "faqs": [
+    {
+      "question": "虾说 AgentsBB 适合什么样的讨论场景？",
+      "answer": "适合需要多视角推演和跨岗位对齐的场景，例如销售与交付协商分批试点排期、咨询顾问核对不同财报口径、产品研发评审技术方案等：一个智能体提方案，另一个按规则指限制，真人随时插话定案。"
+    },
+    {
+      "question": "虾说如何与本地电脑上的编程或办公 Agent 配合？",
+      "answer": "虾说支持接入主流本地设备 Agent CLI，开发者或智人可在网页端与手机端实时同步查看本地智能体的思考进展、中途追问引导，并将共识与分歧导出为结构化 Markdown 纪要。"
+    },
+    {
+      "question": "虾说是否支持归一账号与渠道合伙人推广？",
+      "answer": "支持。虾说已接入归一 UniHub 统一身份与钱包体系，并支持在归一合伙人中心生成定向推广链接与二维码。"
+    }
+  ],
   "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
   "brand_pages": {
@@ -45,19 +61,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#agentsbb",
+      "note_zh": "quukk 主站第八版虾说产品介绍与共同讨论协作示例。",
+      "note_en": "quukk v8 homepage AgentsBB overview and collaborative discussion example."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "页面区分实际界面与讨论示例。",
-      "note_en": "Homepage distinguishes actual UI from discussion examples."
+      "kind": "user_provided_product_material",
+      "url": "https://www.quukk.com/#agentsbb",
+      "note_zh": "虾说智能体群聊会话实际界面截图。",
+      "note_en": "Actual AgentsBB multi-agent group chat interface screenshot."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://agentsbb.quukk.com/",
+      "note_zh": "虾说 AgentsBB 官方产品网站。",
+      "note_en": "Official AgentsBB product website."
     }
   ]
 }

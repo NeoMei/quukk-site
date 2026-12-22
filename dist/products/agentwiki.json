@@ -17,8 +17,24 @@
     "自然语言语义搜索：按实际工作问题检索关联页面，随时回到原文阅读完整细节",
     "知识图谱关联探索：直观查看文档与主题间的拓扑连接，帮助新成员快速理清来龙去脉"
   ],
+  "agentorg_collaboration": "在智能组织中承担“跨角色与跨智能体的共同记忆和交接中心”：上游承接犇马写出的方案初稿、灵犀核实的制度条款与虾说达成的讨论决议，下游为核对智能体、方案智能体与负责人提供带版本变更记录的可追溯上下文。",
+  "selection_note": "当团队需要人与 Agent 按权限共同创建、编辑、交接项目文档并追溯每次修改记录时选择天枢 AgentWiki；若核心诉求是对大批既有制度、合同、手册做原文片段引用问答，应搭配或选用灵犀 Knowisp。",
+  "faqs": [
+    {
+      "question": "天枢 AgentWiki 和普通在线文档工具有什么不同？",
+      "answer": "天枢专为“人与智能体混编团队”设计：不仅人类成员可按空间权限读写 Markdown 文档、按语义与知识图谱检索关联上下文，获授权的本地与云端智能体也能直接读取项目背景、接手待办并写回修订依据，每次变更均可追溯。"
+    },
+    {
+      "question": "天枢 AgentWiki 与灵犀 Knowisp 该如何配合？",
+      "answer": "常见分工是把公司现行手册、规章制度与合同沉淀在灵犀 Knowisp 供智能体按原文引用查证，再把具体项目的初稿、适用条款结论与审批排期写回天枢 AgentWiki 供项目组协同推进。"
+    },
+    {
+      "question": "天枢是否支持企业团队席位与渠道推广？",
+      "answer": "支持。天枢接入归一 UniHub 统一身份与钱包体系，支持企业组织席位管理，并已纳入归一合伙人推广目录。"
+    }
+  ],
   "partner_supported": true,
-  "url": "https://AgentWiki.quukk.com/",
+  "url": "https://agentwiki.quukk.com/",
   "brand_pages": {
     "zh": "https://agentwiki.quukk.com/brand/",
     "en": "https://agentwiki.quukk.com/en/brand/"
@@ -43,19 +59,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "note_zh": "quukk 主站第八版天枢产品说明与协作示例。",
+      "note_en": "quukk v8 homepage AgentWiki overview and workflow handoffs."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "页面中的阅读界面标注为界面示例。",
-      "note_en": "Reading interface on homepage is marked as an interface example."
+      "kind": "public_site_copy",
+      "url": "https://agentwiki.quukk.com/",
+      "note_zh": "天枢 AgentWiki 官方产品网站与公开界面图。",
+      "note_en": "Official AgentWiki product site and workspace screenshot."
     }
   ]
 }

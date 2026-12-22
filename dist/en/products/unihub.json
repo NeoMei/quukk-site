@@ -17,6 +17,22 @@
     "Enterprise seats & spending caps: organize teams, assign per-product seats, set cycle limits and review billing",
     "Ecosystem partner center: generate referral codes, product-targeted links and branded QR codes with live tracking"
   ],
+  "agentorg_collaboration": "Forms the identity, team-seat governance, shared wallet and partner attribution bedrock of an AgentOrg: admins provision seats and spending limits once in UniHub so authorized Agentors and agents can operate across connected apps and gateways.",
+  "selection_note": "Use UniHub whenever managing cross-app sign-in, personal memberships or credit packs, enterprise team seats and budget caps, or channel partner referral links (unihub.quukk.com/partner).",
+  "faqs": [
+    {
+      "question": "How do enterprise admins govern team usage in UniHub?",
+      "answer": "Admins create an organization in UniHub, assign per-product seats to team members, configure periodic spending caps, and review consolidated usage and billing in one console."
+    },
+    {
+      "question": "Does one UniHub wallet work across multiple quukk products?",
+      "answer": "Yes. One UniHub identity and shared wallet balance connect across integrated quukk apps so users do not need separate accounts or balances per tool."
+    },
+    {
+      "question": "How does the UniHub Partner Center attribution work?",
+      "answer": "Partners activate at https://unihub.quukk.com/partner to generate universal or product-targeted links and QR codes. Once a new user binds on first registration, attribution persists across connected ecosystem products."
+    }
+  ],
   "partner_supported": true,
   "url": "https://unihub.quukk.com/",
   "brand_pages": {
@@ -43,7 +59,7 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",

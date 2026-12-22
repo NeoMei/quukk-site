@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FAF7F2">
-  <title>What is an AgentOrg? What is an Agentor? | quukk Glossary</title>
+  <title>What is an AgentOrg &amp; Agentor? | Architecture Mapping &amp; Glossary · quukk</title>
   <link rel="canonical" href="https://www.quukk.com/en/glossary.html">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/glossary.html">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/glossary.html">
@@ -12,41 +12,56 @@
   <script src="/language.js?v=20261212-seo"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
   <link rel="stylesheet" href="/language.css">
-  <meta name="description" content="quukk defines two core terms: an Agentor is a person who works by leading a team of AI agents; an AgentOrg is an organization staffed by agentors and agents working together across shared tools and infrastructure.">
-  <meta name="keywords" content="AgentOrg,Agentor,glossary,intelligent organization,multi-agent organization,quukk">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="quukk defines two foundational concepts: an Agentor is a person who leads a team of AI agents while retaining final judgment; an AgentOrg is an organization staffed jointly by Agentors and agents—mapped across all 11 quukk applications and infrastructure platforms.">
+  <meta name="keywords" content="AgentOrg,Agentor,glossary,intelligent organization,multi-agent architecture,SuperWagie,AgentWiki,Knowisp,AgentsBB,XuanGene,UniHub,LLMRouter,APIRouter,quukk">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta property="og:site_name" content="quukk">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="What is an AgentOrg? What is an Agentor? | quukk Glossary">
-  <meta property="og:description" content="quukk defines two core terms: an Agentor is a person who works through agents; an AgentOrg is an organization staffed by agentors and agents.">
+  <meta property="og:title" content="What is an AgentOrg &amp; Agentor? | Architecture Mapping &amp; Glossary · quukk">
+  <meta property="og:description" content="Core definitions of Agentor and AgentOrg, and how all 11 quukk AI applications and infrastructure gateways divide labor across an intelligent organization.">
   <meta property="og:url" content="https://www.quukk.com/en/glossary.html">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta property="og:image" content="https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1254">
-  <meta property="og:image:height" content="1254">
-  <meta property="og:image:alt" content="quukk Q brand mark">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="quukk AgentOrg — Put AI to work across teams of AI agents">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="What is an AgentOrg? What is an Agentor? | quukk Glossary">
-  <meta name="twitter:description" content="quukk defines two core terms: Agentor and AgentOrg, and how the quukk product suite supports them.">
-  <meta name="twitter:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
-  <meta name="twitter:image:alt" content="quukk Q brand mark">
+  <meta name="twitter:title" content="What is an AgentOrg &amp; Agentor? | Architecture Mapping &amp; Glossary · quukk">
+  <meta name="twitter:description" content="Definitions of Agentor and AgentOrg, plus the complete architecture mapping to quukk's 11 AI products and gateways.">
+  <meta name="twitter:image" content="https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg">
+  <meta name="twitter:image:alt" content="quukk AgentOrg — Put AI to work across teams of AI agents">
   <style>
     body { background: #faf7f2; color: #302a25; }
-    .wrap { width: min(820px, calc(100% - 48px)); margin-inline: auto; padding: 36px 0 96px; }
+    .wrap { width: min(880px, calc(100% - 44px)); margin-inline: auto; padding: 36px 0 96px; }
     .top-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 20px; margin-bottom: 36px; border-bottom: 1px solid #ded3c7; font-size: 14.5px; }
     .top-links { display: flex; flex-wrap: wrap; gap: 20px; }
     .top-links a:hover { color: #aa603f; }
-    h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.35; letter-spacing: -.03em; }
-    .lede { margin-top: 18px; color: #5a4f47; font-size: 17px; line-height: 1.9; }
-    .term { margin-top: 34px; padding: 26px 28px; background: #fffdfa; border: 1px solid #ded3c7; border-radius: 8px; }
+    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.28; letter-spacing: -.03em; }
+    .lede { margin-top: 16px; color: #5a4f47; font-size: 17px; line-height: 1.82; }
+    .term { margin-top: 28px; padding: 26px 28px; background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; }
     .term h2 { font-size: 22px; font-weight: 600; }
-    .term h2 span { margin-left: 8px; padding: 2px 9px; background: #f1e3d3; border-radius: 999px; color: #8b482e; font-size: 12px; font-weight: 400; }
-    .term p { margin-top: 12px; color: #5f544b; font-size: 16px; line-height: 1.95; }
+    .term h2 span { margin-left: 8px; padding: 2px 10px; background: #f1e3d3; border-radius: 999px; color: #8b482e; font-size: 12.5px; font-weight: 500; }
+    .term p { margin-top: 12px; color: #544940; font-size: 16px; line-height: 1.88; }
+    .arch-section { margin-top: 44px; }
+    .arch-section h2 { font-size: 23px; font-weight: 600; margin-bottom: 10px; }
+    .arch-section > p { color: #5f544b; font-size: 15.5px; line-height: 1.78; margin-bottom: 18px; }
+    .table-wrap { overflow-x: auto; border: 1px solid #ded3c7; border-radius: 10px; background: #fffdfa; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.65; }
+    th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #ebe2d8; vertical-align: top; }
+    thead th { background: #f4ece2; font-weight: 600; color: #302a25; white-space: nowrap; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+    table a { color: #8b482e; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-block { margin-top: 44px; }
+    .faq-block h2 { font-size: 23px; font-weight: 600; margin-bottom: 16px; }
+    .faq-item { background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; padding: 20px 24px; margin-bottom: 14px; }
+    .faq-item h3 { font-size: 17px; font-weight: 600; margin: 0 0 8px; color: #2b241f; }
+    .faq-item p { margin: 0; color: #5a4f47; font-size: 15.5px; line-height: 1.8; }
     .links-foot { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; }
     .back { display: inline-block; padding-bottom: 6px; border-bottom: 1px solid #c7a58d; color: #8b482e; font-size: 15px; }
   </style>
@@ -58,6 +73,7 @@
       "@type": "Organization",
       "@id": "https://www.quukk.com/#organization",
       "name": "quukk",
+      "alternateName": ["quukk AgentOrg", "quukk 智能组织"],
       "url": "https://www.quukk.com/",
       "logo": {
         "@type": "ImageObject",
@@ -65,7 +81,16 @@
         "width": 224,
         "height": 224
       },
-      "email": "quukk2026@agent.qq.com"
+      "email": "quukk2026@agent.qq.com",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "email": "quukk2026@agent.qq.com",
+          "contactType": "customer support",
+          "availableLanguage": ["zh-CN", "en"]
+        }
+      ],
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "WebSite",
@@ -73,38 +98,85 @@
       "name": "quukk",
       "url": "https://www.quukk.com/",
       "inLanguage": ["zh-CN", "en"],
-      "publisher": {"@id": "https://www.quukk.com/#organization"}
+      "publisher": {"@id": "https://www.quukk.com/#organization"},
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "WebPage",
       "@id": "https://www.quukk.com/en/glossary.html#webpage",
       "url": "https://www.quukk.com/en/glossary.html",
-      "name": "What is an AgentOrg? What is an Agentor? | quukk Glossary",
-      "description": "quukk defines two core terms: an Agentor is a person who works through agents; an AgentOrg is an organization staffed by agentors and agents.",
+      "name": "What is an AgentOrg & Agentor? | Architecture Mapping & Glossary · quukk",
+      "description": "Core definitions of Agentor and AgentOrg, and how all 11 quukk applications and infrastructure gateways divide labor across an intelligent organization.",
       "inLanguage": "en",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {"@id": "https://www.quukk.com/#website"},
+      "about": {"@id": "https://www.quukk.com/#organization"},
       "mainEntity": {"@id": "https://www.quukk.com/en/glossary.html#terms"},
-      "breadcrumb": {"@id": "https://www.quukk.com/en/glossary.html#breadcrumb"}
+      "breadcrumb": {"@id": "https://www.quukk.com/en/glossary.html#breadcrumb"},
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", ".lede", "#agentor", "#agentorg", "#glossary-faq"]
+      }
     },
     {
       "@type": "DefinedTermSet",
       "@id": "https://www.quukk.com/en/glossary.html#terms",
-      "name": "quukk glossary",
+      "name": "quukk AgentOrg Glossary",
       "url": "https://www.quukk.com/en/glossary.html",
       "hasDefinedTerm": [
         {
           "@type": "DefinedTerm",
+          "@id": "https://www.quukk.com/en/glossary.html#agentor",
           "name": "Agentor (智人)",
-          "description": "A person who works through agents. Instead of operating every step by hand, they lead a team of their own agents: judgement stays with the person, while search, drafting, checking and code go to the agents. Two agentors arrive with their own conclusions and evidence, so one round is often enough."
+          "alternateName": ["Agentor", "智人"],
+          "description": "A person who works by leading their own team of AI agents: keeping goal-setting, trade-off judgment and final approval with the human while delegating search, drafting, verification and code execution to agents. When two Agentors collaborate, both arrive with grounded conclusions and citations."
         },
         {
           "@type": "DefinedTerm",
+          "@id": "https://www.quukk.com/en/glossary.html#agentorg",
           "name": "AgentOrg (智能组织)",
-          "description": "An organization staffed by agentors and agents. Not layered by fixed posts, but assembled around the task at hand: execution, information exchange, process scheduling and archiving are separated, then held up by one shared identity and balance."
+          "alternateName": ["AgentOrg", "Intelligent Organization", "智能组织"],
+          "description": "An organization staffed jointly by Agentors and AI agents, assembled around tasks rather than rigid silos: separating execution, context handoff, cited policy verification, multi-agent discussion and review scheduling atop unified identity, shared wallets, LLM routing and commercial data gateways."
         }
       ],
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.quukk.com/en/glossary.html#faq",
+      "isPartOf": {"@id": "https://www.quukk.com/en/glossary.html#webpage"},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is an Agentor different from someone using a standalone AI chatbot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standalone chatbot use relies on manual copy-pasting between chat windows and work files. An Agentor leads specialized drafting, verification and planning agents connected to local workspaces, shared wikis and cited policy libraries—keeping human effort focused on judgment and sign-off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does an AgentOrg separate execution, wiki handoffs, cited Q&A, roundtables and workflow scheduling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Collapsing everything into ephemeral chats breaks permission boundaries, hides source citations and drops rejection/rework loops. Separating SuperWagie (execution), AgentWiki (shared project handoffs), Knowisp (cited policy archives), AgentsBB (multi-role debates) and XuanGene (review gates) creates auditable handoffs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an organization have to adopt all 11 quukk products at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Teams start where the immediate bottleneck lives—such as local execution in SuperWagie, cited document Q&A in Knowisp, or vertical tender radar in Tender Radar and BiddingInfo—backed by one UniHub account, and connect AgentWiki, AgentsBB and XuanGene as cross-role workflows grow."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -126,18 +198,97 @@
         <a href="/en/products/">All products</a>
         <a href="/en/brand.html">Brand &amp; logo</a>
         <a href="/llms.txt">llms.txt</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
         <a href="/agent-manifest.json">agent-manifest.json</a>
       </nav>
       <div class="language-switch" role="group" aria-label="Language"><a href="/glossary.html" data-language="zh" lang="zh-CN" hreflang="zh-CN">中文</a><span aria-hidden="true">/</span><a href="/en/glossary.html" data-language="en" lang="en" hreflang="en" aria-current="page">EN</a></div>
     </header>
     <main>
-      <h1>Two terms: Agentor and AgentOrg</h1>
-      <p class="lede">quukk defines two terms: an Agentor is a person who works through agents; an AgentOrg is an organization staffed by agentors and agents. With how the quukk product suite supports them.</p>
-      <article class="term"><h2>Agentor <span>智人</span></h2><p>A person who works through agents. Instead of operating every step by hand, they lead a team of their own agents: judgement stays with the person, while search, drafting, checking and code go to the agents. Two agentors arrive with their own conclusions and evidence, so one round is often enough.</p></article>
-      <article class="term"><h2>AgentOrg <span>智能组织</span></h2><p>An organization staffed by agentors and agents. Not layered by fixed posts, but assembled around the task at hand: execution, information exchange, process scheduling and archiving are separated, then held up by one shared identity and balance.</p></article>
+      <h1>Core Concepts: Agentor &amp; AgentOrg</h1>
+      <p class="lede">One person using AI gets faster; a team that places AI agents into clear organizational roles gets a more reliable way of working together. Below are quukk&rsquo;s definitions of Agentor and AgentOrg, mapped directly to all 11 products in the ecosystem.</p>
+
+      <article id="agentor" class="term">
+        <h2>Agentor <span lang="zh-CN">智人</span></h2>
+        <p>A person who works by leading their own team of AI agents. Rather than operating every step manually, they keep goal-setting, trade-off judgment and final approval with the human while delegating search, drafting, policy verification and code execution to agents. When two Agentors meet, each arrives with conclusions and cited evidence already prepared.</p>
+      </article>
+
+      <article id="agentorg" class="term">
+        <h2>AgentOrg <span lang="zh-CN">智能组织</span></h2>
+        <p>An organization staffed jointly by Agentors and AI agents. Assembled around tasks rather than rigid departmental silos, it separates task execution, project context handoff, cited policy verification, multi-agent discussion and review scheduling—held together by one unified identity, shared wallet and model/data API foundation so collaboration is auditable and knowledge compounds.</p>
+      </article>
+
+      <section class="arch-section" aria-labelledby="mapping-title">
+        <h2 id="mapping-title">AgentOrg Architecture Layers &amp; Product Mapping</h2>
+        <p>Each quukk product owns one clear responsibility in an AgentOrg, connecting through traceable documents, citations and review states:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Organizational Layer</th>
+                <th scope="col">quukk Product(s)</th>
+                <th scope="col">Primary Responsibility &amp; Deliverables</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Task Execution &amp; Creation</th>
+                <td><a href="/en/products/superwagie.html">SuperWagie</a></td>
+                <td>Cross-platform local AI desktop workspace (macOS / Windows / Linux) driving research, writing and coding from local project folders to deliverables.</td>
+              </tr>
+              <tr>
+                <th scope="row">Shared Memory &amp; Handoff</th>
+                <td><a href="/en/products/agentwiki.html">AgentWiki</a></td>
+                <td>Read-write collaborative wiki and knowledge graph where people and agents co-author Markdown pages, hand off tasks and trace revision history.</td>
+              </tr>
+              <tr>
+                <th scope="row">Cited Policy &amp; Archive Q&amp;A</th>
+                <td><a href="/en/products/knowisp.html">Knowisp</a></td>
+                <td>Enterprise document archive and Q&amp;A returning passage-level source citations across manuals, contracts and financial filings, plus grounded drafting.</td>
+              </tr>
+              <tr>
+                <th scope="row">Multi-Agent Roundtables</th>
+                <td><a href="/en/products/agentbb.html">AgentsBB</a></td>
+                <td>Multi-role discussion space where specialized agents and humans debate options in rounds, sync local Agent CLIs across screens and export checkpoint minutes.</td>
+              </tr>
+              <tr>
+                <th scope="row">Workflow &amp; Review Gates</th>
+                <td><a href="/en/products/xuanji.html">XuanGene</a></td>
+                <td>Visual multi-agent workflow orchestrator wiring parallel stages, automated tests, rejection/rework loops and human approval sign-offs.</td>
+              </tr>
+              <tr>
+                <th scope="row">Vertical Intelligence &amp; Creative</th>
+                <td><a href="/en/products/tender-radar.html">Tender Radar</a> · <a href="/en/products/biddinginfo.html">BiddingInfo</a> · <a href="/en/products/badaimao.html">SongReborn</a></td>
+                <td>Appraisal-specific tender denoising radar, nationwide cross-industry tender &amp; competitor intelligence, and producer track-by-track AI song reconstruction.</td>
+              </tr>
+              <tr>
+                <th scope="row">Identity &amp; Gateway Base</th>
+                <td><a href="/en/products/unihub.html">UniHub</a> · <a href="/en/products/llmrouter.html">LLMRouter</a> · <a href="/en/products/apirouter.html">APIRouter</a></td>
+                <td>UniHub unifies accounts, team seats, shared wallets and partner referrals; LLMRouter unifies multi-vendor LLM APIs; APIRouter caches and meters commercial data APIs.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="glossary-faq" class="faq-block" aria-labelledby="glossary-faq-title">
+        <h2 id="glossary-faq-title">Frequently Asked Questions</h2>
+        <article class="faq-item">
+          <h3>How is an Agentor different from someone using a standalone AI chatbot?</h3>
+          <p>Standalone chatbot usage relies on manual copy-pasting between chat threads and local files. An Agentor leads specialized drafting, verification and planning agents connected directly to workspaces, shared wikis and cited policy archives—keeping human attention on judgment and approval.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Why does an AgentOrg separate execution, wiki handoffs, cited Q&amp;A, roundtables and workflow scheduling?</h3>
+          <p>Mixing every step in ephemeral chat windows breaks access control, obscures source citations and loses rework accountability. Separating SuperWagie, AgentWiki, Knowisp, AgentsBB and XuanGene gives teams clean handoff boundaries and durable institutional memory.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Does an organization have to adopt all 11 quukk products at once?</h3>
+          <p>No. Teams start with the single bottleneck that hurts most—such as SuperWagie for local execution, Knowisp for cited policy Q&amp;A, or Tender Radar / BiddingInfo for market opportunities—under one UniHub identity, and connect AgentWiki, AgentsBB and XuanGene as multi-role workflows expand.</p>
+        </article>
+      </section>
+
       <div class="links-foot">
-        <a class="back" href="/en/products/">Browse all products →</a>
-        <a class="back" href="/en/">Back to home →</a>
+        <a class="back" href="/en/products/">Browse all 11 products &amp; comparison matrix →</a>
+        <a class="back" href="/en/">Back to homepage →</a>
       </div>
     </main>
   </div>

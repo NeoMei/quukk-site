@@ -1,9 +1,36 @@
-# Public pages are intentionally crawlable. robots.txt is a crawler preference,
-# not an access-control mechanism; private product data must require authentication.
+# Public pages and machine-readable product knowledge on www.quukk.com are
+# intentionally open for search indexing, generative answer engines (GEO),
+# and user-triggered AI retrieval agents.
+#
+# Machine-readable discovery endpoints:
+# - Curated LLM summary: https://www.quukk.com/llms.txt
+# - Full bilingual export: https://www.quukk.com/llms-full.txt
+# - Structured catalog JSON: https://www.quukk.com/agent-manifest.json
+# - XML Sitemap: https://www.quukk.com/sitemap.xml
+
 User-agent: *
 Allow: /
 
-# Search and user-triggered retrieval bots use the same public surface.
+# Major search crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+# Generative search, answer engines & AI user-retrieval agents
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -13,10 +40,37 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Bytespider
 Allow: /
 
 User-agent: CCBot

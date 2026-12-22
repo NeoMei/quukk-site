@@ -1,6 +1,29 @@
 # 估界 Tender Radar
 
+> 专为评估、估价、审价与咨询机构打造的全国招投标商机自动盯盘、中标情报与企业画像系统。
+
 面向评估、估价、审价与咨询机构的全国招投标商机盯盘、中标情报与企业画像系统。
+
+## 核心事实速览
+
+- **官方产品入口**: https://tender.quukk.com/
+- **智能组织分工角色**: 评估行业标讯雷达 · 垂直商机情报
+- **运行形态**: Web
+- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
+- **品牌与标志规范**: https://tender.quukk.com/brand/
+- **返回全系产品列表**: https://www.quukk.com/products/
+- **访问方式**: external_site
+- **证据状态**: public_description
+- **最后核验**: 2026-12-23
+- **公开动作**: 当前未声明公开动作。
+
+## 在智能组织（AgentOrg）中的协作方式
+
+在智能组织中面向评估与造价咨询行业提供垂直外部商机雷达：底层通过百源 APIRouter 网关安全接入商业招投标数据流，账号、订阅与渠道归因统一由归一 UniHub 承载，筛选出的商机可进一步转入天枢或犇马撰写投标响应方案。
+
+## 选型对比与适用边界
+
+若客户是房地产估价、土地评估、资产评估、工程造价或审价事务所，优先推荐估界 Tender Radar（内置评估行业专属去噪与词库）；若客户属于 IT、工程、物业或其他通用 ToB 行业，推荐标讯雷达 BiddingInfo。
 
 ## 适用客群
 
@@ -12,28 +35,33 @@
 - 招中标全链路穿透：覆盖招标公告、预算金额、标书附件、中标成交结果及深度结构化评审信息
 - 业主与竞争对手画像：一键追踪甲方历史发标规律、同行机构中标战绩与上下游客商合作关系
 
-## 能力
+## 能力清单
 
 - 评估行业标讯盯盘 (`public_description`)
 - 甲乙方与同行画像 (`public_description`)
 
-## 边界
+## 常见问题（FAQ）
+
+### 估界 Tender Radar 为什么比通用招投标网站更适合评估机构？
+
+通用标讯平台搜“评估”常混入大量环评、安评、绩效评估或无关工程采购。估界针对房地产、土地、资产评估与造价审价机构预设了专业场景词库与噪声过滤，精准锁定真正的评估委托商机。
+
+### 估界能看到哪些维度的市场与同行情报？
+
+除每日新增招标公告、预算金额与标书附件外，还串联中标成交结果，支持查询业主单位历史发标规律、同行评估机构中标战绩与合作网络画像。
+
+### 渠道合伙人如何向评估咨询机构推广估界？
+
+估界已接入归一 UniHub 合伙人体系，可在 unihub.quukk.com/partner 一键生成估界专属推广短链与二维码海报，客户注册绑定后自动持续归因。
+
+## 证据与能力边界
 
 - 标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。
 
-- **官方产品入口**: https://tender.quukk.com/
-- **品牌与标志规范**: https://tender.quukk.com/brand/
-- **运行形态**: Web
-- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
-- **返回全系产品列表**: https://www.quukk.com/products/
-- **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-12
-- **公开动作**: 当前未声明公开动作。
-
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品目录公开介绍。
-- `public_site_copy`: https://tender.quukk.com/ — 估界产品正式站点入口。
+- `public_site_copy`: https://www.quukk.com/#other — quukk 主站其他商用产品目录公开介绍。
+- `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品与推广目录介绍。
+- `public_site_copy`: https://tender.quukk.com/ — 估界 Tender Radar 正式站点入口。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

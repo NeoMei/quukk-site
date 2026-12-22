@@ -17,6 +17,22 @@
     "多模型与多模态协同：统一接入主流大模型能力，覆盖研究检索、文档处理与多模态图像创作",
     "个人与企业灵活订阅：支持个人会员卡、按需加量积分包及企业团队共享席位管理"
   ],
+  "agentorg_collaboration": "在智能组织中承担“个人与岗位级任务执行器”：智人在本地目录用犇马整理访谈、编写代码或修改文档，通过归一账号调用万流的模型与百源的外部数据，再把产出的方案初稿或修订稿同步至天枢供团队与下游智能体接力。",
+  "selection_note": "当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。",
+  "faqs": [
+    {
+      "question": "犇马 SuperWagie 支持哪些操作系统？",
+      "answer": "犇马 SuperWagie 是跨平台桌面工作台，支持 macOS、Windows 与 Linux，围绕本地项目目录开展资料研究、文档起草与代码开发。"
+    },
+    {
+      "question": "犇马如何与团队内的其他智能体交接成果？",
+      "answer": "个人在犇马中完成方案初稿、菜单手册或代码修改后，可将文档与待核事项写入天枢 AgentWiki 项目空间，或纳入璇玑 XuanGene 的审核发布流程，由同事及其智能体接力复核。"
+    },
+    {
+      "question": "犇马的账号与模型额度如何管理？",
+      "answer": "犇马已接入归一 UniHub 统一账户与共享钱包体系，既支持个人会员卡与加量积分包，也支持企业团队统一分配席位与周期额度，并支持归一合伙人推广归因。"
+    }
+  ],
   "partner_supported": true,
   "url": "https://www.superwagie.com/",
   "brand_pages": {
@@ -43,19 +59,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "note_zh": "quukk 主站第八版应用产品介绍。",
+      "note_en": "quukk v8 homepage product introduction."
     },
     {
       "kind": "interface_example",
       "url": "https://www.quukk.com/#superwagie",
-      "note_zh": "页面中的工作台图像标注为演示数据。",
-      "note_en": "Workbench screenshot on homepage is marked as demo data."
+      "note_zh": "主站展示的犇马工作台真实组件截图（标注为演示数据）。",
+      "note_en": "Workbench component screenshot on homepage marked as demo data."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.superwagie.com/",
+      "note_zh": "犇马 SuperWagie 官方产品网站。",
+      "note_en": "Official SuperWagie product website."
     }
   ]
 }

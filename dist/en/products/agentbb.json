@@ -19,6 +19,22 @@
     "Local Agent CLI & multi-screen sync: connect local device agents with Web and mobile views for live steering",
     "Human checkpoints & Markdown minutes: guide direction at checkpoints and export consensus and open questions"
   ],
+  "agentorg_collaboration": "Acts as the multi-party discussion and alignment room in an AgentOrg: bringing Agentors and their respective agents (including connected local Agent CLIs) into one thread to reconcile conflicting requirements or metrics, with humans steering checkpoints before recording final decisions in AgentWiki.",
+  "selection_note": "Choose AgentsBB for multi-role agent debates, cross-team alignment and mobile/web steering of local Agent CLIs. Hand off settled, repeatable execution pipelines to XuanGene.",
+  "faqs": [
+    {
+      "question": "What scenarios fit AgentsBB best?",
+      "answer": "Scenarios requiring multi-perspective trade-offs—such as reconciling client timelines against policy limits, comparing financial reporting scopes, or stress-testing product architecture—where specialized agents debate in rounds and humans decide at checkpoints."
+    },
+    {
+      "question": "Can AgentsBB connect to local desktop Agent CLIs?",
+      "answer": "Yes. Developers and Agentors can link local device Agent CLIs to monitor reasoning streams across Web and mobile screens, steer mid-discussion, and export structured Markdown minutes."
+    },
+    {
+      "question": "Is AgentsBB eligible for UniHub sign-in and partner promotion?",
+      "answer": "Yes. AgentsBB integrates with UniHub unified accounts, shared wallet billing and the partner referral program."
+    }
+  ],
   "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
   "brand_pages": {
@@ -45,19 +61,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#agentsbb",
+      "note_zh": "quukk 主站第八版虾说产品介绍与共同讨论协作示例。",
+      "note_en": "quukk v8 homepage AgentsBB overview and collaborative discussion example."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#xiashuo",
-      "note_zh": "页面区分实际界面与讨论示例。",
-      "note_en": "Homepage distinguishes actual UI from discussion examples."
+      "kind": "user_provided_product_material",
+      "url": "https://www.quukk.com/#agentsbb",
+      "note_zh": "虾说智能体群聊会话实际界面截图。",
+      "note_en": "Actual AgentsBB multi-agent group chat interface screenshot."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://agentsbb.quukk.com/",
+      "note_zh": "虾说 AgentsBB 官方产品网站。",
+      "note_en": "Official AgentsBB product website."
     }
   ]
 }

@@ -7,8 +7,8 @@
       "zh-CN",
       "en"
     ],
-    "description_zh": "quukk 围绕工具、知识、流程、行业数据与模型基础设施，服务于由人与 agent 混编的智能组织。",
-    "description_en": "quukk builds tools, knowledge, workflow, vertical data intelligence and model infrastructure for organizations where people and agents work together.",
+    "description_zh": "quukk 为智能组织（AgentOrg）提供 AI 生产力应用、垂直行业数据与统一网关底座：带领智能体协作的智人（Agentor）借助犇马、天枢、灵犀、虾说与璇玑完成任务起草、文档交接、原文溯源、多智能体讨论与审核调度，结合估界、标讯雷达与扒带猫等垂直应用，并由归一、万流、百源统一承载身份、模型路由与商业数据接口。",
+    "description_en": "quukk builds AI productivity apps, vertical intelligence products and unified infrastructure for the AgentOrg: Agentors lead teams of AI agents across SuperWagie, AgentWiki, Knowisp, AgentsBB and XuanGene—backed by Tender Radar, BiddingInfo, SongReborn, and the UniHub, LLMRouter and APIRouter foundation.",
     "catalog": {
       "zh": "https://www.quukk.com/products/",
       "en": "https://www.quukk.com/en/products/"
@@ -25,7 +25,11 @@
       "zh": "https://www.quukk.com/brand.html",
       "en": "https://www.quukk.com/en/brand.html"
     },
-    "contact": "quukk2026@agent.qq.com"
+    "contact": "quukk2026@agent.qq.com",
+    "og_images": {
+      "zh": "/assets/agentorg/quukk-og-1200x630.jpg",
+      "en": "/assets/agentorg/quukk-og-en-1200x630.jpg"
+    }
   },
   "products": [
     {
@@ -49,7 +53,7 @@
       "partner_supported": true,
       "logo_kind": "image",
       "logo_src": "/assets/superwagie-logo.png",
-      "preview_image": "/assets/products/superwagie-workbench.jpg",
+      "preview_image": "/assets/agentorg/superwagie-current.jpg",
       "role_zh": "AI 桌面工作台 · 任务执行",
       "role_en": "AI desktop workspace · Task execution",
       "tagline_zh": "在本地工作区把资料检索、内容创作与代码开发推进到可交付成果。",
@@ -88,20 +92,60 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
           "url": "https://www.quukk.com/#superwagie",
-          "note_zh": "官网产品介绍。",
-          "note_en": "Official homepage product introduction."
+          "note_zh": "quukk 主站第八版应用产品介绍。",
+          "note_en": "quukk v8 homepage product introduction."
         },
         {
           "kind": "interface_example",
           "url": "https://www.quukk.com/#superwagie",
-          "note_zh": "页面中的工作台图像标注为演示数据。",
-          "note_en": "Workbench screenshot on homepage is marked as demo data."
+          "note_zh": "主站展示的犇马工作台真实组件截图（标注为演示数据）。",
+          "note_en": "Workbench component screenshot on homepage marked as demo data."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.superwagie.com/",
+          "note_zh": "犇马 SuperWagie 官方产品网站。",
+          "note_en": "Official SuperWagie product website."
         }
+      ],
+      "preview_caption_zh": "犇马 SuperWagie 桌面工作台界面（演示数据）",
+      "preview_caption_en": "SuperWagie local AI desktop workbench (Chinese UI with demo data)",
+      "agentorg_collaboration_zh": "在智能组织中承担“个人与岗位级任务执行器”：智人在本地目录用犇马整理访谈、编写代码或修改文档，通过归一账号调用万流的模型与百源的外部数据，再把产出的方案初稿或修订稿同步至天枢供团队与下游智能体接力。",
+      "agentorg_collaboration_en": "Serves as the local task execution workbench in an AgentOrg: Agentors draft proposals, process local files and write code in SuperWagie, calling models via LLMRouter and external data via APIRouter under their UniHub identity before handing deliverables off to AgentWiki.",
+      "selection_note_zh": "当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。",
+      "selection_note_en": "Choose SuperWagie when individuals or developers need a local desktop workspace for files, writing and coding. Pair with AgentWiki for shared online team handoffs or XuanGene for multi-stage approval workflows.",
+      "faqs_zh": [
+        [
+          "犇马 SuperWagie 支持哪些操作系统？",
+          "犇马 SuperWagie 是跨平台桌面工作台，支持 macOS、Windows 与 Linux，围绕本地项目目录开展资料研究、文档起草与代码开发。"
+        ],
+        [
+          "犇马如何与团队内的其他智能体交接成果？",
+          "个人在犇马中完成方案初稿、菜单手册或代码修改后，可将文档与待核事项写入天枢 AgentWiki 项目空间，或纳入璇玑 XuanGene 的审核发布流程，由同事及其智能体接力复核。"
+        ],
+        [
+          "犇马的账号与模型额度如何管理？",
+          "犇马已接入归一 UniHub 统一账户与共享钱包体系，既支持个人会员卡与加量积分包，也支持企业团队统一分配席位与周期额度，并支持归一合伙人推广归因。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "Which operating systems does SuperWagie support?",
+          "SuperWagie runs natively as a desktop workspace on macOS, Windows and Linux, keeping local project files, writing drafts and code in one context."
+        ],
+        [
+          "How does SuperWagie hand off work to teammates and other agents?",
+          "Deliverables drafted or coded locally in SuperWagie can be written to shared AgentWiki project spaces for context handoff or routed through XuanGene review gates."
+        ],
+        [
+          "How are SuperWagie accounts, seats and credits managed?",
+          "SuperWagie connects to UniHub for single sign-on, personal memberships, credit packs, shared wallet balance, enterprise team seat governance and partner referral attribution."
+        ]
       ]
     },
     {
@@ -113,7 +157,7 @@
         "天枢",
         "AgentWiki"
       ],
-      "url": "https://AgentWiki.quukk.com/",
+      "url": "https://agentwiki.quukk.com/",
       "display_domain": "agentwiki.quukk.com",
       "brand_pages": {
         "zh": "https://agentwiki.quukk.com/brand/",
@@ -123,9 +167,9 @@
       "seo_headline_zh": "人与 Agent 共用的团队知识协作平台",
       "seo_headline_en": "Shared Knowledge Wiki & Graph for Teams and AI Agents",
       "partner_supported": true,
-      "logo_kind": "mask",
-      "logo_src": "/assets/agentwiki-knot-v1.png",
-      "preview_image": "/assets/products/agentwiki-reading.png",
+      "logo_kind": "image",
+      "logo_src": "/assets/agentorg/agentwiki-knot-v2.png",
+      "preview_image": "/assets/agentorg/workspace-zh.png",
       "role_zh": "人机协同知识库 · 信息交换",
       "role_en": "Human-agent wiki · Information exchange",
       "tagline_zh": "让人与智能体读写同一份可追溯知识库，项目经验与上下文持续沉淀。",
@@ -164,20 +208,54 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
           "url": "https://www.quukk.com/#agentwiki",
-          "note_zh": "官网产品介绍。",
-          "note_en": "Official homepage product introduction."
+          "note_zh": "quukk 主站第八版天枢产品说明与协作示例。",
+          "note_en": "quukk v8 homepage AgentWiki overview and workflow handoffs."
         },
         {
-          "kind": "interface_example",
-          "url": "https://www.quukk.com/#agentwiki",
-          "note_zh": "页面中的阅读界面标注为界面示例。",
-          "note_en": "Reading interface on homepage is marked as an interface example."
+          "kind": "public_site_copy",
+          "url": "https://agentwiki.quukk.com/",
+          "note_zh": "天枢 AgentWiki 官方产品网站与公开界面图。",
+          "note_en": "Official AgentWiki product site and workspace screenshot."
         }
+      ],
+      "preview_caption_zh": "天枢 AgentWiki 项目空间目录、Markdown 文档与来源变更面板",
+      "preview_caption_en": "AgentWiki project space tree, Markdown editor and provenance/changelog panel (Chinese UI)",
+      "agentorg_collaboration_zh": "在智能组织中承担“跨角色与跨智能体的共同记忆和交接中心”：上游承接犇马写出的方案初稿、灵犀核实的制度条款与虾说达成的讨论决议，下游为核对智能体、方案智能体与负责人提供带版本变更记录的可追溯上下文。",
+      "agentorg_collaboration_en": "Acts as the shared memory and handoff hub of an AgentOrg: receiving initial drafts from SuperWagie, cited policy clauses verified via Knowisp and decisions from AgentsBB, while exposing traceable Markdown pages and revision history to downstream people and agents.",
+      "selection_note_zh": "当团队需要人与 Agent 按权限共同创建、编辑、交接项目文档并追溯每次修改记录时选择天枢 AgentWiki；若核心诉求是对大批既有制度、合同、手册做原文片段引用问答，应搭配或选用灵犀 Knowisp。",
+      "selection_note_en": "Choose AgentWiki for living, read-write project documentation, human-agent handoffs and revision provenance. Choose Knowisp when you primarily need passage-cited RAG Q&A over static policy or contract archives.",
+      "faqs_zh": [
+        [
+          "天枢 AgentWiki 和普通在线文档工具有什么不同？",
+          "天枢专为“人与智能体混编团队”设计：不仅人类成员可按空间权限读写 Markdown 文档、按语义与知识图谱检索关联上下文，获授权的本地与云端智能体也能直接读取项目背景、接手待办并写回修订依据，每次变更均可追溯。"
+        ],
+        [
+          "天枢 AgentWiki 与灵犀 Knowisp 该如何配合？",
+          "常见分工是把公司现行手册、规章制度与合同沉淀在灵犀 Knowisp 供智能体按原文引用查证，再把具体项目的初稿、适用条款结论与审批排期写回天枢 AgentWiki 供项目组协同推进。"
+        ],
+        [
+          "天枢是否支持企业团队席位与渠道推广？",
+          "支持。天枢接入归一 UniHub 统一身份与钱包体系，支持企业组织席位管理，并已纳入归一合伙人推广目录。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "How is AgentWiki different from a traditional team wiki?",
+          "AgentWiki is built for mixed human-agent teams: authorized AI agents and team members read and write the same structured Markdown spaces, traverse topic links via the knowledge graph, and leave auditable change histories."
+        ],
+        [
+          "When should a team use AgentWiki vs. Knowisp?",
+          "Use AgentWiki as the active read-write workspace for ongoing project handoffs and decisions; use Knowisp to query reference manuals, policies and contracts with passage-level citations."
+        ],
+        [
+          "Does AgentWiki support team seats and partner referrals?",
+          "Yes. AgentWiki integrates with UniHub for unified sign-in, enterprise seat management and partner referral attribution."
+        ]
       ]
     },
     {
@@ -201,7 +279,7 @@
       "partner_supported": false,
       "logo_kind": "image",
       "logo_src": "/assets/xuangene-symbol-primary.svg",
-      "preview_image": "/assets/products/xuanji-workflow.jpg",
+      "preview_image": "/assets/agentorg/xuangene-xinfengxiang.jpg",
       "role_zh": "多智能体工作流 · 流程调度",
       "role_en": "Multi-agent workflow · Process orchestration",
       "tagline_zh": "把角色分工、审核把关与返工分支编排成可视化、可复用的智能体协作流程。",
@@ -223,31 +301,77 @@
       "capabilities": [
         {
           "id": "agent-workflows",
-          "name_zh": "agent 工作流",
-          "name_en": "Agent workflows",
+          "name_zh": "多智能体可视化工作流编排",
+          "name_en": "Visual multi-agent workflow orchestration",
+          "status": "public_description"
+        },
+        {
+          "id": "review-rework-routing",
+          "name_zh": "人工审核把关与驳回返工调度",
+          "name_en": "Human review gates and rework routing",
           "status": "public_description"
         }
       ],
       "limits": [
-        "工作流编辑器截图不表示工作流已经成功执行。"
+        "主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。"
       ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
-          "url": "https://www.quukk.com/#xuanji",
-          "note_zh": "官网产品介绍。",
-          "note_en": "Official homepage product introduction."
+          "url": "https://www.quukk.com/#xuangene",
+          "note_zh": "quukk 主站第八版璇玑产品介绍与退回修改协作示例。",
+          "note_en": "quukk v8 homepage XuanGene overview and rework gate example."
         },
         {
-          "kind": "user_provided_product_material",
-          "url": "https://www.quukk.com/#xuanji",
-          "note_zh": "工作流编辑器截图中的离线状态按原样保留。",
-          "note_en": "Workflow editor screenshot preserves its original offline indicator."
+          "kind": "interface_example",
+          "url": "https://www.quukk.com/#xuangene",
+          "note_zh": "芯风向工作流 20 节点含复核驳回重试模拟回放截图。",
+          "note_en": "20-node Xinfengxiang workflow simulation replay screenshot."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.xuangene.com/",
+          "note_zh": "璇玑 XuanGene 官方产品网站。",
+          "note_en": "Official XuanGene product website."
         }
+      ],
+      "preview_caption_zh": "璇玑 XuanGene 芯风向工作流 20 节点编排与驳回重试模拟回放",
+      "preview_caption_en": "XuanGene 20-node workflow orchestration showing parallel collection, human review, rejection rework and publishing (Chinese UI)",
+      "agentorg_collaboration_zh": "在智能组织中承担“流程调度与质量闸门”：把并行采集、起草、核对与人工审批连接成显式工作流；当测试未过或交付经理驳回方案时，审批意见与日志随任务自动退回上游智能体重写并再次复核，通过后触发下游交付与归档。",
+      "agentorg_collaboration_en": "Provides workflow orchestration and quality gates in an AgentOrg: wiring parallel collection, drafting, verification and human sign-off into explicit DAGs where rejected work or failed tests automatically route feedback back for rework before final approval.",
+      "selection_note_zh": "当团队需要固化标准作业程序（SOP）、并行调度多智能体并严格执行“复核—驳回修改—人工批准”闭环时选择璇玑 XuanGene；若处于方案探索期的自由多角色讨论，先用虾说 AgentsBB。",
+      "selection_note_en": "Choose XuanGene when you need repeatable multi-stage pipelines with parallel agent nodes, explicit rejection/rework loops and human approval gates. Use AgentsBB first for unstructured multi-perspective brainstorming.",
+      "faqs_zh": [
+        [
+          "璇玑 XuanGene 主要解决多智能体协作中的什么痛点？",
+          "解决“流程不可控、漏审与返工断链”问题。通过可视化节点定义每个角色的输入输出事件、并行分支与人工复核关卡，当审核驳回或回归测试失败时，意见与日志会随任务自动退回对应智能体修订并重新送审。"
+        ],
+        [
+          "成熟的工作流能否跨项目复用？",
+          "可以。璇玑支持将经过验证的采集、核对或测试审核环节封装为模块化子流程，在新项目中直接调用，避免每次从零搭建。"
+        ],
+        [
+          "如何访问璇玑 XuanGene？",
+          "可通过官方入口 https://www.xuangene.com/ 直接访问了解产品详情与工作流能力（当前属官网直达产品）。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "What problem does XuanGene solve in multi-agent teams?",
+          "It prevents uncontrolled handoffs and broken rework loops by visually wiring agent roles, parallel tasks, automated checks and human approval gates—routing rejections and failure logs back to the responsible stage automatically."
+        ],
+        [
+          "Can workflows be reused across projects?",
+          "Yes. Proven stages can be packaged as modular subflows and reused across new projects without rebuilding from scratch."
+        ],
+        [
+          "How do teams access XuanGene?",
+          "Visit https://www.xuangene.com/ directly to explore XuanGene's visual workflow orchestration capabilities."
+        ]
       ]
     },
     {
@@ -271,8 +395,8 @@
       "seo_headline_en": "Enterprise Document Search & Cited Knowledge Q&A Tool",
       "partner_supported": true,
       "logo_kind": "image",
-      "logo_src": "/assets/knowisp-icon-small.svg",
-      "preview_image": "/assets/products/lingxi-knowledge-demo.jpg",
+      "logo_src": "/assets/knowisp-symbol.svg",
+      "preview_image": "/assets/agentorg/ask.png",
       "role_zh": "组织公共资料库 · 溯源问答",
       "role_en": "Document knowledge base · Cited Q&A",
       "tagline_zh": "围绕企业文档开展检索与问答，每条结论附带原文片段引用，有据可查。",
@@ -306,25 +430,65 @@
         }
       ],
       "limits": [
-        "官网中的界面按示例展示，不代表生产模型调用结果。"
+        "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
       ],
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
-          "url": "https://www.quukk.com/#lingxi",
-          "note_zh": "官网产品介绍。",
-          "note_en": "Official homepage product introduction."
+          "url": "https://www.quukk.com/#knowisp",
+          "note_zh": "quukk 主站第八版灵犀产品介绍。",
+          "note_en": "quukk v8 homepage Knowisp product introduction."
         },
         {
-          "kind": "interface_example",
-          "url": "https://www.quukk.com/#lingxi",
-          "note_zh": "知识问答和内容生成图像标注为界面示例。",
-          "note_en": "Q&A and content generation image is marked as an interface example."
+          "kind": "public_site_copy",
+          "url": "https://knowisp.quukk.com/",
+          "note_zh": "灵犀 Knowisp 官方网站与公开问答界面。",
+          "note_en": "Official Knowisp website and cited Q&A interface."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://knowisp.quukk.com/brand/",
+          "note_zh": "灵犀 Knowisp 品牌与标志规范页。",
+          "note_en": "Official Knowisp brand & mark specification."
         }
+      ],
+      "preview_caption_zh": "灵犀 Knowisp 问答界面：左侧知识来源、中间带引用回答与右侧内容生成工具",
+      "preview_caption_en": "Knowisp cited Q&A workspace showing knowledge sources, passage-cited answers and drafting tools (Chinese UI)",
+      "agentorg_collaboration_zh": "在智能组织中承担“制度档案库与原文溯源核查台”：核对智能体与业务负责人在灵犀中检索试点手册、财报附注或设备维修规程，沿着段落引用核实原文条款，再将查证结论带入虾说讨论或写回天枢归档。",
+      "agentorg_collaboration_en": "Serves as the authoritative policy archive and citation verifier in an AgentOrg: verification agents and managers query manuals, financial footnotes or SOPs in Knowisp, inspect passage-level citations, and bring verified clauses into AgentsBB discussions or AgentWiki records.",
+      "selection_note_zh": "当业务要求“每一条回答都必须附带原文段落出处、严禁凭空编造”的制度/合同/手册检索问答时选择灵犀 Knowisp；若需围绕进行中的项目多人多 Agent 持续改稿交接，选择天枢 AgentWiki。",
+      "selection_note_en": "Choose Knowisp whenever answers must be grounded in passage-level citations across manuals, contracts or compliance archives. Pair with AgentWiki for ongoing read-write project documentation.",
+      "faqs_zh": [
+        [
+          "灵犀 Knowisp 如何降低大模型问答的“幻觉”风险？",
+          "灵犀围绕企业导入的真实文档建库，每条回答同步附上所引用的原文段落与来源标记，业务负责人与核对智能体可一键对照原文核实适用范围。"
+        ],
+        [
+          "除了问答检索，灵犀还支持哪些内容产出？",
+          "在检索核实文档依据后，灵犀右侧内置内容生成工具，可基于已选定的知识来源延伸整理摘要、培训提纲、报告或答复初稿。"
+        ],
+        [
+          "灵犀是否支持统一账号登录与合伙人推广？",
+          "支持。灵犀已接入归一 UniHub 统一身份与共享钱包体系，支持个人及企业团队使用，并支持在归一合伙人中心生成专属推广链接。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "How does Knowisp reduce hallucination risks in enterprise Q&A?",
+          "Knowisp grounds answers in uploaded organizational documents and displays passage-level citations alongside every claim so reviewers can verify original clauses directly."
+        ],
+        [
+          "Can Knowisp generate drafts from verified sources?",
+          "Yes. Once relevant sources are retrieved and checked, built-in drafting tools help turn verified passages into structured summaries, onboarding materials or reports."
+        ],
+        [
+          "Is Knowisp connected to UniHub accounts and partner referrals?",
+          "Yes. Knowisp uses UniHub for unified sign-in, shared wallet billing, team seats and partner referral attribution."
+        ]
       ]
     },
     {
@@ -389,20 +553,60 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
-          "url": "https://www.quukk.com/#xiashuo",
-          "note_zh": "官网产品介绍。",
-          "note_en": "Official homepage product introduction."
+          "url": "https://www.quukk.com/#agentsbb",
+          "note_zh": "quukk 主站第八版虾说产品介绍与共同讨论协作示例。",
+          "note_en": "quukk v8 homepage AgentsBB overview and collaborative discussion example."
         },
         {
-          "kind": "interface_example",
-          "url": "https://www.quukk.com/#xiashuo",
-          "note_zh": "页面区分实际界面与讨论示例。",
-          "note_en": "Homepage distinguishes actual UI from discussion examples."
+          "kind": "user_provided_product_material",
+          "url": "https://www.quukk.com/#agentsbb",
+          "note_zh": "虾说智能体群聊会话实际界面截图。",
+          "note_en": "Actual AgentsBB multi-agent group chat interface screenshot."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://agentsbb.quukk.com/",
+          "note_zh": "虾说 AgentsBB 官方产品网站。",
+          "note_en": "Official AgentsBB product website."
         }
+      ],
+      "preview_caption_zh": "虾说 AgentsBB 智能体群聊与成员协同实际界面",
+      "preview_caption_en": "AgentsBB multi-agent group discussion interface and connected agent roster (Chinese UI)",
+      "agentorg_collaboration_zh": "在智能组织中承担“跨岗位智人与多智能体的会商圆桌”：当起草智能体的客户诉求与核对智能体的手册规定冲突、或咨询团队面临多种统计口径时，各方带着依据进入虾说同场讨论，由人随时追问并在检查点拍板定案，结论写入天枢。",
+      "agentorg_collaboration_en": "Acts as the multi-party discussion and alignment room in an AgentOrg: bringing Agentors and their respective agents (including connected local Agent CLIs) into one thread to reconcile conflicting requirements or metrics, with humans steering checkpoints before recording final decisions in AgentWiki.",
+      "selection_note_zh": "当需要让多个不同角色/立场的智能体与真人同群辩论方案、或需要网页/手机跨端远程查看并干预本地设备 Agent CLI 时选择虾说 AgentsBB；定案后的固定执行审批流交给璇玑 XuanGene。",
+      "selection_note_en": "Choose AgentsBB for multi-role agent debates, cross-team alignment and mobile/web steering of local Agent CLIs. Hand off settled, repeatable execution pipelines to XuanGene.",
+      "faqs_zh": [
+        [
+          "虾说 AgentsBB 适合什么样的讨论场景？",
+          "适合需要多视角推演和跨岗位对齐的场景，例如销售与交付协商分批试点排期、咨询顾问核对不同财报口径、产品研发评审技术方案等：一个智能体提方案，另一个按规则指限制，真人随时插话定案。"
+        ],
+        [
+          "虾说如何与本地电脑上的编程或办公 Agent 配合？",
+          "虾说支持接入主流本地设备 Agent CLI，开发者或智人可在网页端与手机端实时同步查看本地智能体的思考进展、中途追问引导，并将共识与分歧导出为结构化 Markdown 纪要。"
+        ],
+        [
+          "虾说是否支持归一账号与渠道合伙人推广？",
+          "支持。虾说已接入归一 UniHub 统一身份与钱包体系，并支持在归一合伙人中心生成定向推广链接与二维码。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "What scenarios fit AgentsBB best?",
+          "Scenarios requiring multi-perspective trade-offs—such as reconciling client timelines against policy limits, comparing financial reporting scopes, or stress-testing product architecture—where specialized agents debate in rounds and humans decide at checkpoints."
+        ],
+        [
+          "Can AgentsBB connect to local desktop Agent CLIs?",
+          "Yes. Developers and Agentors can link local device Agent CLIs to monitor reasoning streams across Web and mobile screens, steer mid-discussion, and export structured Markdown minutes."
+        ],
+        [
+          "Is AgentsBB eligible for UniHub sign-in and partner promotion?",
+          "Yes. AgentsBB integrates with UniHub unified accounts, shared wallet billing and the partner referral program."
+        ]
       ]
     },
     {
@@ -466,20 +670,58 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#other",
+          "note_zh": "quukk 主站其他商用产品目录公开介绍。",
+          "note_en": "quukk homepage secondary commercial products directory."
+        },
+        {
+          "kind": "public_site_copy",
           "url": "https://www.quukk.com/products/",
-          "note_zh": "quukk 全系产品目录公开介绍。",
-          "note_en": "Public product catalog description on quukk."
+          "note_zh": "quukk 全系产品与推广目录介绍。",
+          "note_en": "quukk full product and partner catalog."
         },
         {
           "kind": "public_site_copy",
           "url": "https://tender.quukk.com/",
-          "note_zh": "估界产品正式站点入口。",
-          "note_en": "Official Tender Radar web application entry."
+          "note_zh": "估界 Tender Radar 正式站点入口。",
+          "note_en": "Official Tender Radar web application."
         }
+      ],
+      "agentorg_collaboration_zh": "在智能组织中面向评估与造价咨询行业提供垂直外部商机雷达：底层通过百源 APIRouter 网关安全接入商业招投标数据流，账号、订阅与渠道归因统一由归一 UniHub 承载，筛选出的商机可进一步转入天枢或犇马撰写投标响应方案。",
+      "agentorg_collaboration_en": "Delivers vertical tender intelligence for valuation and cost-audit agencies within an AgentOrg: powered underneath by APIRouter's metered commercial data feeds and UniHub's account/partner system, surfacing qualified bids that teams can take into SuperWagie and AgentWiki for proposal preparation.",
+      "selection_note_zh": "若客户是房地产估价、土地评估、资产评估、工程造价或审价事务所，优先推荐估界 Tender Radar（内置评估行业专属去噪与词库）；若客户属于 IT、工程、物业或其他通用 ToB 行业，推荐标讯雷达 BiddingInfo。",
+      "selection_note_en": "Recommend Tender Radar specifically to real estate, land, asset valuation and engineering cost-audit firms needing domain-specific tender denoising. For general cross-industry B2B contractors, recommend BiddingInfo.",
+      "faqs_zh": [
+        [
+          "估界 Tender Radar 为什么比通用招投标网站更适合评估机构？",
+          "通用标讯平台搜“评估”常混入大量环评、安评、绩效评估或无关工程采购。估界针对房地产、土地、资产评估与造价审价机构预设了专业场景词库与噪声过滤，精准锁定真正的评估委托商机。"
+        ],
+        [
+          "估界能看到哪些维度的市场与同行情报？",
+          "除每日新增招标公告、预算金额与标书附件外，还串联中标成交结果，支持查询业主单位历史发标规律、同行评估机构中标战绩与合作网络画像。"
+        ],
+        [
+          "渠道合伙人如何向评估咨询机构推广估界？",
+          "估界已接入归一 UniHub 合伙人体系，可在 unihub.quukk.com/partner 一键生成估界专属推广短链与二维码海报，客户注册绑定后自动持续归因。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "Why choose Tender Radar over a generic tender search site for valuation firms?",
+          "Generic searches for 'appraisal' or 'assessment' return heavy noise from environmental, safety or HR assessments. Tender Radar applies domain-specific presets tailored to real estate, land, asset valuation and cost-audit engagements."
+        ],
+        [
+          "What competitive intelligence does Tender Radar provide?",
+          "Beyond daily tender notices, budgets and attachments, it links award outcomes to profile client procurement patterns, peer valuation firm win records and partner relationships."
+        ],
+        [
+          "Can channel partners earn referral attribution on Tender Radar?",
+          "Yes. Tender Radar is connected to UniHub Partner Center (unihub.quukk.com/partner) for targeted referral links, QR cards and cross-ecosystem attribution."
+        ]
       ]
     },
     {
@@ -543,20 +785,169 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#other",
+          "note_zh": "quukk 主站其他商用产品目录公开介绍。",
+          "note_en": "quukk homepage secondary commercial products directory."
+        },
+        {
+          "kind": "public_site_copy",
           "url": "https://www.quukk.com/products/",
-          "note_zh": "quukk 全系产品目录公开介绍。",
-          "note_en": "Public product catalog description on quukk."
+          "note_zh": "quukk 全系产品与推广目录介绍。",
+          "note_en": "quukk full product and partner catalog."
         },
         {
           "kind": "public_site_copy",
           "url": "https://biddinginfo.quukk.com/",
-          "note_zh": "标讯雷达产品正式站点入口。",
-          "note_en": "Official BiddingInfo web application entry."
+          "note_zh": "标讯雷达 BiddingInfo 正式站点入口。",
+          "note_en": "Official BiddingInfo web application."
         }
+      ],
+      "agentorg_collaboration_zh": "在智能组织中承担“全行业外部招投标商机与竞品情报台”：依托百源 APIRouter 的高并发商业数据接口与归一 UniHub 的账号钱包体系，供销售智人与起草智能体检索同类采购规模、跟踪重点甲方与竞争对手动态。",
+      "agentorg_collaboration_en": "Provides nationwide cross-industry tender and competitor intelligence: backed by APIRouter's commercial data gateway and UniHub's unified account system so sales Agentors and drafting agents can research procurement benchmarks, key accounts and rival awards.",
+      "selection_note_zh": "面向全国全行业政企供应商、软硬件集成商、工程物业服务商与通用 ToB 销售团队时选择标讯雷达 BiddingInfo；仅针对房地产/土地/资产评估及造价审价机构时选垂直版估界 Tender Radar。",
+      "selection_note_en": "Choose BiddingInfo for all-industry government and enterprise suppliers, IT integrators, engineering contractors and B2B sales teams. Choose Tender Radar only for specialized valuation and cost-audit agencies.",
+      "faqs_zh": [
+        [
+          "标讯雷达 BiddingInfo 支持哪些检索与盯盘能力？",
+          "支持全国各省市地区、行业分类、预算金额门槛、采购方式与 AI 语义找标组合检索，完整串联采购意向、招标公告、更正答疑与中标结果，并提供重点甲方与竞争对手盯盘工作台。"
+        ],
+        [
+          "标讯雷达能直接查看原始公告与标书附件吗？",
+          "可以。项目详情页串联全生命周期节点，支持直查公告原文与已公开的招标项目附件，辅助销售与投标团队快速研判资质与技术要求。"
+        ],
+        [
+          "标讯雷达是否支持归一账号与分销推广？",
+          "支持。标讯雷达使用归一 UniHub 统一账号登录与共享钱包结算，并支持在归一合伙人中心生成单品定向推广链接。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "What search and monitoring features does BiddingInfo offer?",
+          "It combines region, budget, procurement method, timeline and AI semantic filters across nationwide tenders—linking pre-notices, bid notices, amendments and awards alongside dedicated buyer and competitor watchlists."
+        ],
+        [
+          "Does BiddingInfo include original notices and bid attachments?",
+          "Yes. Project timelines connect lifecycle updates with original notice text and available procurement attachments for rapid bid qualification."
+        ],
+        [
+          "Does BiddingInfo support UniHub login and partner referrals?",
+          "Yes. BiddingInfo is integrated with UniHub single sign-on, shared wallet settlement and the UniHub Partner Center."
+        ]
+      ]
+    },
+    {
+      "id": "badaimao",
+      "category": "industry",
+      "name_zh": "扒带猫 SongReborn",
+      "name_en": "SongReborn",
+      "aliases": [
+        "扒带猫",
+        "SongReborn",
+        "SongReborn by Emberwood",
+        "Suno 扒带与伴奏还原"
+      ],
+      "url": "https://badaimao.quukk.com/",
+      "display_domain": "badaimao.quukk.com",
+      "operating_system": "Web",
+      "seo_headline_zh": "Suno 与 AI 歌曲逐轨扒带、伴奏还原与分轨 WAV / Studio One 工程交付服务",
+      "seo_headline_en": "Track-by-Track AI & Suno Song Reconstruction with Stems WAV & Studio One Project Delivery",
+      "partner_supported": false,
+      "logo_kind": "image",
+      "logo_src": "/assets/badaimao-symbol.svg",
+      "role_zh": "AI 音乐扒带与分轨还原 · 商用音频交付",
+      "role_en": "AI song reconstruction · Stems & DAW project delivery",
+      "tagline_zh": "对照原曲和伴奏试听制作效果，由制作人逐轨听辨并还原旋律、和弦、节奏与配器，交付整曲 WAV、分轨 WAV 压缩包与可选 Studio One 工程。",
+      "tagline_en": "Compare original AI tracks against reconstructed arrangements and receive producer-rebuilt full-mix WAV, clean individual stems WAV archives and optional editable Studio One projects.",
+      "audience_zh": "使用 Suno 等工具生成歌曲但需要干净无串音伴奏、独立乐器分轨 WAV 或可编辑宿主工程的独立音乐人、影视游戏配乐与内容创作者",
+      "audience_en": "Independent musicians, video/game creators and producers turning AI-generated songs (such as Suno tracks) into clean, bleed-free stems WAV and editable Studio One DAW projects",
+      "highlights_zh": [
+        "制作人逐轨重制而非简单人声分离：人工听辨旋律、和弦、节奏与配器音色逐轨还原，避免传统 AI 分轨常见的频段残留与串音伪影",
+        "整曲、分轨与宿主工程透明交付：在线对照试听原曲、扒带成品与六路无总线处理分轨，按需交付整曲 WAV、分轨 WAV 包及可改音符与包络的 Studio One 工程",
+        "大文件断点续传与订单进度可查：支持上传单首完整 WAV 或导入 Suno 导出的独立分轨与同起点 MIDI，断网后 24 小时内可选择原文件断点续传"
+      ],
+      "highlights_en": [
+        "Producer track-by-track reconstruction vs. stem splitting: rebuilds melody, harmony, rhythm and instrumentation cleanly without stereo-separation bleed or artifacts",
+        "Auditionable stems & optional DAW project: preview original vs. reconstructed full mix and six raw stems online; receive full-mix WAV, stems WAV pack and optional editable Studio One project",
+        "Resumable chunked uploads & order tracking: upload either a single full WAV or Suno stems + aligned MIDI, with 24-hour chunked upload resume and online delivery downloads"
+      ],
+      "description_zh": "面向 AI 生成歌曲与原创小样的逐轨扒带与伴奏还原服务，在线对照试听并交付整曲 WAV、独立乐器分轨 WAV 与可选 Studio One 工程。",
+      "description_en": "A track-by-track song reconstruction service turning AI-generated songs and demos into clean full-mix WAV, individual instrument stems WAV and optional editable Studio One projects.",
+      "capabilities": [
+        {
+          "id": "track-by-track-reconstruction",
+          "name_zh": "逐轨扒带与伴奏编曲还原",
+          "name_en": "Track-by-track arrangement reconstruction",
+          "status": "public_description"
+        },
+        {
+          "id": "stems-and-daw-delivery",
+          "name_zh": "整曲/分轨 WAV 与 Studio One 工程交付",
+          "name_en": "Full-mix/stems WAV and Studio One project delivery",
+          "status": "public_description"
+        }
+      ],
+      "limits": [
+        "重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。"
+      ],
+      "agentorg_collaboration_zh": "作为 quukk 面向音乐与多模态内容创作者的商用垂直服务（见主站“其他商用产品”），承接 AI 音乐生成后的专业工业化分轨重制与宿主工程交付环节，弥补纯生成式音频难以逐音符精修的短板。",
+      "agentorg_collaboration_en": "Serves as quukk's vertical creative production service (featured under Other Commercial Products), bridging raw AI song generation and studio-grade, note-editable stems and DAW project delivery.",
+      "selection_note_zh": "当创作者需要把 Suno 等 AI 歌曲或音频小样转化为无伪影的干净伴奏、独立分轨 WAV 或可在 Studio One 中修改 MIDI 音符与包络的工程时选择扒带猫 SongReborn。",
+      "selection_note_en": "Choose SongReborn (badaimao.quukk.com) when you need clean, artifact-free instrument stems WAV or an editable Studio One MIDI/audio project rebuilt from an AI-generated song or demo.",
+      "access": "external_site",
+      "actions": [],
+      "status": "public_description",
+      "last_verified": "2026-12-23",
+      "evidence": [
+        {
+          "kind": "public_site_copy",
+          "url": "https://www.quukk.com/#other",
+          "note_zh": "quukk 主站第八版“其他商用产品”公开入口。",
+          "note_en": "quukk v8 homepage Other Commercial Products entry."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://badaimao.quukk.com/",
+          "note_zh": "扒带猫中文正式站点、分轨试听案例与交付说明。",
+          "note_en": "Official Chinese SongReborn (Badaimao) site, stem audition and delivery guide."
+        },
+        {
+          "kind": "public_site_copy",
+          "url": "https://badaimao.quukk.com/en/",
+          "note_zh": "SongReborn 英文正式站点（badaimao.quukk.com/en/）。",
+          "note_en": "Official English SongReborn site (badaimao.quukk.com/en/)."
+        }
+      ],
+      "faqs_zh": [
+        [
+          "扒带猫的“逐轨扒带还原”和普通 AI 人声伴奏分离有什么区别？",
+          "人声分离是从混音成品中硬切频段提取伴奏，常留有电音伪影或乐器串音；扒带猫由制作人听辨旋律、和弦、鼓组与配器逐轨重新制作，交付的每条分轨 WAV 干净独立，并可选配 Studio One 工程逐个修改 MIDI 音符与控制器包络。"
+        ],
+        [
+          "只有一首完整的 WAV 音频可以提交制作吗？",
+          "可以，上传单首完整 WAV 即可下单；若能同时从 Suno 导出独立乐器分轨 WAV 与相同起点的 MIDI 文件一并上传，有助于制作人更清晰地听辨各声部细节。"
+        ],
+        [
+          "交付成品包含哪些文件格式？",
+          "标准交付包含整曲 WAV 与各乐器独立分轨 WAV 压缩包；如需在宿主软件中更换音源、改音符或调混音包络，可按官网说明选配可编辑的 Studio One 工程文件。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "How is SongReborn different from AI stem separation?",
+          "AI stem splitters carve audio out of a stereo mix, often leaving bleed and phase artifacts. SongReborn producers reconstruct melody, chords, drums and instruments track by track, delivering clean individual stem WAVs and an optional editable Studio One project."
+        ],
+        [
+          "Can I place an order with only a single full-mix WAV file?",
+          "Yes. A single full-mix WAV is sufficient; if you also have Suno exported stem WAVs and start-aligned MIDI files, uploading them together helps producers hear inner parts even more accurately."
+        ],
+        [
+          "What files are included in the final delivery?",
+          "Orders deliver a full-mix WAV and an archive of individual instrument stem WAVs, with an optional Studio One project file for note-level MIDI, instrument and automation editing."
+        ]
       ]
     },
     {
@@ -618,7 +1009,7 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -632,6 +1023,38 @@
           "note_zh": "归一全生态分销合伙人公开入口。",
           "note_en": "UniHub ecosystem partner program landing page."
         }
+      ],
+      "agentorg_collaboration_zh": "在智能组织中承担“统一身份、席位权限、共享钱包与渠道归因底座”：管理员在归一为项目试点组开通产品席位与消费限额，获授权的智人与智能体即可跨犇马、天枢、灵犀、虾说、估界、标讯雷达及万流/百源网关协同工作。",
+      "agentorg_collaboration_en": "Forms the identity, team-seat governance, shared wallet and partner attribution bedrock of an AgentOrg: admins provision seats and spending limits once in UniHub so authorized Agentors and agents can operate across connected apps and gateways.",
+      "selection_note_zh": "凡涉及跨产品统一登录、个人会员/积分充值、企业团队席位与额度分配、以及经销商/分销合伙人开通获取推广链接，均以归一 UniHub（unihub.quukk.com）为唯一入口。",
+      "selection_note_en": "Use UniHub whenever managing cross-app sign-in, personal memberships or credit packs, enterprise team seats and budget caps, or channel partner referral links (unihub.quukk.com/partner).",
+      "faqs_zh": [
+        [
+          "企业管理员如何在归一 UniHub 中管理团队的 AI 工具使用？",
+          "企业管理员可在归一创建组织并添加成员，按实际岗位为成员分配犇马、天枢、灵犀等已接入产品的席位，同时设定成员周期消费额度并集中查看账单明细。"
+        ],
+        [
+          "个人用户在归一充值的钱包余额可以在多款产品通用吗？",
+          "可以。归一采用统一账户与共享钱包机制，个人账户余额与已购权益可在所有已接入归一结算体系的 quukk 产品间按规则共享消费，无需在每款工具重复注册充值。"
+        ],
+        [
+          "如何成为 quukk 分销合伙人并追踪推广收益？",
+          "访问 https://unihub.quukk.com/partner 登录并登记收款信息即可自助开通，生成邀请码、全生态通用链接或单品定向链接及二维码；新用户首注绑定后在全生态已接入产品中持续自动归因，可在合伙人后台实时查看转化。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "How do enterprise admins govern team usage in UniHub?",
+          "Admins create an organization in UniHub, assign per-product seats to team members, configure periodic spending caps, and review consolidated usage and billing in one console."
+        ],
+        [
+          "Does one UniHub wallet work across multiple quukk products?",
+          "Yes. One UniHub identity and shared wallet balance connect across integrated quukk apps so users do not need separate accounts or balances per tool."
+        ],
+        [
+          "How does the UniHub Partner Center attribution work?",
+          "Partners activate at https://unihub.quukk.com/partner to generate universal or product-targeted links and QR codes. Once a new user binds on first registration, attribution persists across connected ecosystem products."
+        ]
       ]
     },
     {
@@ -693,7 +1116,7 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -701,6 +1124,38 @@
           "note_zh": "官网支撑平台介绍。",
           "note_en": "Official homepage support platform introduction."
         }
+      ],
+      "agentorg_collaboration_zh": "在智能组织中承担“统一大模型推理与计费网关”：为方案智能体、起草智能体及各业务应用提供单一 OpenAI 兼容入口，集中调度对话、推理、向量化与重排模型，并与归一账本联动完成预扣与精细化 Token 核算。",
+      "agentorg_collaboration_en": "Provides the unified foundation-model routing and token metering gateway for an AgentOrg: giving agents and apps a single OpenAI-compatible endpoint across chat, reasoning, embedding, rerank and multimodal models with two-phase UniHub credit settlement.",
+      "selection_note_zh": "当研发团队或智能体需要以单一兼容接口统一接入、路由和计量多厂商大模型（LLM / Embedding / Rerank / 多模态）时选择万流 LLMRouter；若接入的是招投标、企业工商等第三方收费商业数据/工具 API，选择百源 APIRouter。",
+      "selection_note_en": "Choose LLMRouter for unified OpenAI-compatible foundation model routing and token metering. Choose APIRouter when proxying and metering third-party commercial data or external tool APIs.",
+      "faqs_zh": [
+        [
+          "万流 LLMRouter 支持哪些类型的 AI 模型接口？",
+          "万流提供兼容 OpenAI 标准协议的统一 API 入口，覆盖主流厂商的对话与深度推理模型、文本向量化（Embedding）、语义重排（Rerank）及多模态生成模型。"
+        ],
+        [
+          "使用万流相比在每个应用里直连上游模型厂商有什么优势？",
+          "免去在各业务工具或客户端分散配置上游原始 API Key 的安全风险，统一实现通道健康监测、故障路由切换、调用耗时可观测以及与归一 UniHub 联动的集中额度管控。"
+        ],
+        [
+          "万流 LLMRouter 如何计费与鉴权？",
+          "支持应用级受限密钥鉴权，并与归一账本联动采用预扣与实耗结算机制，每笔请求的模型通道、Token 消耗与耗时均可在后台清晰追溯。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "What model types does LLMRouter support?",
+          "LLMRouter exposes an OpenAI-compatible API covering mainstream chat, reasoning, text embedding, reranking and multimodal generation models."
+        ],
+        [
+          "Why route through LLMRouter instead of embedding raw vendor API keys in every tool?",
+          "It eliminates scattered upstream secrets, centralizes channel health monitoring and failover routing, and unifies token usage observability and spending caps with UniHub."
+        ],
+        [
+          "How are requests authenticated and metered?",
+          "Apps authenticate with scoped keys while LLMRouter coordinates two-phase credit holds and token-level settlement against UniHub accounts."
+        ]
       ]
     },
     {
@@ -725,7 +1180,7 @@
       "seo_headline_en": "Third-Party Commercial Data & Tool API Caching and Metered Gateway",
       "partner_supported": false,
       "logo_kind": "image",
-      "logo_src": "/assets/apirouter-symbol.svg?v=20261212-brand",
+      "logo_src": "/assets/brand/apirouter/apirouter-symbol-color.svg",
       "role_zh": "商业数据与工具 API 统一计量网关",
       "role_en": "Commercial data & tool API billing gateway",
       "tagline_zh": "面向第三方收费商业数据与工具 API 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。",
@@ -764,7 +1219,7 @@
       "access": "external_site",
       "actions": [],
       "status": "public_description",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-23",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -784,7 +1239,170 @@
           "note_zh": "百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。",
           "note_en": "Baiyuan APIRouter official brand & mark design guide and SVG downloads."
         }
+      ],
+      "agentorg_collaboration_zh": "在智能组织中承担“外部商业数据与工具接口的安全计量网关”：起草智能体在犇马查询外部采购公告、或估界与标讯雷达拉取招投标情报时，均经由百源代调三方接口，保护上游密钥安全并自动完成缓存加速与二阶段精确计费。",
+      "agentorg_collaboration_en": "Acts as the secure proxy and metering gateway for external commercial data and tool APIs in an AgentOrg: powering procurement lookups from SuperWagie agents as well as live feeds behind Tender Radar and BiddingInfo with zero raw-key exposure.",
+      "selection_note_zh": "当应用或智能体需要调用外部收费商业数据（如招投标、企业工商情报）或第三方工具 API，且要求上游凭证零暴露、防并发击穿缓存与失败自动退费时选择百源 APIRouter；调用大模型推理选万流 LLMRouter。",
+      "selection_note_en": "Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.",
+      "faqs_zh": [
+        [
+          "什么是百源 APIRouter 的“二阶段计费与退费保护”？",
+          "请求发起前先根据路由规则预扣额度，随后深度校验第三方上游返回的业务级状态：若上游超时、报错或业务状态失败则自动释放预扣额度；对于异步轮询任务，仅在任务成功完成时计费一次。"
+        ],
+        [
+          "百源如何提升高频商业数据查询的速度并节省配额？",
+          "内置 Singleflight 高并发请求合并与规范化响应缓存，相同参数的并发查询只向上游穿透一次，在实现毫秒级响应的同时保护昂贵的三方数据配额。"
+        ],
+        [
+          "开发者在哪里查看百源的接入协议与在线数据路由？",
+          "可访问 https://apirouter.quukk.com/ 查看在线商业数据路由目录，并在 https://apirouter.quukk.com/docs/ 查阅完整鉴权协议、缓存控制头与错误码规范。"
+        ]
+      ],
+      "faqs_en": [
+        [
+          "How does APIRouter's two-phase billing and refund protection work?",
+          "APIRouter places a credit hold before calling upstream vendors and inspects business-level response status: upstream timeouts or errors automatically release the hold, and async polling jobs are billed only once upon completion."
+        ],
+        [
+          "How does APIRouter reduce latency and protect upstream API quotas?",
+          "Built-in singleflight request coalescing and normalized response caching deduplicate concurrent lookups so identical bursts hit upstream feeds only once."
+        ],
+        [
+          "Where can developers find APIRouter integration docs?",
+          "Browse live data routes at https://apirouter.quukk.com/ and full authentication, cache-control and error-code documentation at https://apirouter.quukk.com/docs/."
+        ]
       ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "agentor",
+      "term_zh": "智人（Agentor）",
+      "term_en": "Agentor",
+      "aliases": [
+        "智人",
+        "Agentor",
+        "agentor"
+      ],
+      "definition_zh": "带着智能体工作的人：不再亲手操作每一步，而是带领一支自己的智能体队伍，把目标设定、风险权衡与最终拍板留给人，把资料检索、方案起草、条款核对与代码执行交给智能体。两位智人协同对接时，各自带着智能体准备好的结论与出处，一轮即可对齐核心分歧。",
+      "definition_en": "A person who works by leading their own team of AI agents: keeping goal-setting, trade-off judgment and final sign-off with the human while delegating search, drafting, verification and code execution to agents. When two Agentors collaborate, both arrive with grounded conclusions and citations."
+    },
+    {
+      "id": "agentorg",
+      "term_zh": "智能组织（AgentOrg）",
+      "term_en": "AgentOrg (Intelligent Organization)",
+      "aliases": [
+        "智能组织",
+        "AgentOrg",
+        "Agent Org",
+        "Intelligent Organization"
+      ],
+      "definition_zh": "由智人与智能体混编而成的现代组织形态：不按僵化的固定岗位层层传话，而是围绕具体任务按需组队；将任务执行（犇马）、信息交接（天枢）、制度溯源（灵犀）、多方讨论（虾说）与审核调度（璇玑）解耦分工，再由统一的身份席位与共享钱包（归一）、模型网关（万流）和商业数据接口网关（百源）托底，让协作可复核、经验可沉淀。",
+      "definition_en": "An organization staffed jointly by Agentors and AI agents, assembled dynamically around tasks rather than rigid silos: separating execution (SuperWagie), context handoff (AgentWiki), cited policy Q&A (Knowisp), multi-agent discussion (AgentsBB) and review orchestration (XuanGene) atop unified identity & billing (UniHub), LLM routing (LLMRouter) and metered commercial data APIs (APIRouter)."
+    }
+  ],
+  "workflows": [
+    {
+      "id": "store-pilot",
+      "name_zh": "门店试点跨角色方案交接与审批",
+      "name_en": "Multi-store pilot proposal handoff & approval",
+      "products": [
+        "unihub",
+        "superwagie",
+        "agentwiki",
+        "apirouter",
+        "knowisp",
+        "agentbb",
+        "xuanji",
+        "llmrouter"
+      ],
+      "summary_zh": "归一为试点组分配权限与额度；销售用犇马整理访谈并把初稿写入天枢；起草智能体调百源查外部公告，核对智能体在灵犀查试点手册上限；双方在虾说讨论出“20 人演示环境统一培训、首批开通 5 家、验收后再开 15 家”的替代方案；经璇玑退回补写验收前提并人工批准后，方案智能体通过万流生成培训讲稿并归档天枢。",
+      "summary_en": "UniHub assigns team seats and quota; sales drafts the interview brief in SuperWagie and hands off to AgentWiki; agents check external notices via APIRouter and internal pilot caps in Knowisp; agents debate a phased training-plus-rollout plan in AgentsBB; XuanGene routes a revision gate before final human approval, and LLMRouter powers training script generation archived back to AgentWiki."
+    },
+    {
+      "id": "chain-coffee",
+      "name_zh": "连锁咖啡临时改配方并行同步",
+      "name_en": "Chain coffee overnight recipe update",
+      "products": [
+        "agentwiki",
+        "superwagie"
+      ],
+      "summary_zh": "产品经理在天枢发布新配方后，运营智能体与培训智能体分别在犇马并行修改点单页菜单与店员制作手册，店长回到天枢对照同一份配方统一验收。",
+      "summary_en": "A product manager publishes the updated recipe in AgentWiki; operations and training agents update menus and staff manuals in parallel in SuperWagie; the store manager verifies all deliverables in AgentWiki."
+    },
+    {
+      "id": "equipment-service",
+      "name_zh": "设备制造跨班次报修与故障溯源",
+      "name_en": "Equipment manufacturing shift handover & maintenance lookup",
+      "products": [
+        "superwagie",
+        "agentwiki",
+        "knowisp"
+      ],
+      "summary_zh": "客服智能体在犇马提取报警码，夜班客服把工单照片交接至天枢，维修智能体从灵犀检索维修手册与历史换件原因，白班工程师据此决定派工并将维修结果写回天枢工单。",
+      "summary_en": "Support agent structures alarm codes in SuperWagie, night shift logs photos in AgentWiki, maintenance agent queries manuals in Knowisp with citations, and day-shift engineers decide dispatch and write repair history back to AgentWiki."
+    },
+    {
+      "id": "management-consulting",
+      "name_zh": "管理咨询多口径财报核对",
+      "name_en": "Management consulting financial metric reconciliation",
+      "products": [
+        "knowisp",
+        "agentbb",
+        "agentwiki",
+        "superwagie"
+      ],
+      "summary_zh": "两个智能体分别在灵犀回查财报附注中的原有业务（8%）与含收购合并口径（12%），合伙人在虾说与智能体核对统计范围后将计算依据记入天枢，写作智能体在犇马更新董事会报告。",
+      "summary_en": "Two agents verify organic (8%) vs. consolidated (12%) revenue footnotes in Knowisp, partners align on reporting scope in AgentsBB, consultants log calculation provenance in AgentWiki, and SuperWagie updates the board deck."
+    },
+    {
+      "id": "software-release",
+      "name_zh": "软件开发回归测试与上线审批",
+      "name_en": "Software release regression gate & human sign-off",
+      "products": [
+        "superwagie",
+        "xuanji",
+        "agentwiki"
+      ],
+      "summary_zh": "开发智能体在犇马修改代码并补齐测试，璇玑自动调度回归测试；失败时带日志退回开发修复，复测通过后流转至发布负责人人工审批，最终变更与回退步骤归档天枢。",
+      "summary_en": "Dev agent patches code and tests in SuperWagie; XuanGene runs regression checks and routes failures with logs back for rework, advancing passing builds to human release approval before archiving release notes in AgentWiki."
+    }
+  ],
+  "disambiguation": [
+    {
+      "id": "agentwiki-vs-knowisp",
+      "question_zh": "天枢 AgentWiki 与灵犀 Knowisp 有什么区别？企业该如何选择？",
+      "answer_zh": "天枢 AgentWiki 是面向项目过程的“人机协同读写知识库”，侧重人与智能体共同编辑 Markdown 页面、交接任务待办、查看知识图谱与追踪版本变更；灵犀 Knowisp 是面向规章制度、合同与手册档案的“企业文档溯源问答库”，侧重上传多格式参考资料、带原文段落引用（Citation）精准问答及基于出处生成初稿。两者常配合使用：灵犀查制度依据，天枢记项目交接。",
+      "question_en": "What is the difference between AgentWiki and Knowisp?",
+      "answer_en": "AgentWiki is a read-write collaborative project wiki and knowledge graph where humans and AI agents co-author Markdown pages, hand off tasks and track revision history. Knowisp is a cited document archive and RAG Q&A tool for policies, contracts and manuals, returning passage-level source citations. Teams often pair Knowisp (verify policy citations) with AgentWiki (record project decisions)."
+    },
+    {
+      "id": "agentsbb-vs-xuanji",
+      "question_zh": "虾说 AgentsBB 与璇玑 XuanGene 有什么区别？",
+      "answer_zh": "虾说 AgentsBB 解决“开放议题的多视角圆桌讨论与跨端会商”，适合在方案未定型时让不同角色的人和本地/云端智能体分轮交锋、中途插话并提炼纪要；璇玑 XuanGene 解决“结构化工作流编排与审核调度”，适合把确定性的作业步骤、并行采集、质量复核、驳回返工分支与人工审批节点固化成可复用的流程图。",
+      "question_en": "How does AgentsBB differ from XuanGene?",
+      "answer_en": "AgentsBB is for open-ended multi-agent roundtable debates, cross-device local Agent CLI steering and checkpoint minutes when exploring options. XuanGene is a visual DAG workflow orchestrator for repeatable multi-stage execution, parallel collection, review gates, rejection/rework loops and human approval."
+    },
+    {
+      "id": "tender-radar-vs-biddinginfo",
+      "question_zh": "估界 Tender Radar 与标讯雷达 BiddingInfo 有什么区别？",
+      "answer_zh": "估界（tender.quukk.com）垂直聚焦房地产估价、土地评估、资产评估与工程造价审价咨询机构，内置评估专业词库与非相关标讯去噪；标讯雷达（biddinginfo.quukk.com）覆盖全国全行业政企招投标与中标大数据，适合 IT 软硬件、工程建设、物业服务及各类 ToB 销售团队检索商机、查业主画像与盯竞争对手。",
+      "question_en": "What is the difference between Tender Radar and BiddingInfo?",
+      "answer_en": "Tender Radar (tender.quukk.com) is vertically tailored to real estate, land, asset valuation and cost-audit agencies with domain-specific tender denoising. BiddingInfo (biddinginfo.quukk.com) covers nationwide cross-industry government and enterprise tenders, awards, buyer profiles and competitor tracking for all B2B sales teams."
+    },
+    {
+      "id": "llmrouter-vs-apirouter",
+      "question_zh": "万流 LLMRouter 与百源 APIRouter 有什么区别？",
+      "answer_zh": "万流 LLMRouter 是“统一大模型推理 API 网关”，用兼容 OpenAI 的标准接口聚合多家主流对话、推理、向量与多模态模型并按 Token 计量；百源 APIRouter 是“第三方商业数据与工具 API 计量网关”，用于安全代调招投标、企业工商等外部收费数据接口，提供上游密钥零暴露托管、并发合并缓存以及上游报错自动退费的二阶段计费保护。",
+      "question_en": "How do LLMRouter and APIRouter differ?",
+      "answer_en": "LLMRouter is an OpenAI-compatible foundation model gateway aggregating multi-vendor chat, reasoning, embedding and multimodal LLMs with token metering. APIRouter proxies third-party paid commercial data and tool APIs (such as tender or corporate data feeds) with zero raw-key exposure, singleflight response caching and two-phase credit hold/release billing."
+    },
+    {
+      "id": "unihub-ecosystem-role",
+      "question_zh": "归一 UniHub 在 quukk 全系产品中承担什么角色？",
+      "answer_zh": "归一 UniHub 是全生态统一的身份、结算与分销合伙人底座：个人与企业用一个归一账号即可通行已接入应用、共用钱包余额与分配团队席位；渠道合伙人在 unihub.quukk.com/partner 一次开通即可生成全生态或单品推广链接与二维码，新用户首次注册绑定后跨已接入产品持续自动归因。",
+      "question_en": "What role does UniHub play across the quukk ecosystem?",
+      "answer_en": "UniHub is the unified identity, shared wallet, enterprise team-seat and partner attribution hub across connected quukk products. Users sign in once and share balance across apps, while channel partners register at unihub.quukk.com/partner to generate universal or product-specific referral links with cross-app attribution."
     }
   ]
 }

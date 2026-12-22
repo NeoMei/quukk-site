@@ -19,6 +19,22 @@
     "Business-status assertion & hold release: auto-release credit holds on upstream errors and bill polling tasks once",
     "Singleflight & smart response cache: deduplicate concurrent lookups to cut latency and protect upstream quotas"
   ],
+  "agentorg_collaboration": "Acts as the secure proxy and metering gateway for external commercial data and tool APIs in an AgentOrg: powering procurement lookups from SuperWagie agents as well as live feeds behind Tender Radar and BiddingInfo with zero raw-key exposure.",
+  "selection_note": "Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.",
+  "faqs": [
+    {
+      "question": "How does APIRouter's two-phase billing and refund protection work?",
+      "answer": "APIRouter places a credit hold before calling upstream vendors and inspects business-level response status: upstream timeouts or errors automatically release the hold, and async polling jobs are billed only once upon completion."
+    },
+    {
+      "question": "How does APIRouter reduce latency and protect upstream API quotas?",
+      "answer": "Built-in singleflight request coalescing and normalized response caching deduplicate concurrent lookups so identical bursts hit upstream feeds only once."
+    },
+    {
+      "question": "Where can developers find APIRouter integration docs?",
+      "answer": "Browse live data routes at https://apirouter.quukk.com/ and full authentication, cache-control and error-code documentation at https://apirouter.quukk.com/docs/."
+    }
+  ],
   "partner_supported": false,
   "url": "https://apirouter.quukk.com/",
   "brand_pages": {
@@ -45,7 +61,7 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
