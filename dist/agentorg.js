@@ -609,6 +609,7 @@
 
     function compile(type, src) {
       const sh = gl.createShader(type);
+      if (!sh) return null;
       gl.shaderSource(sh, src);
       gl.compileShader(sh);
       if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
@@ -618,38 +619,9 @@
       return sh;
     }
 
-    const vs = compile(gl.VERTEX_SHADER, vertSrc);
-    const fs = compile(gl.FRAGMENT_SHADER, fragSrc);
-    if (!vs || !fs) {
-      canvas.remove();
-      return;
-    }
-
-    const prog = gl.createProgram();
-    gl.attachShader(prog, vs);
-    gl.attachShader(prog, fs);
-    gl.linkProgram(prog);
-    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-      canvas.remove();
-      return;
-    }
-    gl.useProgram(prog);
-
-    const quad = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER, quad);
-    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
-    const aPos = gl.getAttribLocation(prog, 'aPos');
-    gl.enableVertexAttribArray(aPos);
-    gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
-
-    const uImageLoc = gl.getUniformLocation(prog, 'uImage');
-    const uMaskLoc = gl.getUniformLocation(prog, 'uMask');
-    const uUvOffsetLoc = gl.getUniformLocation(prog, 'uUvOffset');
-    const uUvScaleLoc = gl.getUniformLocation(prog, 'uUvScale');
-    const uTimeLoc = gl.getUniformLocation(prog, 'uTime');
-
     function makeTexture(unit, image, rawData) {
       const tex = gl.createTexture();
+      if (!tex) return null;
       gl.activeTexture(gl.TEXTURE0 + unit);
       gl.bindTexture(gl.TEXTURE_2D, tex);
       gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
@@ -668,10 +640,61 @@
       return tex;
     }
 
+    let uUvOffsetLoc = null;
+    let uUvScaleLoc = null;
+    let uTimeLoc = null;
+    let imagesLoaded = false;
     let ready = false;
+    let contextLost = false;
     let rafId = 0;
     let inView = true;
     const startMs = performance.now();
+
+    function stopLoop() {
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    }
+
+    function buildGpuPipeline() {
+      if (gl.isContextLost()) return false;
+      const vs = compile(gl.VERTEX_SHADER, vertSrc);
+      const fs = compile(gl.FRAGMENT_SHADER, fragSrc);
+      if (!vs || !fs) return false;
+
+      const prog = gl.createProgram();
+      if (!prog) return false;
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+      gl.deleteShader(vs);
+      gl.deleteShader(fs);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+        gl.deleteProgram(prog);
+        return false;
+      }
+      gl.useProgram(prog);
+
+      const quad = gl.createBuffer();
+      if (!quad) return false;
+      gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
+      const aPos = gl.getAttribLocation(prog, 'aPos');
+      gl.enableVertexAttribArray(aPos);
+      gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+      const uImageLoc = gl.getUniformLocation(prog, 'uImage');
+      const uMaskLoc = gl.getUniformLocation(prog, 'uMask');
+      uUvOffsetLoc = gl.getUniformLocation(prog, 'uUvOffset');
+      uUvScaleLoc = gl.getUniformLocation(prog, 'uUvScale');
+      uTimeLoc = gl.getUniformLocation(prog, 'uTime');
+
+      if (!makeTexture(0, sourceImg, false) || !makeTexture(1, maskImg, true)) return false;
+      gl.uniform1i(uImageLoc, 0);
+      gl.uniform1i(uMaskLoc, 1);
+      return true;
+    }
 
     function syncGeometry() {
       const w = sourceImg.clientWidth;
@@ -722,30 +745,63 @@
       return true;
     }
 
-    function drawFrame(nowMs) {
-      rafId = 0;
-      if (!ready || reduceQuery.matches) return;
-      if (!syncGeometry()) return;
+    function shouldAnimate() {
+      return ready && !contextLost && !reduceQuery.matches && inView && !document.hidden && !primary.hidden;
+    }
+
+    function renderFrame(nowMs) {
+      if (!ready || contextLost || reduceQuery.matches || gl.isContextLost()) return false;
+      if (!syncGeometry()) return false;
       gl.uniform1f(uTimeLoc, (nowMs - startMs) * 0.001);
       gl.drawArrays(gl.TRIANGLES, 0, 6);
-      if (inView && !document.hidden && !primary.hidden) {
-        rafId = requestAnimationFrame(drawFrame);
+      return true;
+    }
+
+    function tick(nowMs) {
+      rafId = 0;
+      if (!shouldAnimate()) return;
+      renderFrame(nowMs);
+      if (shouldAnimate() && !rafId) {
+        rafId = requestAnimationFrame(tick);
       }
     }
 
     function updateLoop() {
-      if (!ready) return;
-      if (reduceQuery.matches) {
-        if (rafId) cancelAnimationFrame(rafId);
-        rafId = 0;
+      if (!ready || contextLost || reduceQuery.matches) {
+        stopLoop();
         canvas.classList.remove('ready');
         return;
       }
       canvas.classList.add('ready');
-      if (!rafId && inView && !document.hidden && !primary.hidden) {
-        rafId = requestAnimationFrame(drawFrame);
+      if (!shouldAnimate()) {
+        stopLoop();
+        return;
+      }
+      if (!rafId) {
+        rafId = requestAnimationFrame(tick);
       }
     }
+
+    canvas.addEventListener('webglcontextlost', (e) => {
+      e.preventDefault();
+      contextLost = true;
+      ready = false;
+      stopLoop();
+      canvas.classList.remove('ready');
+    });
+
+    canvas.addEventListener('webglcontextrestored', () => {
+      contextLost = false;
+      if (imagesLoaded && buildGpuPipeline()) {
+        ready = true;
+        renderFrame(performance.now());
+        updateLoop();
+      } else {
+        ready = false;
+        stopLoop();
+        canvas.classList.remove('ready');
+      }
+    });
 
     const waitImg = (el) =>
       el.complete && el.naturalWidth > 0
@@ -761,15 +817,17 @@
 
     Promise.all([waitImg(sourceImg), waitImg(maskImg)])
       .then(() => {
-        makeTexture(0, sourceImg, false);
-        makeTexture(1, maskImg, true);
-        gl.uniform1i(uImageLoc, 0);
-        gl.uniform1i(uMaskLoc, 1);
-        ready = true;
-        drawFrame(performance.now());
-        updateLoop();
+        imagesLoaded = true;
+        if (!contextLost && buildGpuPipeline()) {
+          ready = true;
+          renderFrame(performance.now());
+          updateLoop();
+        } else if (!contextLost) {
+          canvas.remove();
+        }
       })
       .catch(() => {
+        stopLoop();
         canvas.remove();
       });
 
@@ -783,7 +841,10 @@
     io.observe(hero);
 
     const ro = new ResizeObserver(() => {
-      if (ready && !reduceQuery.matches) drawFrame(performance.now());
+      if (ready && !contextLost && !reduceQuery.matches) {
+        renderFrame(performance.now());
+        updateLoop();
+      }
     });
     ro.observe(hero);
     ro.observe(sourceImg);
