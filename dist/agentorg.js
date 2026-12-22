@@ -441,4 +441,357 @@
   }
   window.addEventListener('hashchange', route);
   route();
+
+  // Living dawn riverscape: wind-swaying bamboo leaves, coupled dappled stone shadows, and perspective water ripples.
+  function initHeroMotion() {
+    const hero = document.querySelector('.hero');
+    const sourceImg = hero?.querySelector('img.landscape');
+    if (!hero || !sourceImg) return;
+
+    const reduceQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const canvas = document.createElement('canvas');
+    canvas.className = 'landscape-motion';
+    canvas.setAttribute('aria-hidden', 'true');
+    sourceImg.after(canvas);
+
+    const gl =
+      canvas.getContext('webgl', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' }) ||
+      canvas.getContext('experimental-webgl', { alpha: false, antialias: false, depth: false, stencil: false });
+    if (!gl) {
+      canvas.remove();
+      return;
+    }
+
+    const vertSrc = `
+      attribute vec2 aPos;
+      varying vec2 vUv;
+      void main() {
+        vUv = vec2(aPos.x * 0.5 + 0.5, 0.5 - aPos.y * 0.5);
+        gl_Position = vec4(aPos, 0.0, 1.0);
+      }
+    `;
+
+    const fragSrc = `
+      precision highp float;
+      varying vec2 vUv;
+      uniform sampler2D uImage;
+      uniform sampler2D uMask;
+      uniform vec2 uUvOffset;
+      uniform vec2 uUvScale;
+      uniform float uTime;
+
+      void main() {
+        vec2 uv = clamp(uUvOffset + vUv * uUvScale, vec2(0.001), vec2(0.999));
+        vec4 ctrl = texture2D(uMask, uv);
+        float foliage = ctrl.r;
+        float shadowRecv = ctrl.g;
+        float water = ctrl.b;
+        float dappleHere = ctrl.a - 0.6117647;
+
+        float t = uTime;
+        float intro = smoothstep(0.0, 1.35, t);
+        float gust = (0.66 + 0.34 * (0.62 * sin(t * 0.46) + 0.38 * cos(t * 0.29 + 0.85))) * intro;
+
+        // 1. Bamboo leaves & shore ferns swaying and fluttering in the dawn breeze
+        vec2 leafDisp = vec2(0.0);
+        float swayPrimary = 0.0;
+        if (foliage > 0.002) {
+          float branchPhase = uv.x * 8.2 - uv.y * 3.4;
+          swayPrimary = sin(t * 1.28 + branchPhase) * 0.64 + sin(t * 2.10 + branchPhase * 1.24 + 1.15) * 0.36;
+          float swayLift = cos(t * 1.28 + branchPhase) * 0.32 + sin(t * 2.44 + uv.x * 11.2) * 0.22;
+          float bladePhase = uv.x * 32.0 + uv.y * 24.0;
+          float flutterX = sin(t * 3.72 + bladePhase) * 0.30 + sin(t * 4.95 + uv.x * 48.0 - uv.y * 37.0) * 0.15;
+          float flutterY = cos(t * 3.98 + bladePhase * 1.12) * 0.25;
+          leafDisp = vec2(
+            swayPrimary * 0.0104 + flutterX * 0.0034,
+            swayLift * 0.0056 + flutterY * 0.0026
+          ) * gust * foliage;
+        }
+
+        // 2. 3D perspective river ripples & undulating golden Q reflection
+        vec2 waterDisp = vec2(0.0);
+        float crest = 0.0;
+        float shore = 0.0;
+        float fg = 0.0;
+        if (water > 0.002) {
+          shore = water * water * (3.0 - 2.0 * water);
+          float persp = 1.0 / max(0.050, uv.y - 0.624);
+          fg = smoothstep(0.70, 0.99, uv.y);
+
+          float w1 = sin(persp * 5.9 + uv.x * 16.5 - t * 2.02);
+          float w2 = sin(persp * 9.9 - uv.x * 24.5 - t * 2.62 + 1.35);
+          float w3 = sin(persp * 16.4 + uv.x * 39.0 - t * 3.52 + 2.65);
+          float w4 = sin((uv.y - 0.74) * 54.0 + sin(uv.x * 13.5 + t * 0.88) * 2.1 - t * 1.72);
+
+          float waveMixU = w1 * 0.42 + w2 * 0.30 + w3 * 0.14 + w4 * 0.30;
+          float waveMixV = w1 * 0.50 + w2 * 0.34 + w3 * 0.18;
+          crest = w1 * 0.42 + w2 * 0.36 + w3 * 0.26;
+
+          waterDisp = vec2(
+            waveMixU * 0.0092 * (0.36 + 0.64 * fg),
+            waveMixV * 0.0034 * (0.30 + 0.70 * fg)
+          ) * (0.82 + 0.18 * gust) * intro * shore;
+
+          float probeWater = texture2D(uMask, clamp(uv + waterDisp, vec2(0.001), vec2(0.999))).b;
+          waterDisp *= smoothstep(0.14, 0.60, probeWater);
+        }
+
+        vec2 sampleUv = clamp(uv - leafDisp + waterDisp, vec2(0.001), vec2(0.999));
+        vec3 col = texture2D(uImage, sampleUv).rgb;
+
+        if (foliage > 0.05) {
+          col *= 1.0 + vec3(0.056, 0.048, 0.015) * swayPrimary * foliage * gust;
+        }
+
+        // 3. Coupled dappled bamboo-leaf shadows gliding across the rigid Q stone & sunlit rocks
+        if (shadowRecv > 0.003 && intro > 0.001) {
+          vec2 drift1 = vec2(
+            sin(t * 1.28 + uv.y * 3.5) * 0.66 + sin(t * 2.10 - uv.x * 4.2 + 1.15) * 0.34,
+            cos(t * 1.28 + uv.x * 3.8) * 0.56 + sin(t * 2.26 + uv.y * 4.9) * 0.44
+          ) * 0.0205 * gust;
+          vec2 drift2 = vec2(
+            cos(t * 0.94 - uv.y * 4.4 + 0.7),
+            sin(t * 1.52 + uv.x * 4.7)
+          ) * 0.0130 * gust;
+
+          float d1 = texture2D(uMask, clamp(uv - drift1, vec2(0.001), vec2(0.999))).a - 0.6117647;
+          float d2 = texture2D(uMask, clamp(uv + drift2, vec2(0.001), vec2(0.999))).a - 0.6117647;
+          float bakedDelta = ((d1 * 0.70 + d2 * 0.46) - dappleHere * 0.88) * intro;
+
+          vec2 p = vec2(uv.x * 1.7768, uv.y);
+          vec2 windShift = vec2(
+            (sin(t * 1.28) * 0.64 + sin(t * 2.10 + 1.15) * 0.36) * 0.038,
+            cos(t * 1.28) * 0.019
+          ) * gust;
+
+          vec2 q1 = p - windShift;
+          float along1 = q1.x * 0.82 + q1.y * 0.57;
+          float across1 = -q1.x * 0.57 + q1.y * 0.82;
+          float blade1 = sin(across1 * 56.0 + sin(along1 * 15.0 + t * 0.92) * 1.7 - t * 1.28)
+                       * cos(along1 * 18.5 - t * 0.76);
+
+          vec2 q2 = p - windShift * 1.35;
+          float along2 = q2.x * 0.60 + q2.y * 0.80;
+          float across2 = -q2.x * 0.80 + q2.y * 0.60;
+          float blade2 = sin(across2 * 38.0 + cos(along2 * 12.0 - t * 0.66) * 1.5 + t * 0.96)
+                       * sin(along2 * 14.0 + t * 0.56 + 1.1);
+
+          float gobo = (blade1 * 0.58 + blade2 * 0.42) * intro;
+          float canopyReach = 0.62 + 0.38 * smoothstep(0.86, 0.64, uv.x);
+          float shadowSig = clamp(bakedDelta * 0.94 + gobo * 0.160 * canopyReach, -0.30, 0.26) * shadowRecv;
+
+          if (shadowSig < 0.0) {
+            col *= mix(vec3(1.0), vec3(0.760, 0.790, 0.852), clamp(-shadowSig * 3.85, 0.0, 1.0));
+          } else {
+            col *= mix(vec3(1.0), vec3(1.142, 1.102, 1.034), clamp(shadowSig * 3.65, 0.0, 1.0));
+          }
+        }
+
+        // Subtle dawn sun-star shimmer on the floating Q dot rim
+        vec2 glintDelta = vec2((uv.x - 0.768) * 1.7768, uv.y - 0.497);
+        float glintMask = smoothstep(0.030, 0.0, length(glintDelta));
+        if (glintMask > 0.001) {
+          col += vec3(0.080, 0.056, 0.020) * glintMask * (0.5 + 0.5 * sin(t * 1.28 + 0.4)) * gust;
+        }
+
+        // Water wave-crest dawn shimmer & golden reflection sparkle
+        if (water > 0.02 && intro > 0.001) {
+          float goldRefl = smoothstep(0.36, 0.86, col.r) * smoothstep(0.02, 0.20, col.r - col.b);
+          float riverSheen = 0.027 * smoothstep(0.14, 0.45, uv.x);
+          col += vec3(riverSheen, riverSheen * 1.02, riverSheen * 0.96) * crest * shore * (0.38 + 0.62 * fg) * intro;
+          float sparkle = pow(max(0.0, crest), 2.05) * goldRefl * shore * intro;
+          col += vec3(0.125, 0.092, 0.040) * sparkle;
+        }
+
+        gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
+      }
+    `;
+
+    function compile(type, src) {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        gl.deleteShader(sh);
+        return null;
+      }
+      return sh;
+    }
+
+    const vs = compile(gl.VERTEX_SHADER, vertSrc);
+    const fs = compile(gl.FRAGMENT_SHADER, fragSrc);
+    if (!vs || !fs) {
+      canvas.remove();
+      return;
+    }
+
+    const prog = gl.createProgram();
+    gl.attachShader(prog, vs);
+    gl.attachShader(prog, fs);
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+      canvas.remove();
+      return;
+    }
+    gl.useProgram(prog);
+
+    const quad = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
+    const aPos = gl.getAttribLocation(prog, 'aPos');
+    gl.enableVertexAttribArray(aPos);
+    gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+    const uImageLoc = gl.getUniformLocation(prog, 'uImage');
+    const uMaskLoc = gl.getUniformLocation(prog, 'uMask');
+    const uUvOffsetLoc = gl.getUniformLocation(prog, 'uUvOffset');
+    const uUvScaleLoc = gl.getUniformLocation(prog, 'uUvScale');
+    const uTimeLoc = gl.getUniformLocation(prog, 'uTime');
+
+    function makeTexture(unit, image, rawData) {
+      const tex = gl.createTexture();
+      gl.activeTexture(gl.TEXTURE0 + unit);
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+      if (gl.UNPACK_COLORSPACE_CONVERSION_WEBGL) {
+        gl.pixelStorei(
+          gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,
+          rawData ? gl.NONE : gl.BROWSER_DEFAULT_WEBGL,
+        );
+      }
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
+      return tex;
+    }
+
+    let ready = false;
+    let rafId = 0;
+    let inView = true;
+    const startMs = performance.now();
+
+    function syncGeometry() {
+      const w = sourceImg.clientWidth;
+      const h = sourceImg.clientHeight;
+      if (!w || !h) return false;
+
+      canvas.style.left = sourceImg.offsetLeft + 'px';
+      canvas.style.top = sourceImg.offsetTop + 'px';
+      canvas.style.width = w + 'px';
+      canvas.style.height = h + 'px';
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const pw = Math.max(1, Math.round(w * dpr));
+      const ph = Math.max(1, Math.round(h * dpr));
+      if (canvas.width !== pw || canvas.height !== ph) {
+        canvas.width = pw;
+        canvas.height = ph;
+      }
+      gl.viewport(0, 0, canvas.width, canvas.height);
+
+      const posRaw = (getComputedStyle(sourceImg).objectPosition || '75% 50%').trim().split(/\s+/);
+      const parsePct = (token, fallback) => {
+        if (!token) return fallback;
+        if (token === 'left' || token === 'top') return 0;
+        if (token === 'center') return 0.5;
+        if (token === 'right' || token === 'bottom') return 1;
+        const n = parseFloat(token);
+        return Number.isFinite(n) ? n / 100 : fallback;
+      };
+      const posX = parsePct(posRaw[0], 0.75);
+      const posY = parsePct(posRaw[1], 0.5);
+
+      const imgAspect = (sourceImg.naturalWidth || 1672) / (sourceImg.naturalHeight || 941);
+      const boxAspect = w / h;
+      let scaleU = 1,
+        scaleV = 1,
+        offU = 0,
+        offV = 0;
+      if (boxAspect > imgAspect) {
+        scaleV = imgAspect / boxAspect;
+        offV = (1 - scaleV) * posY;
+      } else {
+        scaleU = boxAspect / imgAspect;
+        offU = (1 - scaleU) * posX;
+      }
+      gl.uniform2f(uUvOffsetLoc, offU, offV);
+      gl.uniform2f(uUvScaleLoc, scaleU, scaleV);
+      return true;
+    }
+
+    function drawFrame(nowMs) {
+      rafId = 0;
+      if (!ready || reduceQuery.matches) return;
+      if (!syncGeometry()) return;
+      gl.uniform1f(uTimeLoc, (nowMs - startMs) * 0.001);
+      gl.drawArrays(gl.TRIANGLES, 0, 6);
+      if (inView && !document.hidden && !primary.hidden) {
+        rafId = requestAnimationFrame(drawFrame);
+      }
+    }
+
+    function updateLoop() {
+      if (!ready) return;
+      if (reduceQuery.matches) {
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = 0;
+        canvas.classList.remove('ready');
+        return;
+      }
+      canvas.classList.add('ready');
+      if (!rafId && inView && !document.hidden && !primary.hidden) {
+        rafId = requestAnimationFrame(drawFrame);
+      }
+    }
+
+    const waitImg = (el) =>
+      el.complete && el.naturalWidth > 0
+        ? Promise.resolve(el)
+        : new Promise((resolve, reject) => {
+            el.addEventListener('load', () => resolve(el), { once: true });
+            el.addEventListener('error', reject, { once: true });
+          });
+
+    const maskImg = new Image();
+    maskImg.decoding = 'async';
+    maskImg.src = '/assets/agentorg/quukk-river-motion-mask.png';
+
+    Promise.all([waitImg(sourceImg), waitImg(maskImg)])
+      .then(() => {
+        makeTexture(0, sourceImg, false);
+        makeTexture(1, maskImg, true);
+        gl.uniform1i(uImageLoc, 0);
+        gl.uniform1i(uMaskLoc, 1);
+        ready = true;
+        drawFrame(performance.now());
+        updateLoop();
+      })
+      .catch(() => {
+        canvas.remove();
+      });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        inView = entries.some((e) => e.isIntersecting);
+        updateLoop();
+      },
+      { threshold: 0.01 },
+    );
+    io.observe(hero);
+
+    const ro = new ResizeObserver(() => {
+      if (ready && !reduceQuery.matches) drawFrame(performance.now());
+    });
+    ro.observe(hero);
+    ro.observe(sourceImg);
+
+    document.addEventListener('visibilitychange', updateLoop);
+    window.addEventListener('hashchange', () => setTimeout(updateLoop, 0));
+    reduceQuery.addEventListener?.('change', updateLoop);
+  }
+
+  initHeroMotion();
 })();

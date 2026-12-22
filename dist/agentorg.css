@@ -176,6 +176,21 @@ button:hover {
   object-fit: cover;
   object-position: 75% 50%;
 }
+.landscape-motion {
+  position: absolute;
+  pointer-events: none;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+.landscape-motion.ready {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .landscape-motion {
+    display: none !important;
+  }
+}
 .hero:after {
   content: '';
   z-index: -1;
