@@ -10,7 +10,9 @@
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="/assets/products/superwagie-workbench.jpg" fetchpriority="high">
   <link rel="alternate" type="text/plain" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
   <script src="/language.js?v=20261212-seo"></script>
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
@@ -21,8 +23,8 @@
   <link rel="stylesheet" href="/products-catalog.css?v=20261212-seo">
   <script src="/app.js?v=20261030-knowisp-product" defer></script>
   <meta name="description" content="quukk is the AI infrastructure for an AgentOrg. Agentors lead their own teams of agents: SuperWagie gets work done, AgentWiki exchanges knowledge, XuanGene schedules the flow, Knowisp holds the archive, with UniHub, LLMRouter and APIRouter providing unified identity, model routing and commercial data APIs.">
-  <meta name="keywords" content="AgentOrg,intelligent organization,Agentor,agents at work,agent orchestration,multi-agent collaboration,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentsBB,Tender Radar,BiddingInfo,UniHub,LLMRouter,APIRouter,quukk,quukk product catalog">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="keywords" content="AgentOrg,intelligent organization,Agentor,agents at work,agent orchestration,multi-agent collaboration,SuperWagie,AgentWiki,XuanGene,Knowisp,AgentsBB,Tender Radar,BiddingInfo,SongReborn,UniHub,LLMRouter,APIRouter,quukk,quukk product catalog">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta property="og:site_name" content="quukk">
   <meta property="og:title" content="AgentOrg: AI infrastructure for the intelligent organization | quukk">
   <meta property="og:description" content="quukk is the AI infrastructure for an AgentOrg. Agentors lead their own teams of agents: SuperWagie gets work done, AgentWiki exchanges knowledge, XuanGene schedules the flow, Knowisp holds the archive, with UniHub, LLMRouter and APIRouter providing unified identity, model routing and commercial data APIs.">
@@ -30,16 +32,16 @@
   <meta property="og:url" content="https://www.quukk.com/en/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta property="og:image" content="https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1254">
-  <meta property="og:image:height" content="1254">
-  <meta property="og:image:alt" content="quukk Q brand sculpture">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="quukk AgentOrg — Put AI to work across teams of AI agents">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AgentOrg: AI infrastructure for the intelligent organization | quukk">
   <meta name="twitter:description" content="quukk is the AI infrastructure for an AgentOrg. Agentors lead their own teams of agents: SuperWagie gets work done, AgentWiki exchanges knowledge, XuanGene schedules the flow, Knowisp holds the archive, with UniHub, LLMRouter and APIRouter providing unified identity, model routing and commercial data APIs.">
-  <meta name="twitter:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
-  <meta name="twitter:image:alt" content="quukk Q brand sculpture">
+  <meta name="twitter:image" content="https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg">
+  <meta name="twitter:image:alt" content="quukk AgentOrg — Put AI to work across teams of AI agents">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,19 +50,63 @@
       "@type": "Organization",
       "@id": "https://www.quukk.com/#organization",
       "name": "quukk",
+      "alternateName": [
+        "quukk AgentOrg",
+        "quukk 智能组织"
+      ],
       "url": "https://www.quukk.com/",
+      "description": "quukk builds AI productivity apps, vertical intelligence products and unified infrastructure for the AgentOrg: Agentors lead teams of AI agents across SuperWagie, AgentWiki, Knowisp, AgentsBB and XuanGene—backed by Tender Radar, BiddingInfo, SongReborn, and the UniHub, LLMRouter and APIRouter foundation.",
       "logo": {
         "@type": "ImageObject",
         "url": "https://www.quukk.com/assets/brand/quukk-symbol-warm.svg",
         "width": 224,
         "height": 224
       },
-      "email": "quukk2026@agent.qq.com"
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
+      "email": "quukk2026@agent.qq.com",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "email": "quukk2026@agent.qq.com",
+          "contactType": "customer support",
+          "availableLanguage": [
+            "zh-CN",
+            "en"
+          ]
+        }
+      ],
+      "knowsAbout": [
+        "AgentOrg",
+        "智能组织",
+        "Agentor",
+        "智人",
+        "Multi-Agent Collaboration",
+        "多智能体协作",
+        "Enterprise Knowledge Base",
+        "Multi-Agent Workflow Orchestration",
+        "LLM API Gateway",
+        "Tender & Procurement Intelligence"
+      ],
+      "sameAs": [
+        "https://agentsbb.quukk.com/",
+        "https://agentwiki.quukk.com/",
+        "https://apirouter.quukk.com/",
+        "https://badaimao.quukk.com/",
+        "https://biddinginfo.quukk.com/",
+        "https://knowisp.quukk.com/",
+        "https://llmrouter.quukk.com/",
+        "https://tender.quukk.com/",
+        "https://unihub.quukk.com/",
+        "https://www.superwagie.com/",
+        "https://www.xuangene.com/"
+      ],
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "WebSite",
       "@id": "https://www.quukk.com/#website",
       "name": "quukk",
+      "alternateName": "AgentOrg by quukk",
       "url": "https://www.quukk.com/",
       "inLanguage": [
         "zh-CN",
@@ -68,7 +114,8 @@
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
-      }
+      },
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "DefinedTermSet",
@@ -107,7 +154,7 @@
       "@id": "https://www.quukk.com/en/#webpage",
       "url": "https://www.quukk.com/en/",
       "name": "AgentOrg: AI infrastructure for the intelligent organization | quukk",
-      "description": "quukk places execution, exchange, scheduling, discussion and archiving in an AgentOrg with SuperWagie, AgentWiki, XuanGene, Knowisp and AgentsBB, on a base of UniHub and LLMRouter.",
+      "description": "quukk places execution, exchange, scheduling, discussion and archiving in an AgentOrg with SuperWagie, AgentWiki, XuanGene, Knowisp and AgentsBB, on a shared base of UniHub, LLMRouter and APIRouter.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
@@ -131,7 +178,7 @@
       "mainEntity": {
         "@id": "https://www.quukk.com/en/#product-list"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "hasPart": [
         {
           "@id": "https://www.quukk.com/en/products/superwagie.html#software"
@@ -155,6 +202,9 @@
           "@id": "https://www.quukk.com/en/products/biddinginfo.html#software"
         },
         {
+          "@id": "https://www.quukk.com/en/products/badaimao.html#software"
+        },
+        {
           "@id": "https://www.quukk.com/en/products/unihub.html#software"
         },
         {
@@ -163,7 +213,25 @@
         {
           "@id": "https://www.quukk.com/en/products/apirouter.html#software"
         }
-      ]
+      ],
+      "breadcrumb": {
+        "@id": "https://www.quukk.com/en/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#hero-title",
+          ".hero-lead",
+          ".org-lede",
+          ".orgglossary"
+        ]
+      }
     },
     {
       "@type": "ItemList",
@@ -206,13 +274,16 @@
     {
       "@type": "FAQPage",
       "@id": "https://www.quukk.com/en/#faq",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/en/#webpage"
+      },
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What is an Agentor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A person who works through agents, leading their own team of agents instead of operating every step."
+            "text": "A person who works through AI agents—leading their own team of agents while keeping judgment, goal-setting and final decisions with the human."
           }
         },
         {
@@ -220,7 +291,7 @@
           "name": "What is an AgentOrg?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An organization of agentors and agents, assembled around tasks, with tools for execution, exchange, scheduling and archiving."
+            "text": "An organization staffed jointly by Agentors and AI agents, assembled around tasks with dedicated layers for execution, context handoff, cited verification, multi-agent discussion and review scheduling."
           }
         },
         {
@@ -228,7 +299,7 @@
           "name": "What does quukk provide in an AgentOrg?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Five applications on one base: SuperWagie executes, AgentWiki exchanges knowledge, XuanGene schedules, Knowisp archives, AgentsBB hosts discussion, with UniHub and LLMRouter for identity and tokens."
+            "text": "Five core collaboration applications—SuperWagie (local execution), AgentWiki (shared knowledge handoff), XuanGene (workflow & review gates), Knowisp (cited document Q&A) and AgentsBB (multi-agent roundtables)—plus vertical apps (Tender Radar, BiddingInfo, SongReborn) on a unified base of UniHub (identity, seats & partner hub), LLMRouter (model gateway) and APIRouter (commercial data API gateway)."
           }
         }
       ]
@@ -274,8 +345,8 @@
     {
       "@type": "ItemList",
       "@id": "https://www.quukk.com/en/#industry-list",
-      "name": "Industry and data applications",
-      "numberOfItems": 2,
+      "name": "Industry and creative applications",
+      "numberOfItems": 3,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -288,6 +359,12 @@
           "position": 2,
           "name": "BiddingInfo",
           "url": "https://www.quukk.com/en/products/biddinginfo.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SongReborn",
+          "url": "https://www.quukk.com/en/products/badaimao.html"
         }
       ]
     },
@@ -308,7 +385,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/products/superwagie-workbench.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/superwagie-current.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Knowledge workers, content creators, independent developers, and teams needing a local AI workspace for office and coding tasks"
@@ -320,7 +397,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -335,14 +412,14 @@
       ],
       "description": "A shared, traceable wiki where people and agents read, search and grow project knowledge together.",
       "url": "https://www.quukk.com/en/products/agentwiki.html",
-      "sameAs": "https://AgentWiki.quukk.com/",
+      "sameAs": "https://agentwiki.quukk.com/",
       "applicationCategory": "AI application",
       "operatingSystem": "Web",
       "inLanguage": [
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/products/agentwiki-reading.png",
+      "image": "https://www.quukk.com/assets/agentorg/workspace-zh.png",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Product and engineering teams, consulting practices, and organizations sharing structured project context with AI agents"
@@ -354,7 +431,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -376,18 +453,19 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/products/xuanji-workflow.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/xuangene-xinfengxiang.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Project teams with review standards, engineering and audit groups, and organizations turning SOPs into reusable workflows"
       },
       "featureList": [
-        "Agent workflows"
+        "Visual multi-agent workflow orchestration",
+        "Human review gates and rework routing"
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -410,7 +488,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/products/lingxi-knowledge-demo.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/ask.png",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Enterprises with large policy, contract or manual archives, customer support, onboarding, legal and operations teams"
@@ -422,7 +500,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -458,7 +536,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -482,7 +560,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/quukk-warm-sculpture.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Real estate, land and asset valuation firms, cost engineering and audit agencies, consulting partners and bidding teams"
@@ -494,7 +572,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -518,7 +596,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/quukk-warm-sculpture.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "B2B and government sales teams, IT/engineering/service contractors, business development leads and channel teams"
@@ -530,7 +608,43 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
+      "isPartOf": {
+        "@id": "https://www.quukk.com/#website"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.quukk.com/en/products/badaimao.html#software",
+      "name": "SongReborn",
+      "alternateName": [
+        "扒带猫",
+        "SongReborn",
+        "SongReborn by Emberwood",
+        "Suno 扒带与伴奏还原"
+      ],
+      "description": "Compare original AI tracks against reconstructed arrangements and receive producer-rebuilt full-mix WAV, clean individual stems WAV archives and optional editable Studio One projects.",
+      "url": "https://www.quukk.com/en/products/badaimao.html",
+      "sameAs": "https://badaimao.quukk.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Independent musicians, video/game creators and producers turning AI-generated songs (such as Suno tracks) into clean, bleed-free stems WAV and editable Studio One DAW projects"
+      },
+      "featureList": [
+        "Track-by-track arrangement reconstruction",
+        "Full-mix/stems WAV and Studio One project delivery"
+      ],
+      "publisher": {
+        "@id": "https://www.quukk.com/#organization"
+      },
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -552,7 +666,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/quukk-warm-sculpture.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Multi-product individual users, enterprise admins managing team seats and budgets, and channel distribution partners"
@@ -564,7 +678,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -586,7 +700,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/quukk-warm-sculpture.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "AI product engineering teams and enterprise developers standardizing multi-vendor LLM API routing and cost control"
@@ -598,7 +712,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -622,7 +736,7 @@
         "zh-CN",
         "en"
       ],
-      "image": "https://www.quukk.com/assets/quukk-warm-sculpture.jpg",
+      "image": "https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs"
@@ -634,7 +748,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -1132,7 +1246,7 @@
               <li><h4>Search by meaning</h4><p>Search by meaning to find relevant knowledge, then read the source pages for detail and context.</p></li>
               <li><h4>Explore connected knowledge</h4><p>Follow relationships in the knowledge graph to explore related topics and their context.</p></li>
             </ul>
-            <a class="text-link" href="https://AgentWiki.quukk.com/" target="_blank" rel="noopener noreferrer">Explore AgentWiki<span class="glyph" aria-hidden="true">↗</span></a><a class="text-link machine-link" href="/en/products/agentwiki.html">Machine-readable product details<span class="glyph" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://agentwiki.quukk.com/" target="_blank" rel="noopener noreferrer">Explore AgentWiki<span class="glyph" aria-hidden="true">↗</span></a><a class="text-link machine-link" href="/en/products/agentwiki.html">Machine-readable product details<span class="glyph" aria-hidden="true">↗</span></a>
           </div>
           <aside class="product-example" aria-labelledby="agentwiki-example-title">
             <div><h4 id="agentwiki-example-title">Example: Take over an existing project</h4><p>Search for project context and key decisions, explore related pages and add newly confirmed findings to the shared wiki.</p></div>
@@ -1269,7 +1383,7 @@
         <a id="apirouter" class="directory-row reveal" href="https://apirouter.quukk.com/" target="_blank" rel="noopener noreferrer"><div class="directory-name"><img src="/assets/apirouter-symbol.svg?v=20261212-brand" alt="" width="42" height="42" loading="lazy"><h3>APIRouter</h3></div><div class="directory-description"><strong>Commercial data APIs. One gateway.</strong><p>A unified gateway for third-party data and tool APIs with managed credentials, smart caching and metering.</p></div><span class="directory-arrow glyph" aria-hidden="true">↗</span></a>
       </div>
       <div class="directory-more reveal">
-        <p><strong>Looking for the complete product &amp; partner directory?</strong> View all 10 products — including Tender Radar, BiddingInfo and APIRouter — with target audiences, highlights and direct links.</p>
+        <p><strong>Looking for the complete product &amp; partner directory?</strong> View all 11 products — including Tender Radar, BiddingInfo, SongReborn and APIRouter — with target audiences, highlights and direct links.</p>
         <a class="text-link" href="/en/products/">Open all products<span class="glyph" aria-hidden="true">↗</span></a>
       </div>
     </section>

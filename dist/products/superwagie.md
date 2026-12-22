@@ -1,6 +1,29 @@
 # 犇马 SuperWagie
 
+> 在本地工作区把资料检索、内容创作与代码开发推进到可交付成果。
+
 本地 AI 办公与编程智能体，面向工作和创作任务。
+
+## 核心事实速览
+
+- **官方产品入口**: https://www.superwagie.com/
+- **智能组织分工角色**: AI 桌面工作台 · 任务执行
+- **运行形态**: macOS, Windows, Linux
+- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
+- **品牌与标志规范**: https://www.superwagie.com/brand/
+- **返回全系产品列表**: https://www.quukk.com/products/
+- **访问方式**: external_site
+- **证据状态**: public_description
+- **最后核验**: 2026-12-23
+- **公开动作**: 当前未声明公开动作。
+
+## 在智能组织（AgentOrg）中的协作方式
+
+在智能组织中承担“个人与岗位级任务执行器”：智人在本地目录用犇马整理访谈、编写代码或修改文档，通过归一账号调用万流的模型与百源的外部数据，再把产出的方案初稿或修订稿同步至天枢供团队与下游智能体接力。
+
+## 选型对比与适用边界
+
+当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。
 
 ## 适用客群
 
@@ -12,28 +35,33 @@
 - 多模型与多模态协同：统一接入主流大模型能力，覆盖研究检索、文档处理与多模态图像创作
 - 个人与企业灵活订阅：支持个人会员卡、按需加量积分包及企业团队共享席位管理
 
-## 能力
+## 能力清单
 
 - 工作与创作 (`public_description`)
 - 本地项目工作区 (`public_description`)
 
-## 边界
+## 常见问题（FAQ）
+
+### 犇马 SuperWagie 支持哪些操作系统？
+
+犇马 SuperWagie 是跨平台桌面工作台，支持 macOS、Windows 与 Linux，围绕本地项目目录开展资料研究、文档起草与代码开发。
+
+### 犇马如何与团队内的其他智能体交接成果？
+
+个人在犇马中完成方案初稿、菜单手册或代码修改后，可将文档与待核事项写入天枢 AgentWiki 项目空间，或纳入璇玑 XuanGene 的审核发布流程，由同事及其智能体接力复核。
+
+### 犇马的账号与模型额度如何管理？
+
+犇马已接入归一 UniHub 统一账户与共享钱包体系，既支持个人会员卡与加量积分包，也支持企业团队统一分配席位与周期额度，并支持归一合伙人推广归因。
+
+## 证据与能力边界
 
 - 官网目录页的介绍不等同于登录后的端到端功能验收。
 
-- **官方产品入口**: https://www.superwagie.com/
-- **品牌与标志规范**: https://www.superwagie.com/brand/
-- **运行形态**: macOS, Windows, Linux
-- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
-- **返回全系产品列表**: https://www.quukk.com/products/
-- **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-12
-- **公开动作**: 当前未声明公开动作。
-
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/#superwagie — 官网产品介绍。
-- `interface_example`: https://www.quukk.com/#superwagie — 页面中的工作台图像标注为演示数据。
+- `public_site_copy`: https://www.quukk.com/#superwagie — quukk 主站第八版应用产品介绍。
+- `interface_example`: https://www.quukk.com/#superwagie — 主站展示的犇马工作台真实组件截图（标注为演示数据）。
+- `public_site_copy`: https://www.superwagie.com/ — 犇马 SuperWagie 官方产品网站。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

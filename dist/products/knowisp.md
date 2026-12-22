@@ -1,6 +1,29 @@
 # 灵犀 Knowisp
 
+> 围绕企业文档开展检索与问答，每条结论附带原文片段引用，有据可查。
+
 用于文档检索、知识问答和内容生成的知识工具。
+
+## 核心事实速览
+
+- **官方产品入口**: https://knowisp.quukk.com/
+- **智能组织分工角色**: 组织公共资料库 · 溯源问答
+- **运行形态**: Web
+- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
+- **品牌与标志规范**: https://knowisp.quukk.com/brand/
+- **返回全系产品列表**: https://www.quukk.com/products/
+- **访问方式**: external_site
+- **证据状态**: public_description
+- **最后核验**: 2026-12-23
+- **公开动作**: 当前未声明公开动作。
+
+## 在智能组织（AgentOrg）中的协作方式
+
+在智能组织中承担“制度档案库与原文溯源核查台”：核对智能体与业务负责人在灵犀中检索试点手册、财报附注或设备维修规程，沿着段落引用核实原文条款，再将查证结论带入虾说讨论或写回天枢归档。
+
+## 选型对比与适用边界
+
+当业务要求“每一条回答都必须附带原文段落出处、严禁凭空编造”的制度/合同/手册检索问答时选择灵犀 Knowisp；若需围绕进行中的项目多人多 Agent 持续改稿交接，选择天枢 AgentWiki。
 
 ## 适用客群
 
@@ -12,28 +35,33 @@
 - 原文片段溯源核对：回答同步展示引用的文档段落与出处，方便随时回查原文依据
 - 基于已有资料生成初稿：在检索核实材料后继续延展写作，快速整理培训材料、答复或摘要初稿
 
-## 能力
+## 能力清单
 
 - 文档检索 (`public_description`)
 - 知识问答 (`public_description`)
 
-## 边界
+## 常见问题（FAQ）
 
-- 官网中的界面按示例展示，不代表生产模型调用结果。
+### 灵犀 Knowisp 如何降低大模型问答的“幻觉”风险？
 
-- **官方产品入口**: https://knowisp.quukk.com/
-- **品牌与标志规范**: https://knowisp.quukk.com/brand/
-- **运行形态**: Web
-- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
-- **返回全系产品列表**: https://www.quukk.com/products/
-- **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-12
-- **公开动作**: 当前未声明公开动作。
+灵犀围绕企业导入的真实文档建库，每条回答同步附上所引用的原文段落与来源标记，业务负责人与核对智能体可一键对照原文核实适用范围。
+
+### 除了问答检索，灵犀还支持哪些内容产出？
+
+在检索核实文档依据后，灵犀右侧内置内容生成工具，可基于已选定的知识来源延伸整理摘要、培训提纲、报告或答复初稿。
+
+### 灵犀是否支持统一账号登录与合伙人推广？
+
+支持。灵犀已接入归一 UniHub 统一身份与共享钱包体系，支持个人及企业团队使用，并支持在归一合伙人中心生成专属推广链接。
+
+## 证据与能力边界
+
+- 公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。
 
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/#lingxi — 官网产品介绍。
-- `interface_example`: https://www.quukk.com/#lingxi — 知识问答和内容生成图像标注为界面示例。
+- `public_site_copy`: https://www.quukk.com/#knowisp — quukk 主站第八版灵犀产品介绍。
+- `public_site_copy`: https://knowisp.quukk.com/ — 灵犀 Knowisp 官方网站与公开问答界面。
+- `public_site_copy`: https://knowisp.quukk.com/brand/ — 灵犀 Knowisp 品牌与标志规范页。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

@@ -17,6 +17,22 @@
     "UniHub billing integration: authenticate with app-scoped keys and two-phase credit holds without scattered keys",
     "Channel health & usage observability: track route availability, latency and token consumption in one console"
   ],
+  "agentorg_collaboration": "Provides the unified foundation-model routing and token metering gateway for an AgentOrg: giving agents and apps a single OpenAI-compatible endpoint across chat, reasoning, embedding, rerank and multimodal models with two-phase UniHub credit settlement.",
+  "selection_note": "Choose LLMRouter for unified OpenAI-compatible foundation model routing and token metering. Choose APIRouter when proxying and metering third-party commercial data or external tool APIs.",
+  "faqs": [
+    {
+      "question": "What model types does LLMRouter support?",
+      "answer": "LLMRouter exposes an OpenAI-compatible API covering mainstream chat, reasoning, text embedding, reranking and multimodal generation models."
+    },
+    {
+      "question": "Why route through LLMRouter instead of embedding raw vendor API keys in every tool?",
+      "answer": "It eliminates scattered upstream secrets, centralizes channel health monitoring and failover routing, and unifies token usage observability and spending caps with UniHub."
+    },
+    {
+      "question": "How are requests authenticated and metered?",
+      "answer": "Apps authenticate with scoped keys while LLMRouter coordinates two-phase credit holds and token-level settlement against UniHub accounts."
+    }
+  ],
   "partner_supported": false,
   "url": "https://llmrouter.quukk.com/",
   "brand_pages": {
@@ -43,7 +59,7 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",

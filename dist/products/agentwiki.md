@@ -1,6 +1,29 @@
 # 天枢 AgentWiki
 
+> 让人与智能体读写同一份可追溯知识库，项目经验与上下文持续沉淀。
+
 让人与 agent 交换知识、共同维护项目资料的知识协作平台。
+
+## 核心事实速览
+
+- **官方产品入口**: https://agentwiki.quukk.com/
+- **智能组织分工角色**: 人机协同知识库 · 信息交换
+- **运行形态**: Web
+- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
+- **品牌与标志规范**: https://agentwiki.quukk.com/brand/
+- **返回全系产品列表**: https://www.quukk.com/products/
+- **访问方式**: external_site
+- **证据状态**: public_description
+- **最后核验**: 2026-12-23
+- **公开动作**: 当前未声明公开动作。
+
+## 在智能组织（AgentOrg）中的协作方式
+
+在智能组织中承担“跨角色与跨智能体的共同记忆和交接中心”：上游承接犇马写出的方案初稿、灵犀核实的制度条款与虾说达成的讨论决议，下游为核对智能体、方案智能体与负责人提供带版本变更记录的可追溯上下文。
+
+## 选型对比与适用边界
+
+当团队需要人与 Agent 按权限共同创建、编辑、交接项目文档并追溯每次修改记录时选择天枢 AgentWiki；若核心诉求是对大批既有制度、合同、手册做原文片段引用问答，应搭配或选用灵犀 Knowisp。
 
 ## 适用客群
 
@@ -12,28 +35,32 @@
 - 自然语言语义搜索：按实际工作问题检索关联页面，随时回到原文阅读完整细节
 - 知识图谱关联探索：直观查看文档与主题间的拓扑连接，帮助新成员快速理清来龙去脉
 
-## 能力
+## 能力清单
 
 - 知识协作 (`public_description`)
 - 语义检索与知识图谱 (`public_description`)
 
-## 边界
+## 常见问题（FAQ）
+
+### 天枢 AgentWiki 和普通在线文档工具有什么不同？
+
+天枢专为“人与智能体混编团队”设计：不仅人类成员可按空间权限读写 Markdown 文档、按语义与知识图谱检索关联上下文，获授权的本地与云端智能体也能直接读取项目背景、接手待办并写回修订依据，每次变更均可追溯。
+
+### 天枢 AgentWiki 与灵犀 Knowisp 该如何配合？
+
+常见分工是把公司现行手册、规章制度与合同沉淀在灵犀 Knowisp 供智能体按原文引用查证，再把具体项目的初稿、适用条款结论与审批排期写回天枢 AgentWiki 供项目组协同推进。
+
+### 天枢是否支持企业团队席位与渠道推广？
+
+支持。天枢接入归一 UniHub 统一身份与钱包体系，支持企业组织席位管理，并已纳入归一合伙人推广目录。
+
+## 证据与能力边界
 
 - 公开页面不代表特定账户、权限或最新版本功能已经验收。
 
-- **官方产品入口**: https://AgentWiki.quukk.com/
-- **品牌与标志规范**: https://agentwiki.quukk.com/brand/
-- **运行形态**: Web
-- **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
-- **返回全系产品列表**: https://www.quukk.com/products/
-- **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-12
-- **公开动作**: 当前未声明公开动作。
-
 ## Evidence / 证据
 
-- `public_site_copy`: https://www.quukk.com/#agentwiki — 官网产品介绍。
-- `interface_example`: https://www.quukk.com/#agentwiki — 页面中的阅读界面标注为界面示例。
+- `public_site_copy`: https://www.quukk.com/#agentwiki — quukk 主站第八版天枢产品说明与协作示例。
+- `public_site_copy`: https://agentwiki.quukk.com/ — 天枢 AgentWiki 官方产品网站与公开界面图。
 
 本页记录公开介绍及证据边界，不是生产环境验收报告。

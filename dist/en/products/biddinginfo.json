@@ -19,6 +19,22 @@
     "Full project timeline & attachments: track pre-notices, amendments and awards with original files",
     "Buyer & competitor watchlists: monitor key accounts and rival win shares in a dedicated workspace"
   ],
+  "agentorg_collaboration": "Provides nationwide cross-industry tender and competitor intelligence: backed by APIRouter's commercial data gateway and UniHub's unified account system so sales Agentors and drafting agents can research procurement benchmarks, key accounts and rival awards.",
+  "selection_note": "Choose BiddingInfo for all-industry government and enterprise suppliers, IT integrators, engineering contractors and B2B sales teams. Choose Tender Radar only for specialized valuation and cost-audit agencies.",
+  "faqs": [
+    {
+      "question": "What search and monitoring features does BiddingInfo offer?",
+      "answer": "It combines region, budget, procurement method, timeline and AI semantic filters across nationwide tenders—linking pre-notices, bid notices, amendments and awards alongside dedicated buyer and competitor watchlists."
+    },
+    {
+      "question": "Does BiddingInfo include original notices and bid attachments?",
+      "answer": "Yes. Project timelines connect lifecycle updates with original notice text and available procurement attachments for rapid bid qualification."
+    },
+    {
+      "question": "Does BiddingInfo support UniHub login and partner referrals?",
+      "answer": "Yes. BiddingInfo is integrated with UniHub single sign-on, shared wallet settlement and the UniHub Partner Center."
+    }
+  ],
   "partner_supported": true,
   "url": "https://biddinginfo.quukk.com/",
   "brand_pages": {
@@ -45,19 +61,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
+      "url": "https://www.quukk.com/#other",
+      "note_zh": "quukk 主站其他商用产品目录公开介绍。",
+      "note_en": "quukk homepage secondary commercial products directory."
+    },
+    {
+      "kind": "public_site_copy",
       "url": "https://www.quukk.com/products/",
-      "note_zh": "quukk 全系产品目录公开介绍。",
-      "note_en": "Public product catalog description on quukk."
+      "note_zh": "quukk 全系产品与推广目录介绍。",
+      "note_en": "quukk full product and partner catalog."
     },
     {
       "kind": "public_site_copy",
       "url": "https://biddinginfo.quukk.com/",
-      "note_zh": "标讯雷达产品正式站点入口。",
-      "note_en": "Official BiddingInfo web application entry."
+      "note_zh": "标讯雷达 BiddingInfo 正式站点入口。",
+      "note_en": "Official BiddingInfo web application."
     }
   ]
 }

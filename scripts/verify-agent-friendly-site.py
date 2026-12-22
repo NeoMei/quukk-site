@@ -91,6 +91,9 @@ def check_manifest(source_by_id: dict[str, dict], errors: list[str]):
     manifest = load_json(DIST / "agent-manifest.json", errors)
     if not isinstance(manifest, dict):
         return
+    for geo_key in ("concepts", "workflows", "disambiguation"):
+        if not isinstance(manifest.get(geo_key), list) or not manifest.get(geo_key):
+            fail(f"agent-manifest.json must contain non-empty {geo_key} array for GEO retrieval", errors)
     products = manifest.get("products")
     if not isinstance(products, list):
         fail("agent-manifest.json must contain a products array", errors)
@@ -124,6 +127,11 @@ def check_discovery_files(errors: list[str]) -> None:
         path = DIST / filename
         if not path.is_file() or not path.read_text(encoding="utf-8").lstrip().startswith("# "):
             fail(f"{filename} must exist and start with an H1", errors)
+        else:
+            txt = path.read_text(encoding="utf-8")
+            for required_term in ("AgentOrg", "Agentor", "SuperWagie", "AgentWiki", "Knowisp", "AgentsBB", "XuanGene", "SongReborn", "UniHub", "LLMRouter", "APIRouter"):
+                if required_term not in txt:
+                    fail(f"{filename} missing core entity {required_term}", errors)
     manifest_text = (DIST / "agent-manifest.json").read_text(encoding="utf-8") if (DIST / "agent-manifest.json").is_file() else ""
     if "MCP" in manifest_text and '"actions": []' not in manifest_text:
         # Keep this as a warning-like failure only when the manifest claims actions

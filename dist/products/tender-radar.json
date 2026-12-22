@@ -19,6 +19,22 @@
     "招中标全链路穿透：覆盖招标公告、预算金额、标书附件、中标成交结果及深度结构化评审信息",
     "业主与竞争对手画像：一键追踪甲方历史发标规律、同行机构中标战绩与上下游客商合作关系"
   ],
+  "agentorg_collaboration": "在智能组织中面向评估与造价咨询行业提供垂直外部商机雷达：底层通过百源 APIRouter 网关安全接入商业招投标数据流，账号、订阅与渠道归因统一由归一 UniHub 承载，筛选出的商机可进一步转入天枢或犇马撰写投标响应方案。",
+  "selection_note": "若客户是房地产估价、土地评估、资产评估、工程造价或审价事务所，优先推荐估界 Tender Radar（内置评估行业专属去噪与词库）；若客户属于 IT、工程、物业或其他通用 ToB 行业，推荐标讯雷达 BiddingInfo。",
+  "faqs": [
+    {
+      "question": "估界 Tender Radar 为什么比通用招投标网站更适合评估机构？",
+      "answer": "通用标讯平台搜“评估”常混入大量环评、安评、绩效评估或无关工程采购。估界针对房地产、土地、资产评估与造价审价机构预设了专业场景词库与噪声过滤，精准锁定真正的评估委托商机。"
+    },
+    {
+      "question": "估界能看到哪些维度的市场与同行情报？",
+      "answer": "除每日新增招标公告、预算金额与标书附件外，还串联中标成交结果，支持查询业主单位历史发标规律、同行评估机构中标战绩与合作网络画像。"
+    },
+    {
+      "question": "渠道合伙人如何向评估咨询机构推广估界？",
+      "answer": "估界已接入归一 UniHub 合伙人体系，可在 unihub.quukk.com/partner 一键生成估界专属推广短链与二维码海报，客户注册绑定后自动持续归因。"
+    }
+  ],
   "partner_supported": true,
   "url": "https://tender.quukk.com/",
   "brand_pages": {
@@ -45,19 +61,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
+      "url": "https://www.quukk.com/#other",
+      "note_zh": "quukk 主站其他商用产品目录公开介绍。",
+      "note_en": "quukk homepage secondary commercial products directory."
+    },
+    {
+      "kind": "public_site_copy",
       "url": "https://www.quukk.com/products/",
-      "note_zh": "quukk 全系产品目录公开介绍。",
-      "note_en": "Public product catalog description on quukk."
+      "note_zh": "quukk 全系产品与推广目录介绍。",
+      "note_en": "quukk full product and partner catalog."
     },
     {
       "kind": "public_site_copy",
       "url": "https://tender.quukk.com/",
-      "note_zh": "估界产品正式站点入口。",
-      "note_en": "Official Tender Radar web application entry."
+      "note_zh": "估界 Tender Radar 正式站点入口。",
+      "note_en": "Official Tender Radar web application."
     }
   ]
 }

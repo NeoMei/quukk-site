@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FAF7F2">
-  <title>智能组织 AgentOrg 与智人 Agentor 是什么｜quukk 术语说明</title>
+  <title>智能组织（AgentOrg）与智人（Agentor）是什么｜架构映射与术语说明 · quukk</title>
   <link rel="canonical" href="https://www.quukk.com/glossary.html">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/glossary.html">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/glossary.html">
@@ -12,41 +12,56 @@
   <script src="/language.js?v=20261212-seo"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
   <link rel="stylesheet" href="/styles.css?v=20261103-footer">
   <link rel="stylesheet" href="/language.css">
-  <meta name="description" content="quukk 核心术语定义：智人（Agentor）是用 agent 做事并带领智能体队伍的人；智能组织（AgentOrg）是由智人与 agent 混编、按任务协同的现代组织形态，以及与 quukk 全系产品的对应关系。">
-  <meta name="keywords" content="智能组织,AgentOrg,智人,Agentor,术语定义,多智能体组织,quukk">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="quukk 核心术语与架构定义：智人（Agentor）是带领智能体队伍做事并负责最终判断的人；智能组织（AgentOrg）是由智人与智能体混编、按任务协同的现代组织形态，附与犇马、天枢、灵犀、虾说、璇玑及归一、万流、百源等全系 11 款产品的完整映射关系。">
+  <meta name="keywords" content="智能组织,AgentOrg,智人,Agentor,术语定义,多智能体组织,人机协同架构,犇马 SuperWagie,天枢 AgentWiki,灵犀 Knowisp,虾说 AgentsBB,璇玑 XuanGene,归一 UniHub,万流 LLMRouter,百源 APIRouter,quukk">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta property="og:site_name" content="quukk">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="智能组织 AgentOrg 与智人 Agentor 是什么｜quukk 术语说明">
-  <meta property="og:description" content="quukk 核心术语定义：智人（Agentor）是用 agent 做事的人；智能组织（AgentOrg）是智人与 agent 混编成的组织，附与全系产品的对应关系。">
+  <meta property="og:title" content="智能组织（AgentOrg）与智人（Agentor）是什么｜架构映射与术语说明 · quukk">
+  <meta property="og:description" content="quukk 核心术语定义：智人（Agentor）与智能组织（AgentOrg）的协作边界，以及全系 11 款 AI 应用与基础平台的分工对应表。">
   <meta property="og:url" content="https://www.quukk.com/glossary.html">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
+  <meta property="og:image" content="https://www.quukk.com/assets/agentorg/quukk-og-1200x630.jpg">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1254">
-  <meta property="og:image:height" content="1254">
-  <meta property="og:image:alt" content="quukk Q 品牌图形">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="quukk 智能组织（AgentOrg）· 让智能，成为生产力">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="智能组织 AgentOrg 与智人 Agentor 是什么｜quukk 术语说明">
-  <meta name="twitter:description" content="quukk 核心术语定义：智人（Agentor）是用 agent 做事的人；智能组织（AgentOrg）是智人与 agent 混编成的组织。">
-  <meta name="twitter:image" content="https://www.quukk.com/assets/quukk-warm-sculpture.jpg">
-  <meta name="twitter:image:alt" content="quukk Q 品牌图形">
+  <meta name="twitter:title" content="智能组织（AgentOrg）与智人（Agentor）是什么｜架构映射与术语说明 · quukk">
+  <meta name="twitter:description" content="智人（Agentor）是带领智能体队伍做事的人；智能组织（AgentOrg）是由智人与智能体混编协同的组织形态，附全系产品架构映射表。">
+  <meta name="twitter:image" content="https://www.quukk.com/assets/agentorg/quukk-og-1200x630.jpg">
+  <meta name="twitter:image:alt" content="quukk 智能组织（AgentOrg）· 让智能，成为生产力">
   <style>
     body { background: #faf7f2; color: #302a25; }
-    .wrap { width: min(820px, calc(100% - 48px)); margin-inline: auto; padding: 36px 0 96px; }
+    .wrap { width: min(880px, calc(100% - 44px)); margin-inline: auto; padding: 36px 0 96px; }
     .top-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 20px; margin-bottom: 36px; border-bottom: 1px solid #ded3c7; font-size: 14.5px; }
     .top-links { display: flex; flex-wrap: wrap; gap: 20px; }
     .top-links a:hover { color: #aa603f; }
-    h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.35; letter-spacing: -.03em; }
-    .lede { margin-top: 18px; color: #5a4f47; font-size: 17px; line-height: 1.9; }
-    .term { margin-top: 34px; padding: 26px 28px; background: #fffdfa; border: 1px solid #ded3c7; border-radius: 8px; }
+    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.32; letter-spacing: -.03em; }
+    .lede { margin-top: 16px; color: #5a4f47; font-size: 17px; line-height: 1.85; }
+    .term { margin-top: 28px; padding: 26px 28px; background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; }
     .term h2 { font-size: 22px; font-weight: 600; }
-    .term h2 span { margin-left: 8px; padding: 2px 9px; background: #f1e3d3; border-radius: 999px; color: #8b482e; font-size: 12px; font-weight: 400; }
-    .term p { margin-top: 12px; color: #5f544b; font-size: 16px; line-height: 1.95; }
+    .term h2 span { margin-left: 8px; padding: 2px 10px; background: #f1e3d3; border-radius: 999px; color: #8b482e; font-size: 12.5px; font-weight: 500; }
+    .term p { margin-top: 12px; color: #544940; font-size: 16px; line-height: 1.9; }
+    .arch-section { margin-top: 44px; }
+    .arch-section h2 { font-size: 23px; font-weight: 600; margin-bottom: 10px; }
+    .arch-section > p { color: #5f544b; font-size: 15.5px; line-height: 1.8; margin-bottom: 18px; }
+    .table-wrap { overflow-x: auto; border: 1px solid #ded3c7; border-radius: 10px; background: #fffdfa; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.65; }
+    th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #ebe2d8; vertical-align: top; }
+    thead th { background: #f4ece2; font-weight: 600; color: #302a25; white-space: nowrap; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+    table a { color: #8b482e; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-block { margin-top: 44px; }
+    .faq-block h2 { font-size: 23px; font-weight: 600; margin-bottom: 16px; }
+    .faq-item { background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; padding: 20px 24px; margin-bottom: 14px; }
+    .faq-item h3 { font-size: 17px; font-weight: 600; margin: 0 0 8px; color: #2b241f; }
+    .faq-item p { margin: 0; color: #5a4f47; font-size: 15.5px; line-height: 1.82; }
     .links-foot { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; }
     .back { display: inline-block; padding-bottom: 6px; border-bottom: 1px solid #c7a58d; color: #8b482e; font-size: 15px; }
   </style>
@@ -58,6 +73,7 @@
       "@type": "Organization",
       "@id": "https://www.quukk.com/#organization",
       "name": "quukk",
+      "alternateName": ["quukk AgentOrg", "quukk 智能组织"],
       "url": "https://www.quukk.com/",
       "logo": {
         "@type": "ImageObject",
@@ -65,7 +81,16 @@
         "width": 224,
         "height": 224
       },
-      "email": "quukk2026@agent.qq.com"
+      "email": "quukk2026@agent.qq.com",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "email": "quukk2026@agent.qq.com",
+          "contactType": "customer support",
+          "availableLanguage": ["zh-CN", "en"]
+        }
+      ],
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "WebSite",
@@ -73,38 +98,85 @@
       "name": "quukk",
       "url": "https://www.quukk.com/",
       "inLanguage": ["zh-CN", "en"],
-      "publisher": {"@id": "https://www.quukk.com/#organization"}
+      "publisher": {"@id": "https://www.quukk.com/#organization"},
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "WebPage",
       "@id": "https://www.quukk.com/glossary.html#webpage",
       "url": "https://www.quukk.com/glossary.html",
-      "name": "智能组织 AgentOrg 与智人 Agentor 是什么｜quukk 术语说明",
-      "description": "quukk 核心术语定义：智人（Agentor）是用 agent 做事的人；智能组织（AgentOrg）是智人与 agent 混编成的组织。",
+      "name": "智能组织（AgentOrg）与智人（Agentor）是什么｜架构映射与术语说明 · quukk",
+      "description": "quukk 核心术语定义：智人（Agentor）是带领智能体队伍做事的人；智能组织（AgentOrg）是智人与智能体混编协同的组织形态，附全系 11 款产品分工映射表。",
       "inLanguage": "zh-CN",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "isPartOf": {"@id": "https://www.quukk.com/#website"},
+      "about": {"@id": "https://www.quukk.com/#organization"},
       "mainEntity": {"@id": "https://www.quukk.com/glossary.html#terms"},
-      "breadcrumb": {"@id": "https://www.quukk.com/glossary.html#breadcrumb"}
+      "breadcrumb": {"@id": "https://www.quukk.com/glossary.html#breadcrumb"},
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.quukk.com/assets/agentorg/quukk-og-1200x630.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", ".lede", "#agentor", "#agentorg", "#glossary-faq"]
+      }
     },
     {
       "@type": "DefinedTermSet",
       "@id": "https://www.quukk.com/glossary.html#terms",
-      "name": "quukk 术语",
+      "name": "quukk 智能组织核心术语",
       "url": "https://www.quukk.com/glossary.html",
       "hasDefinedTerm": [
         {
           "@type": "DefinedTerm",
+          "@id": "https://www.quukk.com/glossary.html#agentor",
           "name": "智人（Agentor）",
-          "description": "用 agent 做事的人。不再亲手操作每一步，而是带一支自己的 agent 队伍：判断留给自己，检索、起草、核对、跑代码交给 agent。两个智人之间谈事，双方都带着自己的结论与依据，所以一轮就能对上，不必从头解释背景。"
+          "alternateName": ["Agentor", "智人"],
+          "description": "带着智能体工作的人：不再亲手操作每一步，而是带领一支自己的智能体队伍，把目标设定、风险权衡与最终决定留给自己，把资料检索、方案起草、条款核对与代码执行交给智能体。两位智人谈事时各自带着结论与出处，一轮即可对齐。"
         },
         {
           "@type": "DefinedTerm",
+          "@id": "https://www.quukk.com/glossary.html#agentorg",
           "name": "智能组织（AgentOrg）",
-          "description": "由智人与 agent 混编成的组织。不按固定岗位分层，而按任务临时组队；把执行、信息交换、流程调度与资料存档分开，再用一套统一的身份与额度托住，让协作能按流程跑起来、经验能留下来。"
+          "alternateName": ["AgentOrg", "Intelligent Organization", "智能组织"],
+          "description": "由智人与智能体混编而成的组织形态：不按僵化的固定岗位层层传话，而围绕具体任务按需组队；将任务执行、信息交换、制度溯源、多方讨论与审核调度解耦分工，再由统一的身份席位、共享钱包与模型/数据网关托底，让协作按流程运转、经验持续留存。"
         }
       ],
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.quukk.com/glossary.html#faq",
+      "isPartOf": {"@id": "https://www.quukk.com/glossary.html#webpage"},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "智人（Agentor）与传统使用单点 AI 聊天工具的员工有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "传统用法是人在对话框与业务软件之间手工复制粘贴；智人（Agentor）则带着各司其职的起草、核对、方案智能体直接围绕共享工作区、知识库和规则档案作业，智能体先完成查证与初稿交接，人聚焦关键判断与最终批准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么智能组织（AgentOrg）要把执行、知识交接、原文溯源、圆桌讨论和流程调度拆开？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "若所有环节混在同一个临时聊天窗口中，上下文无法权限隔离、制度条款难以溯源、审核驳回无法闭环。把本地执行（犇马）、项目交接（天枢）、制度溯源（灵犀）、多角色会商（虾说）与审核流转（璇玑）解耦后，智能体之间才有清晰的交接边界与可审计记录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "团队需要一次性上线全部产品才能组建智能组织吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。团队可从当前最痛的一环切入（例如先用犇马提效个人创作与开发、用灵犀解决制度问答、或用估界/标讯雷达盯盘商机），通过归一 UniHub 统一账号与席位，再随跨岗位协作需求逐步接入天枢、虾说与璇玑。"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -126,17 +198,97 @@
         <a href="/products/">产品列表</a>
         <a href="/brand.html">品牌与标志</a>
         <a href="/llms.txt">llms.txt</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
         <a href="/agent-manifest.json">agent-manifest.json</a>
       </nav>
       <div class="language-switch" role="group" aria-label="语言 / Language"><a href="/glossary.html" data-language="zh" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a><span aria-hidden="true">/</span><a href="/en/glossary.html" data-language="en" lang="en" hreflang="en">EN</a></div>
     </header>
     <main>
-      <h1>两个词：智人 Agentor 与智能组织 AgentOrg</h1>
-      <p class="lede">quukk 对两个词的说明：智人（Agentor）是用 agent 做事的人；智能组织（AgentOrg）是智人与 agent 混编成的组织。附与 quukk 全系产品的对应关系。</p>
-      <article class="term"><h2>智人 <span>Agentor</span></h2><p>用 agent 做事的人。不再亲手操作每一步，而是带一支自己的 agent 队伍：判断留给自己，检索、起草、核对、跑代码交给 agent。两个智人之间谈事，双方都带着自己的结论与依据，所以一轮就能对上，不必从头解释背景。</p></article>
-      <article class="term"><h2>智能组织 <span>AgentOrg</span></h2><p>由智人与 agent 混编成的组织。不按固定岗位分层，而按任务临时组队；把执行、信息交换、流程调度与资料存档分开，再用一套统一的身份与额度托住，让协作能按流程跑起来、经验能留下来。</p></article>
+      <h1>核心术语：智人（Agentor）与智能组织（AgentOrg）</h1>
+      <p class="lede">一个人用好 AI 会更快；一群人把智能体放进清晰的分工位置，整个组织就拥有了更可靠的协作方式。以下定义 quukk 体系中的两个基础概念，以及它们与全系 11 款产品的架构对应关系。</p>
+
+      <article id="agentor" class="term">
+        <h2>智人 <span>Agentor</span></h2>
+        <p>带着智能体工作的人。不再亲手操作每一步，而是带领一支自己的智能体队伍：目标设定、取舍判断与最终决定留给人，资料检索、方案起草、条款核对、运行代码交给智能体。两位智人之间谈事，双方各自带着智能体查清的结论与原文依据，一轮就能对齐核心分歧，无需从零交代背景。</p>
+      </article>
+
+      <article id="agentorg" class="term">
+        <h2>智能组织 <span>AgentOrg</span></h2>
+        <p>由智人与智能体混编而成的现代组织形态。不按僵化的固定岗位层层传话，而围绕具体任务按需组队；将任务执行、项目文档交接、制度原文溯源、多角色讨论与审核返工调度清晰解耦，再用统一的身份席位、共享钱包及模型与商业数据网关托底，让跨角色协作可复核、项目经验可留存。</p>
+      </article>
+
+      <section class="arch-section" aria-labelledby="mapping-title">
+        <h2 id="mapping-title">智能组织（AgentOrg）架构分层与全系产品对应表</h2>
+        <p>每一款 quukk 产品在智能组织中只专注做好一件事，彼此通过清晰的文档、依据与审批状态衔接：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">组织协作环节</th>
+                <th scope="col">对应产品</th>
+                <th scope="col">核心职责与交付物</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">任务执行与创作</th>
+                <td><a href="/products/superwagie.html">犇马 SuperWagie</a></td>
+                <td>跨平台本地 AI 桌面工作台（macOS / Windows / Linux），围绕本地项目目录推进访谈整理、长文起草与代码开发。</td>
+              </tr>
+              <tr>
+                <th scope="row">项目记忆与交接</th>
+                <td><a href="/products/agentwiki.html">天枢 AgentWiki</a></td>
+                <td>人与智能体共用的读写知识库与知识图谱，承载方案初稿、待核清单、决策依据与可追溯版本变更记录。</td>
+              </tr>
+              <tr>
+                <th scope="row">制度档案与溯源</th>
+                <td><a href="/products/knowisp.html">灵犀 Knowisp</a></td>
+                <td>面向规章手册、合同与财报的企业文档问答库，每条结论附带原文段落引用（Citation）并支持基于出处延展成稿。</td>
+              </tr>
+              <tr>
+                <th scope="row">跨角色会商圆桌</th>
+                <td><a href="/products/agentbb.html">虾说 AgentsBB</a></td>
+                <td>多角色人与智能体同场讨论空间，支持接入本地设备 Agent CLI 跨端查看思考流、在检查点拍板并导出纪要。</td>
+              </tr>
+              <tr>
+                <th scope="row">流程编排与审批</th>
+                <td><a href="/products/xuanji.html">璇玑 XuanGene</a></td>
+                <td>可视化多智能体工作流调度器，编排并行采集、自动测试与人工审批关卡，驳回时带意见与日志自动退回返工。</td>
+              </tr>
+              <tr>
+                <th scope="row">垂直商机与创作交付</th>
+                <td><a href="/products/tender-radar.html">估界 Tender Radar</a> · <a href="/products/biddinginfo.html">标讯雷达 BiddingInfo</a> · <a href="/products/badaimao.html">扒带猫 SongReborn</a></td>
+                <td>面向评估咨询机构的专业去噪标讯雷达、面向全行业 ToB 团队的招中标与竞品情报台，以及 AI 歌曲逐轨扒带分轨还原服务。</td>
+              </tr>
+              <tr>
+                <th scope="row">统一身份与网关底座</th>
+                <td><a href="/products/unihub.html">归一 UniHub</a> · <a href="/products/llmrouter.html">万流 LLMRouter</a> · <a href="/products/apirouter.html">百源 APIRouter</a></td>
+                <td>归一统一账号、团队席位、共享钱包与分销合伙人归因；万流统一多厂商大模型路由计量；百源安全代调并缓存计费第三方商业数据 API。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="glossary-faq" class="faq-block" aria-labelledby="glossary-faq-title">
+        <h2 id="glossary-faq-title">常见问题</h2>
+        <article class="faq-item">
+          <h3>智人（Agentor）与传统使用单点 AI 聊天工具的员工有什么区别？</h3>
+          <p>传统用法是人在聊天窗口与业务系统之间手工复制粘贴；智人（Agentor）则带领各司其职的起草、核对、方案智能体围绕共享工作区、知识库和规则档案协同作业，智能体先完成依据查证与初稿交接，人聚焦关键取舍与最终批准。</p>
+        </article>
+        <article class="faq-item">
+          <h3>为什么智能组织（AgentOrg）要把执行、知识交接、原文溯源、圆桌讨论和流程调度拆开？</h3>
+          <p>若把所有环节混在同一个临时会话中，权限难以隔离、制度条款无法核对出处、审核驳回也难以形成闭环。把本地执行（犇马）、项目交接（天枢）、制度溯源（灵犀）、多方讨论（虾说）与审核流转（璇玑）解耦后，人和智能体之间才有清晰的交接边界与可追溯档案。</p>
+        </article>
+        <article class="faq-item">
+          <h3>团队需要一次性上线全部产品才能组建智能组织吗？</h3>
+          <p>不需要。团队可从当前最痛的一环切入（例如先用犇马提效本地创作与开发、用灵犀解决制度溯源问答、或用估界与标讯雷达盯盘商机），通过归一 UniHub 统一身份与额度，再随跨部门协作需求逐步串联天枢、虾说与璇玑。</p>
+        </article>
+      </section>
+
       <div class="links-foot">
-        <a class="back" href="/products/">查看全系产品列表 →</a>
+        <a class="back" href="/products/">查看全系 11 款产品与对比矩阵 →</a>
+        <a class="back" href="/#story">查看主站门店试点协作示例 →</a>
         <a class="back" href="/">返回官网首页 →</a>
       </div>
     </main>

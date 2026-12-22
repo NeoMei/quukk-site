@@ -19,6 +19,22 @@
     "项目生命周期与附件直查：串联采购意向、招标公告、更正答疑与中标结果，直达公告原文与项目附件",
     "重点客户与同行盯盘工作台：持续跟踪目标甲方招标动态与竞争对手中标份额，辅助投标决策与商机拓客"
   ],
+  "agentorg_collaboration": "在智能组织中承担“全行业外部招投标商机与竞品情报台”：依托百源 APIRouter 的高并发商业数据接口与归一 UniHub 的账号钱包体系，供销售智人与起草智能体检索同类采购规模、跟踪重点甲方与竞争对手动态。",
+  "selection_note": "面向全国全行业政企供应商、软硬件集成商、工程物业服务商与通用 ToB 销售团队时选择标讯雷达 BiddingInfo；仅针对房地产/土地/资产评估及造价审价机构时选垂直版估界 Tender Radar。",
+  "faqs": [
+    {
+      "question": "标讯雷达 BiddingInfo 支持哪些检索与盯盘能力？",
+      "answer": "支持全国各省市地区、行业分类、预算金额门槛、采购方式与 AI 语义找标组合检索，完整串联采购意向、招标公告、更正答疑与中标结果，并提供重点甲方与竞争对手盯盘工作台。"
+    },
+    {
+      "question": "标讯雷达能直接查看原始公告与标书附件吗？",
+      "answer": "可以。项目详情页串联全生命周期节点，支持直查公告原文与已公开的招标项目附件，辅助销售与投标团队快速研判资质与技术要求。"
+    },
+    {
+      "question": "标讯雷达是否支持归一账号与分销推广？",
+      "answer": "支持。标讯雷达使用归一 UniHub 统一账号登录与共享钱包结算，并支持在归一合伙人中心生成单品定向推广链接。"
+    }
+  ],
   "partner_supported": true,
   "url": "https://biddinginfo.quukk.com/",
   "brand_pages": {
@@ -45,19 +61,25 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
+      "url": "https://www.quukk.com/#other",
+      "note_zh": "quukk 主站其他商用产品目录公开介绍。",
+      "note_en": "quukk homepage secondary commercial products directory."
+    },
+    {
+      "kind": "public_site_copy",
       "url": "https://www.quukk.com/products/",
-      "note_zh": "quukk 全系产品目录公开介绍。",
-      "note_en": "Public product catalog description on quukk."
+      "note_zh": "quukk 全系产品与推广目录介绍。",
+      "note_en": "quukk full product and partner catalog."
     },
     {
       "kind": "public_site_copy",
       "url": "https://biddinginfo.quukk.com/",
-      "note_zh": "标讯雷达产品正式站点入口。",
-      "note_en": "Official BiddingInfo web application entry."
+      "note_zh": "标讯雷达 BiddingInfo 正式站点入口。",
+      "note_en": "Official BiddingInfo web application."
     }
   ]
 }

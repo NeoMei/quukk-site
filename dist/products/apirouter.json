@@ -19,6 +19,22 @@
     "业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次",
     "高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护"
   ],
+  "agentorg_collaboration": "在智能组织中承担“外部商业数据与工具接口的安全计量网关”：起草智能体在犇马查询外部采购公告、或估界与标讯雷达拉取招投标情报时，均经由百源代调三方接口，保护上游密钥安全并自动完成缓存加速与二阶段精确计费。",
+  "selection_note": "当应用或智能体需要调用外部收费商业数据（如招投标、企业工商情报）或第三方工具 API，且要求上游凭证零暴露、防并发击穿缓存与失败自动退费时选择百源 APIRouter；调用大模型推理选万流 LLMRouter。",
+  "faqs": [
+    {
+      "question": "什么是百源 APIRouter 的“二阶段计费与退费保护”？",
+      "answer": "请求发起前先根据路由规则预扣额度，随后深度校验第三方上游返回的业务级状态：若上游超时、报错或业务状态失败则自动释放预扣额度；对于异步轮询任务，仅在任务成功完成时计费一次。"
+    },
+    {
+      "question": "百源如何提升高频商业数据查询的速度并节省配额？",
+      "answer": "内置 Singleflight 高并发请求合并与规范化响应缓存，相同参数的并发查询只向上游穿透一次，在实现毫秒级响应的同时保护昂贵的三方数据配额。"
+    },
+    {
+      "question": "开发者在哪里查看百源的接入协议与在线数据路由？",
+      "answer": "可访问 https://apirouter.quukk.com/ 查看在线商业数据路由目录，并在 https://apirouter.quukk.com/docs/ 查阅完整鉴权协议、缓存控制头与错误码规范。"
+    }
+  ],
   "partner_supported": false,
   "url": "https://apirouter.quukk.com/",
   "brand_pages": {
@@ -45,7 +61,7 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",

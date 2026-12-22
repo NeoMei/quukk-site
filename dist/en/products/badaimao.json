@@ -1,0 +1,81 @@
+{
+  "schema_version": "1",
+  "id": "badaimao",
+  "category": "industry",
+  "name": "SongReborn",
+  "aliases": [
+    "扒带猫",
+    "SongReborn",
+    "SongReborn by Emberwood",
+    "Suno 扒带与伴奏还原"
+  ],
+  "operating_system": "Web",
+  "role": "AI song reconstruction · Stems & DAW project delivery",
+  "tagline": "Compare original AI tracks against reconstructed arrangements and receive producer-rebuilt full-mix WAV, clean individual stems WAV archives and optional editable Studio One projects.",
+  "description": "A track-by-track song reconstruction service turning AI-generated songs and demos into clean full-mix WAV, individual instrument stems WAV and optional editable Studio One projects.",
+  "audience": "Independent musicians, video/game creators and producers turning AI-generated songs (such as Suno tracks) into clean, bleed-free stems WAV and editable Studio One DAW projects",
+  "highlights": [
+    "Producer track-by-track reconstruction vs. stem splitting: rebuilds melody, harmony, rhythm and instrumentation cleanly without stereo-separation bleed or artifacts",
+    "Auditionable stems & optional DAW project: preview original vs. reconstructed full mix and six raw stems online; receive full-mix WAV, stems WAV pack and optional editable Studio One project",
+    "Resumable chunked uploads & order tracking: upload either a single full WAV or Suno stems + aligned MIDI, with 24-hour chunked upload resume and online delivery downloads"
+  ],
+  "agentorg_collaboration": "Serves as quukk's vertical creative production service (featured under Other Commercial Products), bridging raw AI song generation and studio-grade, note-editable stems and DAW project delivery.",
+  "selection_note": "Choose SongReborn (badaimao.quukk.com) when you need clean, artifact-free instrument stems WAV or an editable Studio One MIDI/audio project rebuilt from an AI-generated song or demo.",
+  "faqs": [
+    {
+      "question": "How is SongReborn different from AI stem separation?",
+      "answer": "AI stem splitters carve audio out of a stereo mix, often leaving bleed and phase artifacts. SongReborn producers reconstruct melody, chords, drums and instruments track by track, delivering clean individual stem WAVs and an optional editable Studio One project."
+    },
+    {
+      "question": "Can I place an order with only a single full-mix WAV file?",
+      "answer": "Yes. A single full-mix WAV is sufficient; if you also have Suno exported stem WAVs and start-aligned MIDI files, uploading them together helps producers hear inner parts even more accurately."
+    },
+    {
+      "question": "What files are included in the final delivery?",
+      "answer": "Orders deliver a full-mix WAV and an archive of individual instrument stem WAVs, with an optional Studio One project file for note-level MIDI, instrument and automation editing."
+    }
+  ],
+  "partner_supported": false,
+  "url": "https://badaimao.quukk.com/",
+  "detail_page": "https://www.quukk.com/en/products/badaimao.html",
+  "catalog_page": "https://www.quukk.com/en/products/",
+  "capabilities": [
+    {
+      "id": "track-by-track-reconstruction",
+      "name": "Track-by-track arrangement reconstruction",
+      "status": "public_description"
+    },
+    {
+      "id": "stems-and-daw-delivery",
+      "name": "Full-mix/stems WAV and Studio One project delivery",
+      "status": "public_description"
+    }
+  ],
+  "limits": [
+    "重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。"
+  ],
+  "access": "external_site",
+  "actions": [],
+  "status": "public_description",
+  "last_verified": "2026-12-23",
+  "evidence": [
+    {
+      "kind": "public_site_copy",
+      "url": "https://www.quukk.com/#other",
+      "note_zh": "quukk 主站第八版“其他商用产品”公开入口。",
+      "note_en": "quukk v8 homepage Other Commercial Products entry."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://badaimao.quukk.com/",
+      "note_zh": "扒带猫中文正式站点、分轨试听案例与交付说明。",
+      "note_en": "Official Chinese SongReborn (Badaimao) site, stem audition and delivery guide."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://badaimao.quukk.com/en/",
+      "note_zh": "SongReborn 英文正式站点（badaimao.quukk.com/en/）。",
+      "note_en": "Official English SongReborn site (badaimao.quukk.com/en/)."
+    }
+  ]
+}

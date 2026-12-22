@@ -17,8 +17,24 @@
     "Natural-language semantic search: search by meaning and trace straight back to full source pages",
     "Knowledge graph exploration: visualize links across topics so new team members ramp up quickly"
   ],
+  "agentorg_collaboration": "Acts as the shared memory and handoff hub of an AgentOrg: receiving initial drafts from SuperWagie, cited policy clauses verified via Knowisp and decisions from AgentsBB, while exposing traceable Markdown pages and revision history to downstream people and agents.",
+  "selection_note": "Choose AgentWiki for living, read-write project documentation, human-agent handoffs and revision provenance. Choose Knowisp when you primarily need passage-cited RAG Q&A over static policy or contract archives.",
+  "faqs": [
+    {
+      "question": "How is AgentWiki different from a traditional team wiki?",
+      "answer": "AgentWiki is built for mixed human-agent teams: authorized AI agents and team members read and write the same structured Markdown spaces, traverse topic links via the knowledge graph, and leave auditable change histories."
+    },
+    {
+      "question": "When should a team use AgentWiki vs. Knowisp?",
+      "answer": "Use AgentWiki as the active read-write workspace for ongoing project handoffs and decisions; use Knowisp to query reference manuals, policies and contracts with passage-level citations."
+    },
+    {
+      "question": "Does AgentWiki support team seats and partner referrals?",
+      "answer": "Yes. AgentWiki integrates with UniHub for unified sign-in, enterprise seat management and partner referral attribution."
+    }
+  ],
   "partner_supported": true,
-  "url": "https://AgentWiki.quukk.com/",
+  "url": "https://agentwiki.quukk.com/",
   "brand_pages": {
     "zh": "https://agentwiki.quukk.com/brand/",
     "en": "https://agentwiki.quukk.com/en/brand/"
@@ -43,19 +59,19 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
       "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "note_zh": "quukk 主站第八版天枢产品说明与协作示例。",
+      "note_en": "quukk v8 homepage AgentWiki overview and workflow handoffs."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#agentwiki",
-      "note_zh": "页面中的阅读界面标注为界面示例。",
-      "note_en": "Reading interface on homepage is marked as an interface example."
+      "kind": "public_site_copy",
+      "url": "https://agentwiki.quukk.com/",
+      "note_zh": "天枢 AgentWiki 官方产品网站与公开界面图。",
+      "note_en": "Official AgentWiki product site and workspace screenshot."
     }
   ]
 }

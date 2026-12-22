@@ -17,6 +17,22 @@
     "与归一账本联动结算：支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥",
     "通道治理与用量可观测：集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用"
   ],
+  "agentorg_collaboration": "在智能组织中承担“统一大模型推理与计费网关”：为方案智能体、起草智能体及各业务应用提供单一 OpenAI 兼容入口，集中调度对话、推理、向量化与重排模型，并与归一账本联动完成预扣与精细化 Token 核算。",
+  "selection_note": "当研发团队或智能体需要以单一兼容接口统一接入、路由和计量多厂商大模型（LLM / Embedding / Rerank / 多模态）时选择万流 LLMRouter；若接入的是招投标、企业工商等第三方收费商业数据/工具 API，选择百源 APIRouter。",
+  "faqs": [
+    {
+      "question": "万流 LLMRouter 支持哪些类型的 AI 模型接口？",
+      "answer": "万流提供兼容 OpenAI 标准协议的统一 API 入口，覆盖主流厂商的对话与深度推理模型、文本向量化（Embedding）、语义重排（Rerank）及多模态生成模型。"
+    },
+    {
+      "question": "使用万流相比在每个应用里直连上游模型厂商有什么优势？",
+      "answer": "免去在各业务工具或客户端分散配置上游原始 API Key 的安全风险，统一实现通道健康监测、故障路由切换、调用耗时可观测以及与归一 UniHub 联动的集中额度管控。"
+    },
+    {
+      "question": "万流 LLMRouter 如何计费与鉴权？",
+      "answer": "支持应用级受限密钥鉴权，并与归一账本联动采用预扣与实耗结算机制，每笔请求的模型通道、Token 消耗与耗时均可在后台清晰追溯。"
+    }
+  ],
   "partner_supported": false,
   "url": "https://llmrouter.quukk.com/",
   "brand_pages": {
@@ -43,7 +59,7 @@
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",

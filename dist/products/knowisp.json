@@ -18,6 +18,22 @@
     "原文片段溯源核对：回答同步展示引用的文档段落与出处，方便随时回查原文依据",
     "基于已有资料生成初稿：在检索核实材料后继续延展写作，快速整理培训材料、答复或摘要初稿"
   ],
+  "agentorg_collaboration": "在智能组织中承担“制度档案库与原文溯源核查台”：核对智能体与业务负责人在灵犀中检索试点手册、财报附注或设备维修规程，沿着段落引用核实原文条款，再将查证结论带入虾说讨论或写回天枢归档。",
+  "selection_note": "当业务要求“每一条回答都必须附带原文段落出处、严禁凭空编造”的制度/合同/手册检索问答时选择灵犀 Knowisp；若需围绕进行中的项目多人多 Agent 持续改稿交接，选择天枢 AgentWiki。",
+  "faqs": [
+    {
+      "question": "灵犀 Knowisp 如何降低大模型问答的“幻觉”风险？",
+      "answer": "灵犀围绕企业导入的真实文档建库，每条回答同步附上所引用的原文段落与来源标记，业务负责人与核对智能体可一键对照原文核实适用范围。"
+    },
+    {
+      "question": "除了问答检索，灵犀还支持哪些内容产出？",
+      "answer": "在检索核实文档依据后，灵犀右侧内置内容生成工具，可基于已选定的知识来源延伸整理摘要、培训提纲、报告或答复初稿。"
+    },
+    {
+      "question": "灵犀是否支持统一账号登录与合伙人推广？",
+      "answer": "支持。灵犀已接入归一 UniHub 统一身份与共享钱包体系，支持个人及企业团队使用，并支持在归一合伙人中心生成专属推广链接。"
+    }
+  ],
   "partner_supported": true,
   "url": "https://knowisp.quukk.com/",
   "brand_pages": {
@@ -39,24 +55,30 @@
     }
   ],
   "limits": [
-    "官网中的界面按示例展示，不代表生产模型调用结果。"
+    "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
   ],
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#lingxi",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#knowisp",
+      "note_zh": "quukk 主站第八版灵犀产品介绍。",
+      "note_en": "quukk v8 homepage Knowisp product introduction."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#lingxi",
-      "note_zh": "知识问答和内容生成图像标注为界面示例。",
-      "note_en": "Q&A and content generation image is marked as an interface example."
+      "kind": "public_site_copy",
+      "url": "https://knowisp.quukk.com/",
+      "note_zh": "灵犀 Knowisp 官方网站与公开问答界面。",
+      "note_en": "Official Knowisp website and cited Q&A interface."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://knowisp.quukk.com/brand/",
+      "note_zh": "灵犀 Knowisp 品牌与标志规范页。",
+      "note_en": "Official Knowisp brand & mark specification."
     }
   ]
 }

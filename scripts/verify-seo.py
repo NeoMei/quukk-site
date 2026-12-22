@@ -170,8 +170,8 @@ def main() -> int:
         if not meta_by_name.get("keywords"):
             errors.append(f"{label}: missing meta keywords")
         robots = meta_by_name.get("robots", "")
-        if "index" not in robots or "follow" not in robots or "max-image-preview:large" not in robots:
-            errors.append(f"{label}: meta robots should include 'index, follow, max-image-preview:large' (got {robots!r})")
+        if "index" not in robots or "follow" not in robots or "max-image-preview:large" not in robots or "max-snippet:-1" not in robots:
+            errors.append(f"{label}: meta robots should include 'index, follow, max-image-preview:large, max-snippet:-1' (got {robots!r})")
 
         # Canonical & hreflang
         canonicals = [l.get("href", "") for l in inspector.links if l.get("rel") == "canonical"]
@@ -259,7 +259,9 @@ def main() -> int:
                     types = {n.get("@type") for n in graph if isinstance(n, dict)}
                     if "BreadcrumbList" not in types:
                         errors.append(f"{label}: JSON-LD missing BreadcrumbList")
-                    if rel.as_posix() in ("index.html", "en/index.html", "products/index.html", "en/products/index.html"):
+                    if not any(isinstance(n, dict) and isinstance(n.get("speakable"), dict) for n in graph):
+                        errors.append(f"{label}: JSON-LD missing SpeakableSpecification on page entity")
+                    if rel.as_posix() not in ("brand.html", "en/brand.html"):
                         if "FAQPage" not in types:
                             errors.append(f"{label}: JSON-LD missing FAQPage")
             except json.JSONDecodeError as exc:

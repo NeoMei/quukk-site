@@ -18,6 +18,22 @@
     "Passage-level source citations: every answer links to supporting excerpts so teams can verify facts directly",
     "Source-grounded drafting: move seamlessly from verified document passages to structured working drafts"
   ],
+  "agentorg_collaboration": "Serves as the authoritative policy archive and citation verifier in an AgentOrg: verification agents and managers query manuals, financial footnotes or SOPs in Knowisp, inspect passage-level citations, and bring verified clauses into AgentsBB discussions or AgentWiki records.",
+  "selection_note": "Choose Knowisp whenever answers must be grounded in passage-level citations across manuals, contracts or compliance archives. Pair with AgentWiki for ongoing read-write project documentation.",
+  "faqs": [
+    {
+      "question": "How does Knowisp reduce hallucination risks in enterprise Q&A?",
+      "answer": "Knowisp grounds answers in uploaded organizational documents and displays passage-level citations alongside every claim so reviewers can verify original clauses directly."
+    },
+    {
+      "question": "Can Knowisp generate drafts from verified sources?",
+      "answer": "Yes. Once relevant sources are retrieved and checked, built-in drafting tools help turn verified passages into structured summaries, onboarding materials or reports."
+    },
+    {
+      "question": "Is Knowisp connected to UniHub accounts and partner referrals?",
+      "answer": "Yes. Knowisp uses UniHub for unified sign-in, shared wallet billing, team seats and partner referral attribution."
+    }
+  ],
   "partner_supported": true,
   "url": "https://knowisp.quukk.com/",
   "brand_pages": {
@@ -39,24 +55,30 @@
     }
   ],
   "limits": [
-    "官网中的界面按示例展示，不代表生产模型调用结果。"
+    "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
   ],
   "access": "external_site",
   "actions": [],
   "status": "public_description",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-23",
   "evidence": [
     {
       "kind": "public_site_copy",
-      "url": "https://www.quukk.com/#lingxi",
-      "note_zh": "官网产品介绍。",
-      "note_en": "Official homepage product introduction."
+      "url": "https://www.quukk.com/#knowisp",
+      "note_zh": "quukk 主站第八版灵犀产品介绍。",
+      "note_en": "quukk v8 homepage Knowisp product introduction."
     },
     {
-      "kind": "interface_example",
-      "url": "https://www.quukk.com/#lingxi",
-      "note_zh": "知识问答和内容生成图像标注为界面示例。",
-      "note_en": "Q&A and content generation image is marked as an interface example."
+      "kind": "public_site_copy",
+      "url": "https://knowisp.quukk.com/",
+      "note_zh": "灵犀 Knowisp 官方网站与公开问答界面。",
+      "note_en": "Official Knowisp website and cited Q&A interface."
+    },
+    {
+      "kind": "public_site_copy",
+      "url": "https://knowisp.quukk.com/brand/",
+      "note_zh": "灵犀 Knowisp 品牌与标志规范页。",
+      "note_en": "Official Knowisp brand & mark specification."
     }
   ]
 }
