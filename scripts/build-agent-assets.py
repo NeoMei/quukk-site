@@ -36,6 +36,48 @@ PREVIEW_DIMENSIONS: dict[str, tuple[int, int, str]] = {
 
 ROBOTS_CONTENT = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
 
+GA_MEASUREMENT_ID = "G-5QZ8FTGRSQ"
+GA_START_MARKER = "<!-- Google Analytics 4 -->"
+GA_END_MARKER = "<!-- End Google Analytics 4 -->"
+GA_SNIPPET = f'''{GA_START_MARKER}
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA_MEASUREMENT_ID}');
+</script>
+{GA_END_MARKER}'''
+
+
+def inject_ga_snippet(content: str) -> str:
+    """Idempotently insert the single site-wide GA4 gtag snippet right after <head>."""
+    pattern = re.compile(
+        rf"(?:\r?\n)?[ \t]*{re.escape(GA_START_MARKER)}.*?{re.escape(GA_END_MARKER)}[ \t]*(?:\r?\n)?",
+        re.S,
+    )
+    content, removed = pattern.subn("", content)
+    if removed > 1:
+        raise ValueError("page contains duplicate GA4 snippets")
+    if not removed and content.count(GA_MEASUREMENT_ID):
+        raise ValueError("page contains an untagged GA measurement snippet; refusing to duplicate it")
+    match = re.search(
+        r"<head>(?:\s*<meta\b[^>]*\bcharset\s*=\s*['\"]?[^'\"\s>]+['\"]?[^>]*>)?",
+        content,
+        flags=re.I,
+    )
+    if not match:
+        raise ValueError("HTML document is missing <head>")
+    rest = content[match.end():]
+    prefix = content[:match.end()]
+    if rest.startswith("\r\n"):
+        rest = rest[2:]
+        return prefix + "\r\n" + GA_SNIPPET + "\r\n" + rest
+    if rest.startswith("\n"):
+        rest = rest[1:]
+        return prefix + "\n" + GA_SNIPPET + "\n" + rest
+    return prefix + "\n" + GA_SNIPPET + "\n" + rest
+
 
 def load_source() -> dict[str, Any]:
     data = json.loads(SOURCE.read_text(encoding="utf-8"))
@@ -2121,6 +2163,8 @@ def update_homepage_jsonld(data: dict[str, Any]) -> None:
 
 def write(path: Path, content: str) -> None:
     cleaned = "\n".join(line.rstrip() for line in content.rstrip().splitlines()) + "\n"
+    if path.suffix == ".html":
+        cleaned = inject_ga_snippet(cleaned)
     path.write_text(cleaned, encoding="utf-8")
 
 
@@ -2132,6 +2176,11 @@ def main() -> None:
     write_product_derivatives(data)
     write_sitemap(data)
     update_homepage_jsonld(data)
+    for html_path in sorted(DIST.rglob("*.html")):
+        html_path.write_text(
+            inject_ga_snippet(html_path.read_text(encoding="utf-8")),
+            encoding="utf-8",
+        )
 
 
 if __name__ == "__main__":

@@ -84,3 +84,12 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
 - 公网中文首页、英文首页和 app.js 返回 200，且与本地发布文件 SHA-256 一致；旧链接已移除。
 - 中英文 HTML 各包含两处新链接，app.js 的场景动态推荐包含一处新链接。新域名首页 TLS 校验通过并返回 200。
 - Nginx 配置未修改，也没有重载服务。回退时将 current 原子指回 20261108-seo-143838，并清除浏览器缓存后复核。
+
+## Google Analytics 4 接入（2026-12-25）
+
+- GA4 账号 `itsmarter`（账号 ID `7477941`）下新建独立媒体资源 `quukk.com`（媒体资源 ID `571586238`），未复用原有的空测试资源 `gemini-test-3edf6`。
+- 网站数据流：`https://www.quukk.com`，数据流 ID `16624662168`，衡量 ID `G-5QZ8FTGRSQ`，已开启增强型衡量（网页浏览、滚动、出站点击等）。
+- 实现方式：30 个 `dist/**/*.html` 页面均在 `<meta charset="utf-8">` 之后、`<title>` 之前内联同一份标准 `gtag.js` 代码，不依赖 GTM。`scripts/build-agent-assets.py` 幂等注入，`scripts/verify-seo.py` 校验每页恰好一份且位于前 1024 字节编码声明之后。
+- 当前发布目录：`/var/www/quukk-company/releases/20261225-ga4-a6e628f`，共 161 个文件，`current` 已通过临时软链接加 `mv -Tf` 原子切换，Nginx 配置未改动。
+- 原发布目录：`/var/www/quukk-company/releases/20261223-hero-motion-27afc1c`（回滚时执行 `ln -s /var/www/quukk-company/releases/20261223-hero-motion-27afc1c /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
+- 验收结果：公网 30 个 HTML 地址全部返回 200 且与本地 `dist/` 逐字节一致；真实 Chrome 抓包确认 `gtag/js` 返回 200、`page_view` 与 `scroll` 事件 POST 到 `google-analytics.com/g/collect` 返回 204，GA「实时概览」已出现中英文页面浏览数据。

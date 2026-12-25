@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 ORIGIN = "https://www.quukk.com"
+GA_MEASUREMENT_ID = "G-5QZ8FTGRSQ"
 
 
 class PageInspector(HTMLParser):
@@ -31,6 +32,8 @@ class PageInspector(HTMLParser):
         self.images: list[dict[str, str]] = []
         self.h1_count = 0
         self.main_count = 0
+        self.gtag_srcs: list[str] = []
+        self.gtag_configs: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attr_map = {k.lower(): (v if v is not None else "") for k, v in attrs}
@@ -54,6 +57,8 @@ class PageInspector(HTMLParser):
         elif t == "script" and attr_map.get("type", "").lower() == "application/ld+json":
             self.in_jsonld = True
             self.jsonld_buf = []
+        elif t == "script" and attr_map.get("src", "").startswith("https://www.googletagmanager.com/"):
+            self.gtag_srcs.append(attr_map["src"])
 
     def handle_endtag(self, tag: str) -> None:
         t = tag.lower()
@@ -136,6 +141,13 @@ def main() -> int:
 
         inspector = PageInspector()
         inspector.feed(path.read_text(encoding="utf-8"))
+
+        raw_html = path.read_text(encoding="utf-8")
+        expected_ga_src = f"https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"
+        if inspector.gtag_srcs != [expected_ga_src]:
+            errors.append(f"{label}: expected single GA4 gtag.js script {expected_ga_src!r}, got {inspector.gtag_srcs}")
+        if raw_html.count(f"gtag('config', '{GA_MEASUREMENT_ID}');") != 1:
+            errors.append(f"{label}: expected exactly one gtag('config', '{GA_MEASUREMENT_ID}') call")
 
         expected_lang = "en" if is_en else "zh-CN"
         if inspector.html_lang != expected_lang:

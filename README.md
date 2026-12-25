@@ -82,7 +82,8 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 - 手机菜单展开、点击跳转后收起、Escape 关闭。
 - 1440、768、390 像素完整页面截图检查；IAB 实测交互与 390 像素无横向溢出。
 - 璇玑工作流的桌面、手机浏览器验收见 `design/warm/xuanji-review.md`。
-- 无后端表单、无跟踪代码、无第三方脚本运行时依赖。
+- 无后端表单。除 Google Analytics 4（衡量 ID `G-5QZ8FTGRSQ`，媒体资源 `quukk.com`）外无其他第三方跟踪脚本。
+- 全部 `dist/**/*.html` 页面在 `<head>` 后统一加载 `gtag.js`；`scripts/build-agent-assets.py` 会幂等注入该代码，`scripts/verify-seo.py` 会校验每个页面恰好包含一份。
 
 当前首屏与截图展示验收见 `design/product-refresh/REVIEW.md`；此前暖色设计见 `design/warm/REVIEW.md`，Logo 说明见 `design/brand/README.md`。`dist/brand.html` 提供标志预览及 SVG 下载。
 
