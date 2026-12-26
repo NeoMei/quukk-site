@@ -37,6 +37,8 @@
   ],
   "partner_supported": true,
   "url": "https://tender.quukk.com/",
+  "url_zh": "https://tender.quukk.com/",
+  "url_en": "https://tender.quukk.com/en/",
   "brand_pages": {
     "zh": "https://tender.quukk.com/brand/",
     "en": "https://tender.quukk.com/en/brand/"

@@ -34,7 +34,9 @@
     }
   ],
   "partner_supported": false,
-  "url": "https://www.xuangene.com/",
+  "url": "https://www.xuangene.com/product/en",
+  "url_zh": "https://www.xuangene.com/",
+  "url_en": "https://www.xuangene.com/product/en",
   "brand_pages": {
     "zh": "https://www.xuangene.com/brand/",
     "en": "https://www.xuangene.com/en/brand/"

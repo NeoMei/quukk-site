@@ -35,6 +35,8 @@
   ],
   "partner_supported": true,
   "url": "https://unihub.quukk.com/",
+  "url_zh": "https://unihub.quukk.com/",
+  "url_en": "https://unihub.quukk.com/en/",
   "brand_pages": {
     "zh": "https://unihub.quukk.com/brand",
     "en": "https://unihub.quukk.com/en/brand/"

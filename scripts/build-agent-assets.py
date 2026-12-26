@@ -118,6 +118,16 @@ def detail_url(product: dict[str, Any], language: str) -> str:
     return f"{catalog_url(language)}{product['id']}.html"
 
 
+def localized_product_url(product: dict[str, Any], is_english: bool) -> str:
+    if not is_english:
+        return product["url"]
+    if product.get("url_en"):
+        return product["url_en"]
+    if product["id"] == "xuanji":
+        return "https://www.xuangene.com/product/en"
+    return product["url"].rstrip("/") + "/en/"
+
+
 def app_category_schema(category: str) -> str:
     if category == "application":
         return "AI application"
@@ -237,7 +247,7 @@ def software_entity(product: dict[str, Any], language: str, website_id: str = "h
         "alternateName": product.get("aliases", []),
         "description": product["tagline_en"] if is_english else product["tagline_zh"],
         "url": page,
-        "sameAs": product["url"],
+        "sameAs": localized_product_url(product, is_english),
         "applicationCategory": app_category_schema(product["category"]),
         "operatingSystem": product["operating_system"],
         "inLanguage": ["zh-CN", "en"],
@@ -272,6 +282,7 @@ def manifest(data: dict[str, Any]) -> dict[str, Any]:
                 "name": {"zh-CN": product["name_zh"], "en": product["name_en"]},
                 "aliases": product.get("aliases", []),
                 "url": product["url"],
+                "url_en": localized_product_url(product, True),
                 "display_domain": product["display_domain"],
                 **({"brand_pages": product["brand_pages"]} if product.get("brand_pages") else {}),
                 "operating_system": product["operating_system"],
@@ -496,7 +507,8 @@ def full_llms(data: dict[str, Any]) -> str:
                     f"### {product['name_zh']} ({product['name_en']})",
                     "",
                     f"- ID: `{product['id']}`",
-                    f"- Official URL: {product['url']}",
+                    f"- Official URL (zh-CN): {product['url']}",
+                    f"- Official URL (en): {localized_product_url(product, True)}",
                     f"- Aliases: {', '.join(product.get('aliases', []))}",
                     f"- Platform / OS: {product['operating_system']}",
                     f"- UniHub Partner Referral Supported: {'yes (https://unihub.quukk.com/partner)' if product['partner_supported'] else 'no (direct access)'}",
@@ -568,7 +580,9 @@ def product_json(product: dict[str, Any], language: str) -> dict[str, Any]:
         "selection_note": product.get("selection_note_en" if is_english else "selection_note_zh", ""),
         "faqs": [{"question": q, "answer": a} for q, a in faqs_raw],
         "partner_supported": bool(product["partner_supported"]),
-        "url": product["url"],
+        "url": localized_product_url(product, is_english),
+        "url_zh": product["url"],
+        "url_en": localized_product_url(product, True),
         **({"brand_pages": product["brand_pages"]} if product.get("brand_pages") else {}),
         "detail_page": detail_url(product, language),
         "catalog_page": catalog_url(language),
@@ -1120,7 +1134,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
     <p class="lede">{escape(tagline)}</p>
     <p class="sub-desc">{escape(description)}</p>
     <div class="cta-row">
-      <a class="cta-primary" href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(labels['open_cta'])} ↗</a>
+      <a class="cta-primary" href="{escape(localized_product_url(product, is_english))}" target="_blank" rel="noopener noreferrer">{escape(labels['open_cta'])} ↗</a>
       {partner_cta_btn}
       {brand_cta_btn}
     </div>
@@ -1132,7 +1146,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
         <div><dt>{escape(labels['cat_label'])}</dt><dd>{escape(category_label(product['category'], is_english))}</dd></div>
         <div><dt>{escape(labels['role_label'])}</dt><dd>{escape(product['role_en'] if is_english else product['role_zh'])}</dd></div>
         <div><dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd></div>
-        <div><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['display_domain'])} ↗</a></dd></div>
+        <div><dt>{escape(labels['official'])}</dt><dd><a href="{escape(localized_product_url(product, is_english))}" target="_blank" rel="noopener noreferrer">{escape(product['display_domain'])} ↗</a></dd></div>
         <div><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd></div>
         <div><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd></div>
       </dl>
@@ -1141,7 +1155,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
     <section aria-labelledby="highlights-title"><h2 id="highlights-title">{escape(labels['highlights'])}</h2><ul>{highlights}</ul></section>
     <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">{escape(labels['capabilities'])}</h2><ul>{capabilities}</ul></section>
 {faq_section}    <section aria-labelledby="limits-title"><h2 id="limits-title">{escape(labels['limits'])}</h2><ul>{limits}</ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['url'])}</a></dd>{brand_meta_row}<dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status_key'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">{escape(labels['status'])}</h2><dl class="meta"><dt>{escape(labels['official'])}</dt><dd><a href="{escape(localized_product_url(product, is_english))}" target="_blank" rel="noopener noreferrer">{escape(localized_product_url(product, is_english))}</a></dd>{brand_meta_row}<dt>{escape(labels['os'])}</dt><dd>{escape(product['operating_system'])}</dd><dt>{escape(labels['partner'])}</dt><dd>{partner_dd}</dd><dt>{escape(labels['access'])}</dt><dd>{escape(product.get('access', 'external_site'))}</dd><dt>{escape(labels['status_key'])}</dt><dd>{escape(product['status'])}</dd><dt>{escape(labels['verified'])}</dt><dd>{escape(product['last_verified'])}</dd><dt>{escape(labels['actions'])}</dt><dd>{escape(labels['none'])}</dd></dl></section>
     <section aria-labelledby="evidence-title"><h2 id="evidence-title">{escape(labels['evidence'])}</h2><ul>{evidence}</ul><p>{escape(labels['note'])}</p></section>
     <section aria-labelledby="related-title"><h2 id="related-title">{escape(labels['related'])}</h2><ul>{related_html}</ul></section>
   </main>
@@ -1283,11 +1297,11 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
           </div>
           <div class="catalog-card-foot">
             <div class="catalog-domain-bar">
-              <a class="catalog-domain-link" href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(product['display_domain'])}</a>
-              <button type="button" class="catalog-copy-btn" data-copy-url="{escape(product['url'])}" data-label-default="{escape(copy_label)}" data-label-copied="{escape(copied_label)}" hidden>{escape(copy_label)}</button>
+              <a class="catalog-domain-link" href="{escape(localized_product_url(product, is_english))}" target="_blank" rel="noopener noreferrer">{escape(product['display_domain'])}</a>
+              <button type="button" class="catalog-copy-btn" data-copy-url="{escape(localized_product_url(product, is_english))}" data-label-default="{escape(copy_label)}" data-label-copied="{escape(copied_label)}" hidden>{escape(copy_label)}</button>
             </div>
             <div class="catalog-actions">
-              <a class="catalog-btn catalog-btn-primary" href="{escape(product['url'])}" target="_blank" rel="noopener noreferrer">{escape(open_label)}<span class="glyph" aria-hidden="true">↗</span></a>
+              <a class="catalog-btn catalog-btn-primary" href="{escape(localized_product_url(product, is_english))}" target="_blank" rel="noopener noreferrer">{escape(open_label)}<span class="glyph" aria-hidden="true">↗</span></a>
               {partner_button}
               <div class="catalog-quiet-links">
                 {preview_button}

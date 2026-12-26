@@ -85,7 +85,8 @@
 ### 犇马 SuperWagie (SuperWagie)
 
 - ID: `superwagie`
-- Official URL: https://www.superwagie.com/
+- Official URL (zh-CN): https://www.superwagie.com/
+- Official URL (en): https://www.superwagie.com/en/
 - Aliases: 犇马, SuperWagie
 - Platform / OS: macOS, Windows, Linux
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -140,7 +141,8 @@
 ### 天枢 AgentWiki (AgentWiki)
 
 - ID: `agentwiki`
-- Official URL: https://agentwiki.quukk.com/
+- Official URL (zh-CN): https://agentwiki.quukk.com/
+- Official URL (en): https://agentwiki.quukk.com/en/
 - Aliases: 天枢, AgentWiki
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -194,7 +196,8 @@
 ### 璇玑 XuanGene (XuanGene)
 
 - ID: `xuanji`
-- Official URL: https://www.xuangene.com/
+- Official URL (zh-CN): https://www.xuangene.com/
+- Official URL (en): https://www.xuangene.com/product/en
 - Aliases: 璇玑, XuanGene
 - Platform / OS: Web
 - UniHub Partner Referral Supported: no (direct access)
@@ -249,7 +252,8 @@
 ### 灵犀 Knowisp (Knowisp)
 
 - ID: `knowisp`
-- Official URL: https://knowisp.quukk.com/
+- Official URL (zh-CN): https://knowisp.quukk.com/
+- Official URL (en): https://knowisp.quukk.com/en/
 - Aliases: 灵犀, Knowisp, LingXi
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -304,7 +308,8 @@
 ### 虾说 AgentsBB (AgentsBB)
 
 - ID: `agentbb`
-- Official URL: https://agentsbb.quukk.com/
+- Official URL (zh-CN): https://agentsbb.quukk.com/
+- Official URL (en): https://agentsbb.quukk.com/en/
 - Aliases: 虾说, AgentsBB, AgentBB, ClawMessenger
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -361,7 +366,8 @@
 ### 估界 Tender Radar (Tender Radar)
 
 - ID: `tender-radar`
-- Official URL: https://tender.quukk.com/
+- Official URL (zh-CN): https://tender.quukk.com/
+- Official URL (en): https://tender.quukk.com/en/
 - Aliases: 估界, 估界·招投标商机助手, 估界·招投标商机雷达, Tender Radar
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -416,7 +422,8 @@
 ### 标讯雷达 BiddingInfo (BiddingInfo)
 
 - ID: `biddinginfo`
-- Official URL: https://biddinginfo.quukk.com/
+- Official URL (zh-CN): https://biddinginfo.quukk.com/
+- Official URL (en): https://biddinginfo.quukk.com/en/
 - Aliases: 标讯雷达, 标讯雷达·招投标情报台, 通用招投标信息查询, BiddingInfo
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -471,7 +478,8 @@
 ### 扒带猫 SongReborn (SongReborn)
 
 - ID: `badaimao`
-- Official URL: https://badaimao.quukk.com/
+- Official URL (zh-CN): https://badaimao.quukk.com/
+- Official URL (en): https://badaimao.quukk.com/en/
 - Aliases: 扒带猫, SongReborn, SongReborn by Emberwood, Suno 扒带与伴奏还原
 - Platform / OS: Web
 - UniHub Partner Referral Supported: no (direct access)
@@ -527,7 +535,8 @@
 ### 归一 UniHub (UniHub)
 
 - ID: `unihub`
-- Official URL: https://unihub.quukk.com/
+- Official URL (zh-CN): https://unihub.quukk.com/
+- Official URL (en): https://unihub.quukk.com/en/
 - Aliases: 归一, UniHub
 - Platform / OS: Web
 - UniHub Partner Referral Supported: yes (https://unihub.quukk.com/partner)
@@ -581,7 +590,8 @@
 ### 万流 LLMRouter (LLMRouter)
 
 - ID: `llmrouter`
-- Official URL: https://llmrouter.quukk.com/
+- Official URL (zh-CN): https://llmrouter.quukk.com/
+- Official URL (en): https://llmrouter.quukk.com/en/
 - Aliases: 万流, LLMRouter
 - Platform / OS: Web
 - UniHub Partner Referral Supported: no (direct access)
@@ -634,7 +644,8 @@
 ### 百源 APIRouter (APIRouter)
 
 - ID: `apirouter`
-- Official URL: https://apirouter.quukk.com/
+- Official URL (zh-CN): https://apirouter.quukk.com/
+- Official URL (en): https://apirouter.quukk.com/en/
 - Aliases: 百源, APIRouter, 百源 APIRouter, APIRouter 数据接口网关
 - Platform / OS: Web
 - UniHub Partner Referral Supported: no (direct access)
