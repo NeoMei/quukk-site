@@ -36,7 +36,9 @@
     }
   ],
   "partner_supported": false,
-  "url": "https://badaimao.quukk.com/",
+  "url": "https://badaimao.quukk.com/en/",
+  "url_zh": "https://badaimao.quukk.com/",
+  "url_en": "https://badaimao.quukk.com/en/",
   "detail_page": "https://www.quukk.com/en/products/badaimao.html",
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [

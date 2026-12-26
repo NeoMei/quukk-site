@@ -34,7 +34,9 @@
     }
   ],
   "partner_supported": false,
-  "url": "https://llmrouter.quukk.com/",
+  "url": "https://llmrouter.quukk.com/en/",
+  "url_zh": "https://llmrouter.quukk.com/",
+  "url_en": "https://llmrouter.quukk.com/en/",
   "brand_pages": {
     "zh": "https://llmrouter.quukk.com/brand/",
     "en": "https://llmrouter.quukk.com/en/brand/"

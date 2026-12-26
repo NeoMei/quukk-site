@@ -37,6 +37,8 @@
   ],
   "partner_supported": false,
   "url": "https://apirouter.quukk.com/",
+  "url_zh": "https://apirouter.quukk.com/",
+  "url_en": "https://apirouter.quukk.com/en/",
   "brand_pages": {
     "zh": "https://apirouter.quukk.com/brand/",
     "en": "https://apirouter.quukk.com/en/brand/"

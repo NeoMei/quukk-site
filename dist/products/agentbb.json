@@ -37,6 +37,8 @@
   ],
   "partner_supported": true,
   "url": "https://agentsbb.quukk.com/",
+  "url_zh": "https://agentsbb.quukk.com/",
+  "url_en": "https://agentsbb.quukk.com/en/",
   "brand_pages": {
     "zh": "https://agentsbb.quukk.com/brand/",
     "en": "https://agentsbb.quukk.com/en/brand/"

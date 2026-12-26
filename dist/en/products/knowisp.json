@@ -35,7 +35,9 @@
     }
   ],
   "partner_supported": true,
-  "url": "https://knowisp.quukk.com/",
+  "url": "https://knowisp.quukk.com/en/",
+  "url_zh": "https://knowisp.quukk.com/",
+  "url_en": "https://knowisp.quukk.com/en/",
   "brand_pages": {
     "zh": "https://knowisp.quukk.com/brand/",
     "en": "https://knowisp.quukk.com/en/brand/"

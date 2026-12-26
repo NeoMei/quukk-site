@@ -184,6 +184,7 @@
         "SuperWagie"
       ],
       "url": "https://www.superwagie.com/",
+      "url_en": "https://www.superwagie.com/en/",
       "display_domain": "www.superwagie.com",
       "brand_pages": {
         "zh": "https://www.superwagie.com/brand/",
@@ -321,6 +322,7 @@
         "AgentWiki"
       ],
       "url": "https://agentwiki.quukk.com/",
+      "url_en": "https://agentwiki.quukk.com/en/",
       "display_domain": "agentwiki.quukk.com",
       "brand_pages": {
         "zh": "https://agentwiki.quukk.com/brand/",
@@ -452,6 +454,7 @@
         "XuanGene"
       ],
       "url": "https://www.xuangene.com/",
+      "url_en": "https://www.xuangene.com/product/en",
       "display_domain": "www.xuangene.com",
       "brand_pages": {
         "zh": "https://www.xuangene.com/brand/",
@@ -590,6 +593,7 @@
         "LingXi"
       ],
       "url": "https://knowisp.quukk.com/",
+      "url_en": "https://knowisp.quukk.com/en/",
       "display_domain": "knowisp.quukk.com",
       "brand_pages": {
         "zh": "https://knowisp.quukk.com/brand/",
@@ -729,6 +733,7 @@
         "ClawMessenger"
       ],
       "url": "https://agentsbb.quukk.com/",
+      "url_en": "https://agentsbb.quukk.com/en/",
       "display_domain": "agentsbb.quukk.com",
       "brand_pages": {
         "zh": "https://agentsbb.quukk.com/brand/",
@@ -868,6 +873,7 @@
         "Tender Radar"
       ],
       "url": "https://tender.quukk.com/",
+      "url_en": "https://tender.quukk.com/en/",
       "display_domain": "tender.quukk.com",
       "brand_pages": {
         "zh": "https://tender.quukk.com/brand/",
@@ -1007,6 +1013,7 @@
         "BiddingInfo"
       ],
       "url": "https://biddinginfo.quukk.com/",
+      "url_en": "https://biddinginfo.quukk.com/en/",
       "display_domain": "biddinginfo.quukk.com",
       "brand_pages": {
         "zh": "https://biddinginfo.quukk.com/brand/",
@@ -1146,6 +1153,7 @@
         "Suno 扒带与伴奏还原"
       ],
       "url": "https://badaimao.quukk.com/",
+      "url_en": "https://badaimao.quukk.com/en/",
       "display_domain": "badaimao.quukk.com",
       "operating_system": "Web",
       "partner_supported": false,
@@ -1279,6 +1287,7 @@
         "UniHub"
       ],
       "url": "https://unihub.quukk.com/",
+      "url_en": "https://unihub.quukk.com/en/",
       "display_domain": "unihub.quukk.com",
       "brand_pages": {
         "zh": "https://unihub.quukk.com/brand",
@@ -1410,6 +1419,7 @@
         "LLMRouter"
       ],
       "url": "https://llmrouter.quukk.com/",
+      "url_en": "https://llmrouter.quukk.com/en/",
       "display_domain": "llmrouter.quukk.com",
       "brand_pages": {
         "zh": "https://llmrouter.quukk.com/brand/",
@@ -1537,6 +1547,7 @@
         "APIRouter 数据接口网关"
       ],
       "url": "https://apirouter.quukk.com/",
+      "url_en": "https://apirouter.quukk.com/en/",
       "display_domain": "apirouter.quukk.com",
       "brand_pages": {
         "zh": "https://apirouter.quukk.com/brand/",
