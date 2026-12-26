@@ -93,3 +93,13 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
 - 当前发布目录：`/var/www/quukk-company/releases/20261225-ga4-a6e628f`，共 161 个文件，`current` 已通过临时软链接加 `mv -Tf` 原子切换，Nginx 配置未改动。
 - 原发布目录：`/var/www/quukk-company/releases/20261223-hero-motion-27afc1c`（回滚时执行 `ln -s /var/www/quukk-company/releases/20261223-hero-motion-27afc1c /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
 - 验收结果：公网 30 个 HTML 地址全部返回 200 且与本地 `dist/` 逐字节一致；真实 Chrome 抓包确认 `gtag/js` 返回 200、`page_view` 与 `scroll` 事件 POST 到 `google-analytics.com/g/collect` 返回 204，GA「实时概览」已出现中英文页面浏览数据。
+
+## 英文首页同步 AgentOrg v8 及全站森林绿视觉统一（2026-12-26）
+
+- PR：`NeoMei/quukk-site#17`，合并基线 `3a42f96`。
+- 变更内容：
+  - `dist/en/index.html` 完整升级至 AgentOrg v8 竹林溪水版（共用 `agentorg.css` + `agentorg.js`、WebGL 实时风吹竹影与河面波纹、三组人机协作总图、门店试点五步交互对话、四大行业场景流向图、五款应用展台、三款基础平台及 `#other` 其他商用产品视图）。
+  - `dist/agentorg.js` 双语化（对话展开、移动菜单、截图放大、返回链接、`#other` 标题及中英文同锚点一对一互跳，保留旧英文锚点兼容跳转）；`dist/agentorg.css` 增加英文排版字距、741–1080px 产品导航双行自适应与移动端平行分叉纵向流向图适配。
+  - 新增松绿主色品牌标志 `quukk-logo-ai-pine.svg`、`quukk-symbol-ai-pine.svg` 并同步更新 `favicon.svg`；将 `/products/`、`/en/products/`、全部 22 个中英文单品详情页、`/glossary.html`、`/en/glossary.html`、`/brand.html`、`/en/brand.html` 统一升级为 AgentOrg v8 森林绿视觉体系。
+- 当前发布目录：`/var/www/quukk-company/releases/20261226-en-v8-green-3a42f96`，共 163 个文件，通过临时软链接加 `mv -Tf` 原子切换 `current`，Nginx 配置未改动。
+- 原发布目录：`/var/www/quukk-company/releases/20261225-ga4-a6e628f`（回滚命令：`ln -s /var/www/quukk-company/releases/20261225-ga4-a6e628f /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
