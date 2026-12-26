@@ -12,19 +12,19 @@
 </script>
 <!-- End Google Analytics 4 -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF7F2">
+  <meta name="theme-color" content="#fbfaf6">
   <title>What is an AgentOrg &amp; Agentor? | Architecture Mapping &amp; Glossary · quukk</title>
   <link rel="canonical" href="https://www.quukk.com/en/glossary.html">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/glossary.html">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/glossary.html">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/glossary.html">
-  <script src="/language.js?v=20261212-seo"></script>
+  <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <link rel="stylesheet" href="/styles.css?v=20261103-footer">
-  <link rel="stylesheet" href="/language.css">
+  <link rel="stylesheet" href="/styles.css?v=20261226-v8">
+  <link rel="stylesheet" href="/language.css?v=20261226-v8">
   <meta name="description" content="quukk defines two foundational concepts: an Agentor is a person who leads a team of AI agents while retaining final judgment; an AgentOrg is an organization staffed jointly by Agentors and agents—mapped across all 11 quukk applications and infrastructure platforms.">
   <meta name="keywords" content="AgentOrg,Agentor,glossary,intelligent organization,multi-agent architecture,SuperWagie,AgentWiki,Knowisp,AgentsBB,XuanGene,UniHub,LLMRouter,APIRouter,quukk">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -46,33 +46,38 @@
   <meta name="twitter:image" content="https://www.quukk.com/assets/agentorg/quukk-og-en-1200x630.jpg">
   <meta name="twitter:image:alt" content="quukk AgentOrg — Put AI to work across teams of AI agents">
   <style>
-    body { background: #faf7f2; color: #302a25; }
-    .wrap { width: min(880px, calc(100% - 44px)); margin-inline: auto; padding: 36px 0 96px; }
-    .top-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 20px; margin-bottom: 36px; border-bottom: 1px solid #ded3c7; font-size: 14.5px; }
-    .top-links { display: flex; flex-wrap: wrap; gap: 20px; }
-    .top-links a:hover { color: #aa603f; }
-    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.28; letter-spacing: -.03em; }
-    .lede { margin-top: 16px; color: #5a4f47; font-size: 17px; line-height: 1.82; }
-    .term { margin-top: 28px; padding: 26px 28px; background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; }
-    .term h2 { font-size: 22px; font-weight: 600; }
-    .term h2 span { margin-left: 8px; padding: 2px 10px; background: #f1e3d3; border-radius: 999px; color: #8b482e; font-size: 12.5px; font-weight: 500; }
-    .term p { margin-top: 12px; color: #544940; font-size: 16px; line-height: 1.88; }
-    .arch-section { margin-top: 44px; }
-    .arch-section h2 { font-size: 23px; font-weight: 600; margin-bottom: 10px; }
-    .arch-section > p { color: #5f544b; font-size: 15.5px; line-height: 1.78; margin-bottom: 18px; }
-    .table-wrap { overflow-x: auto; border: 1px solid #ded3c7; border-radius: 10px; background: #fffdfa; }
+    body { background: #fbfaf6; color: #123129; }
+    .wrap { width: min(920px, calc(100% - 44px)); margin-inline: auto; padding: 34px 0 96px; }
+    .top-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; padding-bottom: 22px; margin-bottom: 40px; border-bottom: 1px solid #dce2dc; font-size: 14.5px; }
+    .brand-link { display: inline-flex; align-items: center; flex-shrink: 0; }
+    .top-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 22px; color: #445950; font-weight: 500; }
+    .top-links a:hover { color: #193c32; text-decoration: underline; text-underline-offset: 5px; }
+    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.24; letter-spacing: -.034em; font-weight: 650; }
+    .lede { margin-top: 16px; color: #4c6057; font-size: 17px; line-height: 1.8; }
+    .term { margin-top: 26px; padding: 26px 28px; background: #ffffff; border: 1px solid #dce2dc; border-radius: 12px; box-shadow: 0 12px 28px -24px rgba(18, 49, 41, 0.22); }
+    .term h2 { font-size: 22px; font-weight: 630; color: #123129; }
+    .term h2 span { margin-left: 8px; padding: 3px 11px; background: #e6efe9; border: 1px solid #c3d5ca; border-radius: 999px; color: #193c32; font-size: 12.5px; font-weight: 600; }
+    .term p { margin-top: 12px; color: #485c53; font-size: 16px; line-height: 1.85; }
+    .arch-section { margin-top: 46px; }
+    .arch-section h2 { font-size: 23px; font-weight: 630; margin-bottom: 10px; letter-spacing: -.02em; }
+    .arch-section > p { color: #52625b; font-size: 15.5px; line-height: 1.78; margin-bottom: 18px; }
+    .table-wrap { overflow-x: auto; border: 1px solid #d5e0d7; border-radius: 12px; background: #ffffff; }
     table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.65; }
-    th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #ebe2d8; vertical-align: top; }
-    thead th { background: #f4ece2; font-weight: 600; color: #302a25; white-space: nowrap; }
+    th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid #e6ece6; vertical-align: top; color: #465a51; }
+    tbody th { color: #123129; font-weight: 600; white-space: nowrap; }
+    thead th { background: #eef3ec; font-weight: 600; color: #123129; white-space: nowrap; border-bottom: 1px solid #d2ddd4; }
+    tbody tr:hover { background: #f7faf6; }
     tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
-    table a { color: #8b482e; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-    .faq-block { margin-top: 44px; }
-    .faq-block h2 { font-size: 23px; font-weight: 600; margin-bottom: 16px; }
-    .faq-item { background: #fffdfa; border: 1px solid #ded3c7; border-radius: 10px; padding: 20px 24px; margin-bottom: 14px; }
-    .faq-item h3 { font-size: 17px; font-weight: 600; margin: 0 0 8px; color: #2b241f; }
-    .faq-item p { margin: 0; color: #5a4f47; font-size: 15.5px; line-height: 1.8; }
-    .links-foot { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; }
-    .back { display: inline-block; padding-bottom: 6px; border-bottom: 1px solid #c7a58d; color: #8b482e; font-size: 15px; }
+    table a { color: #193c32; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    table a:hover { color: #2c5545; }
+    .faq-block { margin-top: 46px; }
+    .faq-block h2 { font-size: 23px; font-weight: 630; margin-bottom: 16px; letter-spacing: -.02em; }
+    .faq-item { background: #ffffff; border: 1px solid #dce2dc; border-radius: 12px; padding: 20px 24px; margin-bottom: 14px; }
+    .faq-item h3 { font-size: 17px; font-weight: 610; margin: 0 0 8px; color: #123129; }
+    .faq-item p { margin: 0; color: #52625b; font-size: 15.5px; line-height: 1.78; }
+    .links-foot { display: flex; flex-wrap: wrap; gap: 16px 26px; margin-top: 42px; padding-top: 24px; border-top: 1px solid #dce2dc; }
+    .back { display: inline-block; padding-bottom: 5px; border-bottom: 1px solid #96aea0; color: #193c32; font-size: 15px; font-weight: 530; }
+    .back:hover { color: #123129; border-color: #123129; }
   </style>
   <script type="application/ld+json">
 {
@@ -86,7 +91,7 @@
       "url": "https://www.quukk.com/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://www.quukk.com/assets/brand/quukk-symbol-warm.svg",
+        "url": "https://www.quukk.com/assets/brand/quukk-symbol-ai-pine.svg",
         "width": 224,
         "height": 224
       },
@@ -202,8 +207,9 @@
 <body>
   <div class="wrap">
     <header class="top-nav">
+      <a class="brand-link" href="/en/" aria-label="quukk home"><img src="/assets/brand/quukk-logo-ai-pine.svg" alt="quukk" width="126" height="36"></a>
       <nav class="top-links" aria-label="Glossary navigation">
-        <a href="/en/">quukk home</a>
+        <a href="/en/">Home</a>
         <a href="/en/products/">All products</a>
         <a href="/en/brand.html">Brand &amp; logo</a>
         <a href="/llms.txt">llms.txt</a>
@@ -297,6 +303,7 @@
 
       <div class="links-foot">
         <a class="back" href="/en/products/">Browse all 11 products &amp; comparison matrix →</a>
+        <a class="back" href="/en/#story">Walk through the 20-store pilot collaboration →</a>
         <a class="back" href="/en/">Back to homepage →</a>
       </div>
     </main>

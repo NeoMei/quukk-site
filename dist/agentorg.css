@@ -1182,6 +1182,9 @@ footer a:hover,
     content: '左右滑动查看完整界面';
     color: var(--caption);
   }
+  :lang(en) .app.enlarged figcaption::before {
+    content: 'Scroll sideways to inspect the full interface';
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -3207,5 +3210,286 @@ footer a:hover,
   }
   .bar {
     gap: 10px;
+  }
+}
+
+/* English typography, tracking, and responsive layout refinements */
+html[lang^='en'] h1,
+html[lang^='en'] .hero-copy h1 {
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+html[lang^='en'] h2 {
+  letter-spacing: -0.032em;
+  line-height: 1.18;
+}
+html[lang^='en'] h3,
+html[lang^='en'] .app h4 {
+  letter-spacing: -0.025em;
+  line-height: 1.24;
+}
+html[lang^='en'] p {
+  line-height: 1.72;
+}
+html[lang^='en'] .eyebrow {
+  letter-spacing: 0.16em;
+}
+html[lang^='en'] .hero .eyebrow {
+  letter-spacing: 0.15em;
+}
+html[lang^='en'] .hero-copy p {
+  line-height: 1.54;
+  max-width: 28ch;
+}
+html[lang^='en'] .org-head strong {
+  white-space: normal;
+}
+html[lang^='en'] .pair {
+  font-size: clamp(15px, 1.32vw, 21px);
+}
+html[lang^='en'] .five b {
+  font-size: clamp(17px, 1.5vw, 23px);
+}
+html[lang^='en'] .service-link > span:last-child {
+  font-size: clamp(13px, 1.05vw, 15.5px);
+}
+html[lang^='en'] .script li,
+html[lang^='en'] .highlights li,
+html[lang^='en'] .whole .script li,
+html[lang^='en'] #story .whole .script li {
+  grid-template-columns: 152px 1fr;
+}
+html[lang^='en'] .brief .highlights li {
+  grid-template-columns: 144px 1fr;
+}
+@media (min-width: 981px) {
+  html[lang^='en'] #story .step-top {
+    grid-template-columns: 15% minmax(0, 1fr);
+  }
+  html[lang^='en'] #story .station {
+    gap: clamp(10px, 0.85vw, 14px);
+  }
+  html[lang^='en'] #story .station-text {
+    min-width: 0;
+  }
+  html[lang^='en'] #story .station-text b {
+    font-size: clamp(15px, 1.22vw, 18.5px);
+  }
+  html[lang^='en'] #story .station-text span {
+    font-size: clamp(12px, 0.95vw, 14.5px);
+  }
+  html[lang^='en'] #story .station-text strong {
+    font-size: clamp(13.5px, 1.04vw, 16px);
+  }
+  html[lang^='en'] #story .cargo {
+    font-size: clamp(11px, 0.88vw, 13px);
+  }
+}
+@media (min-width: 741px) and (max-width: 1080px) {
+  html[lang^='en'] #tools {
+    --dock: 98px;
+  }
+  html[lang^='en'] .product-head {
+    flex-wrap: wrap;
+    row-gap: 2px;
+    padding-top: 8px;
+  }
+  html[lang^='en'] .product-heading {
+    width: 100%;
+    justify-content: space-between;
+  }
+  html[lang^='en'] .product-head nav {
+    width: 100%;
+    min-height: 46px;
+    gap: clamp(20px, 3.6vw, 42px);
+  }
+}
+@media (max-width: 980px) {
+  html[lang^='en'] .diagram .lane {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+  html[lang^='en'] .diagram .station {
+    width: 100%;
+    padding-inline: 5px;
+  }
+  html[lang^='en'] .diagram .station-text {
+    width: 100%;
+  }
+  html[lang^='en'] .diagram .station-text span,
+  html[lang^='en'] .diagram .station-text strong {
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.32;
+  }
+}
+@media (max-width: 1130px) {
+  html[lang^='en'] .brief .highlights li,
+  html[lang^='en'] .highlights li,
+  html[lang^='en'] .whole .script li,
+  html[lang^='en'] #story .whole .script li {
+    grid-template-columns: 132px 1fr;
+  }
+}
+@media (max-width: 920px) {
+  html[lang^='en'] .pair {
+    font-size: 14.5px;
+  }
+  html[lang^='en'] .three .service-link b {
+    font-size: 16px;
+  }
+  html[lang^='en'] .product-head nav {
+    gap: 24px;
+  }
+  html[lang^='en'] .product-head a {
+    font-size: 15.5px;
+  }
+}
+@media (max-width: 740px) {
+  html[lang^='en'] .hero-copy p {
+    max-width: none;
+    letter-spacing: -0.01em;
+  }
+  html[lang^='en'] .partners {
+    min-width: min(296px, 100%);
+  }
+  html[lang^='en'] .pair {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    font-size: 15px;
+    gap: 2px;
+  }
+  html[lang^='en'] .exchange {
+    padding-left: 52px;
+    font-size: 12.5px;
+  }
+  html[lang^='en'] .five {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 8px;
+  }
+  html[lang^='en'] .five .service-link {
+    flex: 1 1 calc(33.333% - 8px);
+    min-width: 88px;
+  }
+  html[lang^='en'] .five b {
+    font-size: 14.5px;
+  }
+  html[lang^='en'] .three {
+    padding: 10px 6px;
+  }
+  html[lang^='en'] .three .service-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 2px;
+  }
+  html[lang^='en'] .three .service-link b {
+    font-size: 13.5px;
+  }
+  html[lang^='en'] .three .service-link > span:last-child {
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  html[lang^='en'] .tabs,
+  html[lang^='en'] #tools .product-head nav {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  html[lang^='en'] .tabs::-webkit-scrollbar,
+  html[lang^='en'] #tools .product-head nav::-webkit-scrollbar {
+    display: none;
+  }
+  html[lang^='en'] #story .tabs {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    overflow-x: visible;
+  }
+  html[lang^='en'] #story .tabs button {
+    font-size: clamp(12.5px, 3.5vw, 15px);
+    white-space: normal;
+    text-align: left;
+    justify-content: flex-start;
+    line-height: 1.25;
+    padding-block: 6px;
+  }
+  html[lang^='en'] #story .station-text b {
+    font-size: 14.5px;
+  }
+  html[lang^='en'] #story .station-text span {
+    font-size: 11.5px;
+  }
+  html[lang^='en'] #story .station-text strong {
+    font-size: 12px;
+  }
+  html[lang^='en'] #cases .tabs {
+    justify-content: flex-start;
+    gap: 22px;
+  }
+  html[lang^='en'] #tools .product-head nav {
+    justify-content: flex-start;
+    gap: 18px;
+  }
+  html[lang^='en'] #tools .product-head a {
+    font-size: 14.5px;
+  }
+  html[lang^='en'] .brief .highlights li,
+  html[lang^='en'] .highlights li,
+  html[lang^='en'] .whole .script li,
+  html[lang^='en'] #story .whole .script li {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  html[lang^='en'] .speaker b {
+    white-space: normal;
+  }
+}
+@media (max-width: 560px) {
+  html[lang^='en'] .industry .cols-4 .cargo.reverse {
+    letter-spacing: 0.02em;
+    font-size: 11px;
+  }
+  html[lang^='en'] .industry .cols-4:not(.converge) .station-text {
+    grid-template-columns: max-content minmax(0, 1fr);
+  }
+  html[lang^='en'] .industry .cols-4:not(.converge) .station-text strong {
+    width: auto;
+  }
+  html[lang^='en'] .industry .cols-3.parallel {
+    --diam: 50px;
+    --vertical: 1;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 12px 6px;
+  }
+  html[lang^='en'] .industry .cols-3.parallel .lane {
+    justify-items: center;
+    gap: 12px;
+  }
+  html[lang^='en'] .industry .cols-3.parallel .lane:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+  html[lang^='en'] .industry .cols-3.parallel .station {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    width: 100%;
+  }
+  html[lang^='en'] .industry .cols-3.parallel .station-text {
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    margin: 0;
+  }
+  html[lang^='en'] .industry .cols-3.parallel .station-text span:before {
+    display: none;
   }
 }

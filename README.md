@@ -1,6 +1,6 @@
 # quukk 公司主页
 
-中英文双语响应式公司主页，以五款应用平台和两款支撑平台为基础。纯 HTML、CSS、JavaScript，无构建依赖。
+中英文双语响应式公司主页（AgentOrg v8 森林溪水版），围绕智能组织（AgentOrg）与智人（Agentor）展示五款核心协作应用、三款垂直商用应用与三款统一基础设施底座。纯 HTML、CSS、JavaScript，无构建依赖。
 
 ## 本地查看
 
@@ -14,15 +14,15 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 ## 文件
 
-- `dist/index.html`：公司介绍、智能组织与重点产品入口。
-- `dist/en/index.html`：完整英文首页，独立静态页面。
-- `dist/products/index.html`、`dist/en/products/index.html`：中英文全系产品列表与渠道推广目录页（`/products/` 与 `/en/products/`），按重点推广应用、行业与数据应用、支撑底座三大分区展示 10 款产品的定位、适用客群、核心卖点、直达链接与归一合伙人推广入口。
-- `dist/products-catalog.css`、`dist/products-catalog.js`：产品列表页响应式排版、按分类/合伙人推广状态即时筛选、关键词检索、一键复制网址与界面大图预览。
-- `dist/language.js`、`dist/language.css`：语言切换、偏好记忆、章节位置保留及英文排版。
-- `dist/styles.css`：基础响应式样式。
-- `dist/hero-refresh.css`、`dist/product-shots.css`：新版产品展台首屏、能力说明与使用示例、辅助截图和大图查看器。
-- `dist/app.js`：移动导航、产品推荐、键盘导航、截图放大和虾说视图切换。
-- `dist/assets/`：产品品牌图标、定稿 Logo 和产品界面截图。
+- `dist/index.html`、`dist/en/index.html`：中英文 AgentOrg v8 首页（竹林溪水 WebGL 动态首屏、人机配对协作总图、「20 家门店试点」五步交互对话、四大行业场景流向图、五款应用展台、三款基础平台与 `#other` 其他商用产品视图）。
+- `dist/agentorg.css`、`dist/agentorg.js`：中英文首页共用响应式森林绿视觉样式、动态 SVG 流向连线、双语交互控制与首屏 WebGL 光影水波渲染。
+- `dist/products/index.html`、`dist/en/products/index.html`：中英文全系 11 款产品列表与渠道推广目录页（`/products/` 与 `/en/products/`），按重点推广应用、行业与创作应用、支撑底座三大分区展示产品定位、适用客群、核心卖点、对比矩阵、直达链接与归一合伙人推广入口。
+- `dist/products-catalog.css`、`dist/products-catalog.js`：产品列表页森林绿主题响应式排版、按分类/合伙人推广状态即时筛选、关键词检索、一键复制网址与界面大图预览。
+- `dist/glossary.html`、`dist/en/glossary.html`：中英文核心术语（Agentor / AgentOrg）与 11 款产品架构分层映射页。
+- `dist/brand.html`、`dist/en/brand.html`：中英文品牌几何规范与松绿主色/反白/经典暖色 SVG 标志下载页。
+- `dist/language.js`、`dist/language.css`：语言切换、偏好记忆、章节锚点一对一保留及双语排版细节。
+- `dist/styles.css`、`dist/hero-refresh.css`：子页面森林绿基础布局、导航页脚与大图查看器样式。
+- `dist/assets/`：松绿与反白品牌标志、首屏竹林溪水与光影遮罩素材、产品图标与真实界面截图。
 - `design/`：生成的视觉概念及设计验收说明，不随静态站点部署。
 - `.openai/hosting.json`：Sites 站点标识与静态部署配置。
 

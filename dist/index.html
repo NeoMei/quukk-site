@@ -18,37 +18,14 @@
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/">
-  <script>
-    (() => {
-      const u = new URL(location.href);
-      const q = u.searchParams.get('lang');
-      let saved = null;
-      try {
-        if (q === 'en') localStorage.setItem('quukk-language', 'en');
-        saved = localStorage.getItem('quukk-language');
-      } catch {}
-      if ((q === 'en' || (q !== 'zh' && saved === 'en')) && u.hash) {
-        const h = u.hash.slice(1);
-        const map = {
-          home: '', primary: 'main', org: 'organization', tools: 'products', cases: 'scenarios',
-          story: 'scenarios', problem: 'scenarios', solution: 'scenarios',
-          draft: 'scenarios', verify: 'scenarios', discussion: 'scenarios', revise: 'scenarios', approval: 'scenarios',
-          coffee: 'scenarios', service: 'scenarios', consulting: 'scenarios', release: 'scenarios',
-          xuangene: 'xuanji', knowisp: 'lingxi', agentsbb: 'xiashuo',
-        };
-        if (h === 'other') location.replace('/en/products/' + u.search);
-        else if (h in map) location.replace('/en/' + u.search + (map[h] ? '#' + map[h] : ''));
-      }
-    })();
-  </script>
-  <script src="/language.js?v=20261212-seo"></script>
+  <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="/assets/agentorg/quukk-river.webp" type="image/webp" fetchpriority="high">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <link rel="stylesheet" href="/agentorg.css">
-  <script src="/agentorg.js" defer></script>
+  <link rel="stylesheet" href="/agentorg.css?v=20261226-v8">
+  <script src="/agentorg.js?v=20261226-v8" defer></script>
   <meta name="description" content="从一个人的创作，到一群智能体的协作。了解 quukk 智能组织（AgentOrg）中智人（Agentor）与智能体如何组队：借助犇马起草方案、天枢交接文档、灵犀原文溯源、虾说共同讨论、璇玑调度审批，并由归一、万流、百源统一承载身份、模型路由与商业数据接口。">
   <meta name="keywords" content="智能组织,AgentOrg,智人,Agentor,多智能体协作,AI智能体工作台,团队AI知识库,多智能体工作流,企业文档溯源问答,犇马 SuperWagie,天枢 AgentWiki,璇玑 XuanGene,灵犀 Knowisp,虾说 AgentsBB,估界 Tender Radar,标讯雷达 BiddingInfo,扒带猫 SongReborn,归一 UniHub,万流 LLMRouter,百源 APIRouter,quukk,quukk产品列表">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -85,7 +62,7 @@
       "description": "quukk 为智能组织（AgentOrg）提供 AI 生产力应用、垂直行业数据与统一网关底座：带领智能体协作的智人（Agentor）借助犇马、天枢、灵犀、虾说与璇玑完成任务起草、文档交接、原文溯源、多智能体讨论与审核调度，结合估界、标讯雷达与扒带猫等垂直应用，并由归一、万流、百源统一承载身份、模型路由与商业数据接口。",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://www.quukk.com/assets/brand/quukk-symbol-warm.svg",
+        "url": "https://www.quukk.com/assets/brand/quukk-symbol-ai-pine.svg",
         "width": 224,
         "height": 224
       },
@@ -844,7 +821,7 @@
     </g>
 </defs></svg>
 <header class="mast"><div class="wrap bar">
-  <a class="brand" href="#home" aria-label="quukk 首页"><img src="/assets/brand/quukk-logo-ai-mono.svg" width="140" height="40" alt="quukk"></a>
+  <a class="brand" href="#home" aria-label="quukk 首页"><img src="/assets/brand/quukk-logo-ai-pine.svg" width="140" height="40" alt="quukk"></a>
   <nav id="nav" aria-label="主导航"><a href="#org">智能组织</a><a href="#story">协作示例</a><a href="#cases">行业场景</a><a href="#tools">产品与平台</a></nav>
   <div class="header-actions"><a class="switch-en" href="/en/" data-language="en" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
   <a class="cta contact" href="#about">联系我们</a></div>

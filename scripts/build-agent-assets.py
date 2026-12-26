@@ -175,7 +175,7 @@ def rich_organization_node(latest: str, data: dict[str, Any], is_english: bool =
         "description": site["description_en"] if is_english else site["description_zh"],
         "logo": {
             "@type": "ImageObject",
-            "url": "https://www.quukk.com/assets/brand/quukk-symbol-warm.svg",
+            "url": "https://www.quukk.com/assets/brand/quukk-symbol-ai-pine.svg",
             "width": 224,
             "height": 224,
         },
@@ -1030,7 +1030,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF7F2">
+  <meta name="theme-color" content="#fbfaf6">
   <title>{escape(title)}</title>
   <meta name="description" content="{escape(seo_desc)}">
   <meta name="keywords" content="{escape(seo_keywords)}">
@@ -1044,7 +1044,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <script src="/language.js?v=20261212-seo"></script>
+  <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:site_name" content="quukk">
   <meta property="og:type" content="website">
@@ -1065,44 +1065,50 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
   <meta name="twitter:image:alt" content="{escape(og_img['alt'])}">
   <script type="application/ld+json">{jsonld}</script>
   <style>
-    :root {{ color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; color: #302a25; background: #faf7f2; }}
+    :root {{ color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; color: #123129; background: #fbfaf6; }}
+    ::selection {{ background: #c6decf; color: #143626; }}
+    :focus-visible {{ outline: 3px solid #c1823e; outline-offset: 4px; }}
     body {{ max-width: 900px; margin: 0 auto; padding: 32px 22px 68px; line-height: 1.78; }}
-    a {{ color: #8b482e; }}
-    header {{ border-bottom: 1px solid #ddcdbd; margin-bottom: 32px; padding-bottom: 24px; }}
+    a {{ color: #1d5443; text-underline-offset: 3px; }}
+    a:hover {{ color: #123129; }}
+    header {{ border-bottom: 1px solid #dce2dc; margin-bottom: 32px; padding-bottom: 24px; }}
     nav.top-nav {{ display: flex; flex-wrap: wrap; gap: 16px; font-size: .95rem; align-items: center; }}
-    nav.breadcrumb {{ margin-top: 14px; font-size: .86rem; color: #756454; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }}
+    nav.top-nav a {{ text-decoration: none; font-weight: 500; }}
+    nav.top-nav a:hover {{ text-decoration: underline; }}
+    nav.breadcrumb {{ margin-top: 14px; font-size: .86rem; color: #5b6c64; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }}
     .title-row {{ display: flex; align-items: center; gap: 14px; margin: 14px 0 10px; }}
     .detail-logo {{ width: 44px; height: 44px; object-fit: contain; flex-shrink: 0; border-radius: 9px; }}
-    .role-kicker {{ margin: 18px 0 4px; color: #8b482e; font-size: .88rem; font-weight: 600; letter-spacing: .03em; }}
-    h1 {{ font-size: clamp(1.95rem, 4.8vw, 2.95rem); line-height: 1.18; margin: 0; }}
-    h2 {{ margin-top: 36px; font-size: 1.35rem; line-height: 1.35; }}
-    h3 {{ font-size: 1.06rem; margin: 0 0 6px; color: #2d2520; }}
-    .lede {{ font-size: 1.13rem; max-width: 70ch; color: #4a3f37; margin: 8px 0; font-weight: 500; }}
-    .sub-desc {{ color: #6c5d51; margin: 0 0 20px; }}
+    .role-kicker {{ margin: 18px 0 4px; color: #2b5f4c; font-size: .88rem; font-weight: 600; letter-spacing: .04em; }}
+    h1 {{ font-size: clamp(1.95rem, 4.8vw, 2.95rem); line-height: 1.18; letter-spacing: -.03em; margin: 0; }}
+    h2 {{ margin-top: 36px; font-size: 1.35rem; line-height: 1.35; letter-spacing: -.02em; }}
+    h3 {{ font-size: 1.06rem; margin: 0 0 6px; color: #123129; }}
+    p, li {{ color: #43574e; }}
+    .lede {{ font-size: 1.13rem; max-width: 70ch; color: #234338; margin: 8px 0; font-weight: 520; }}
+    .sub-desc {{ color: #52625b; margin: 0 0 20px; }}
     .cta-row {{ display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }}
-    .cta-primary, .cta-secondary {{ display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: .95rem; }}
-    .cta-primary {{ background: #163d30; color: #fff; border: 1px solid #163d30; }}
-    .cta-primary:hover {{ background: #0f2c22; border-color: #0f2c22; }}
-    .cta-secondary {{ background: #f3e9dd; color: #7d3e25; border: 1px solid #d7bca3; }}
-    .cta-secondary:hover {{ background: #eadbc9; }}
-    .tldr-box {{ background: #fffdfa; border: 1px solid #dfd2c3; border-radius: 10px; padding: 18px 22px; margin: 0 0 28px; }}
-    .tldr-box h2 {{ margin: 0 0 12px; font-size: 1.05rem; color: #163d30; }}
+    .cta-primary, .cta-secondary {{ display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: .95rem; transition: background .18s, border-color .18s; }}
+    .cta-primary {{ background: #193c32; color: #fff; border: 1px solid #193c32; }}
+    .cta-primary:hover {{ background: #2c5545; border-color: #2c5545; color: #fff; }}
+    .cta-secondary {{ background: #edf4ef; color: #193c32; border: 1px solid #b5c9bd; }}
+    .cta-secondary:hover {{ background: #dfece3; border-color: #193c32; }}
+    .tldr-box {{ background: #ffffff; border: 1px solid #dce2dc; border-radius: 12px; padding: 18px 22px; margin: 0 0 28px; }}
+    .tldr-box h2 {{ margin: 0 0 12px; font-size: 1.05rem; color: #193c32; }}
     .tldr-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 20px; margin: 0; }}
     .tldr-grid div {{ margin: 0; }}
-    .tldr-grid dt {{ font-size: .82rem; color: #756454; font-weight: 600; }}
-    .tldr-grid dd {{ margin: 2px 0 0; font-size: .95rem; color: #302a25; font-weight: 500; }}
-    .preview-figure {{ margin: 14px 0 0; background: #fff; border: 1px solid #dfd2c3; border-radius: 10px; padding: 10px; }}
-    .preview-figure img {{ display: block; width: 100%; height: auto; border-radius: 6px; }}
-    .preview-figure figcaption {{ margin-top: 8px; font-size: .88rem; color: #6c5d51; text-align: center; }}
+    .tldr-grid dt {{ font-size: .82rem; color: #5b6c64; font-weight: 600; }}
+    .tldr-grid dd {{ margin: 2px 0 0; font-size: .95rem; color: #123129; font-weight: 500; }}
+    .preview-figure {{ margin: 14px 0 0; background: #fff; border: 1px solid #dce2dc; border-radius: 12px; padding: 10px; box-shadow: 0 14px 36px -24px rgba(18, 49, 41, 0.25); }}
+    .preview-figure img {{ display: block; width: 100%; height: auto; border-radius: 7px; }}
+    .preview-figure figcaption {{ margin-top: 8px; font-size: .88rem; color: #5b6c64; text-align: center; }}
     .faq-grid {{ display: grid; gap: 14px; margin-top: 14px; }}
-    .faq-card {{ background: #fffdfa; border: 1px solid #e2d5c7; border-radius: 8px; padding: 16px 18px; }}
-    .faq-card p {{ margin: 0; color: #54483f; }}
-    .meta {{ background: #f1e7dc; border-radius: 8px; padding: 18px 20px; }}
-    .meta dt {{ font-weight: 700; }}
-    .meta dd {{ margin: 0 0 10px; }}
-    .status {{ color: #756454; font-size: .9em; }}
-    code {{ font-size: .9em; }}
-    footer {{ border-top: 1px solid #ddcdbd; margin-top: 48px; padding-top: 18px; font-size: .92rem; color: #756454; }}
+    .faq-card {{ background: #ffffff; border: 1px solid #dce2dc; border-radius: 10px; padding: 16px 18px; }}
+    .faq-card p {{ margin: 0; color: #4a5d54; }}
+    .meta {{ background: #eef3ec; border: 1px solid #d5e0d7; border-radius: 10px; padding: 18px 20px; }}
+    .meta dt {{ font-weight: 700; color: #123129; }}
+    .meta dd {{ margin: 0 0 10px; color: #43574e; }}
+    .status {{ color: #5b6c64; font-size: .9em; }}
+    code {{ font-size: .9em; background: #eef3ec; padding: 1px 5px; border-radius: 4px; }}
+    footer {{ border-top: 1px solid #dce2dc; margin-top: 48px; padding-top: 18px; font-size: .92rem; color: #5b6c64; }}
   </style>
 </head>
 <body>
@@ -1586,22 +1592,22 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF7F2">
+  <meta name="theme-color" content="#fbfaf6">
   <title>{escape(en_title)}</title>
   <link rel="canonical" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
-  <script src="/language.js?v=20261212-seo"></script>
+  <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <link rel="stylesheet" href="/styles.css?v=20261103-footer">
-  <link rel="stylesheet" href="/hero-refresh.css">
-  <link rel="stylesheet" href="/language.css">
-  <link rel="stylesheet" href="/products-catalog.css?v=20261212-seo">
-  <script src="/products-catalog.js?v=20261212-seo" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261226-v8">
+  <link rel="stylesheet" href="/hero-refresh.css?v=20261226-v8">
+  <link rel="stylesheet" href="/language.css?v=20261226-v8">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261226-v8">
+  <script src="/products-catalog.js?v=20261226-v8" defer></script>
   <meta name="description" content="{escape(en_desc)}">
   <meta name="keywords" content="{escape(en_keywords)}">
   <meta name="robots" content="{ROBOTS_CONTENT}">
@@ -1630,7 +1636,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header frame">
-    <a href="/en/" class="wordmark" aria-label="quukk home"><img src="/assets/brand/quukk-logo-warm.svg" alt="quukk" width="164" height="42"></a>
+    <a href="/en/" class="wordmark" aria-label="quukk home"><img src="/assets/brand/quukk-logo-ai-pine.svg" alt="quukk" width="164" height="42"></a>
     <nav id="main-nav" aria-label="Catalog navigation">
       <a href="#section-application">AI apps</a>
       <a href="#section-industry">Vertical apps</a>
@@ -1657,7 +1663,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       </div>
 
       <aside class="catalog-board" aria-label="Product portfolio summary">
-        <img class="catalog-board-mark" src="/assets/brand/quukk-symbol-warm.svg" alt="" width="224" height="224" aria-hidden="true">
+        <img class="catalog-board-mark" src="/assets/brand/quukk-symbol-ai-pine.svg" alt="" width="224" height="224" aria-hidden="true">
         <p class="catalog-board-kicker">Portfolio overview · {len(products)} live entries</p>
         <dl class="catalog-board-groups">
           <div>
@@ -1796,22 +1802,22 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FAF7F2">
+  <meta name="theme-color" content="#fbfaf6">
   <title>{escape(zh_title)}</title>
   <link rel="canonical" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/">
   <link rel="alternate" hreflang="en" href="https://www.quukk.com/en/products/">
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
-  <script src="/language.js?v=20261212-seo"></script>
+  <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
-  <link rel="stylesheet" href="/styles.css?v=20261103-footer">
-  <link rel="stylesheet" href="/hero-refresh.css">
-  <link rel="stylesheet" href="/language.css">
-  <link rel="stylesheet" href="/products-catalog.css?v=20261212-seo">
-  <script src="/products-catalog.js?v=20261212-seo" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261226-v8">
+  <link rel="stylesheet" href="/hero-refresh.css?v=20261226-v8">
+  <link rel="stylesheet" href="/language.css?v=20261226-v8">
+  <link rel="stylesheet" href="/products-catalog.css?v=20261226-v8">
+  <script src="/products-catalog.js?v=20261226-v8" defer></script>
   <meta name="description" content="{escape(zh_desc)}">
   <meta name="keywords" content="{escape(zh_keywords)}">
   <meta name="robots" content="{ROBOTS_CONTENT}">
@@ -1840,7 +1846,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
   <a class="skip-link" href="#main">跳到主要内容</a>
 
   <header class="site-header frame">
-    <a href="/" class="wordmark" aria-label="quukk 首页"><img src="/assets/brand/quukk-logo-warm.svg" alt="quukk" width="164" height="42"></a>
+    <a href="/" class="wordmark" aria-label="quukk 首页"><img src="/assets/brand/quukk-logo-ai-pine.svg" alt="quukk" width="164" height="42"></a>
     <nav id="main-nav" aria-label="产品目录导航">
       <a href="#section-application">重点应用</a>
       <a href="#section-industry">行业与创作</a>
@@ -1867,7 +1873,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
       </div>
 
       <aside class="catalog-board" aria-label="产品版图概览">
-        <img class="catalog-board-mark" src="/assets/brand/quukk-symbol-warm.svg" alt="" width="224" height="224" aria-hidden="true">
+        <img class="catalog-board-mark" src="/assets/brand/quukk-symbol-ai-pine.svg" alt="" width="224" height="224" aria-hidden="true">
         <p class="catalog-board-kicker">产品版图速览 · 共 {len(products)} 款在线产品与平台</p>
         <dl class="catalog-board-groups">
           <div>
@@ -2085,11 +2091,7 @@ def update_homepage_jsonld(data: dict[str, Any]) -> None:
             }
             webpage["speakable"] = {
                 "@type": "SpeakableSpecification",
-                "cssSelector": (
-                    ["#hero-title", ".hero-lead", ".org-lede", ".orgglossary"]
-                    if is_english
-                    else ["#hero-title", ".hero-copy p", "#org .org-head p", ".brief-copy"]
-                ),
+                "cssSelector": ["#hero-title", ".hero-copy p", "#org .org-head p", ".brief-copy"],
             }
             webpage["hasPart"] = [
                 {"@id": f"https://www.quukk.com/{'en/' if is_english else ''}products/{p['id']}.html#software"}

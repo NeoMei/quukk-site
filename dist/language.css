@@ -1,8 +1,8 @@
 .language-switch { display: flex; align-items: center; gap: 10px; flex-shrink: 0; font-size: 13px; line-height: 1.4; white-space: nowrap; }
-.language-switch a { display: inline-flex; align-items: center; min-height: 40px; color: #75695f; }
-.language-switch a[aria-current="page"] { color: #8b482e; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
-.language-switch a:hover { color: #8b482e; }
-.language-switch > span { color: #c7b6a6; }
+.language-switch a { display: inline-flex; align-items: center; min-height: 40px; color: #52625b; }
+.language-switch a[aria-current="page"] { color: #193c32; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.language-switch a:hover { color: #193c32; }
+.language-switch > span { color: #b8c6bd; }
 .site-header { gap: 26px; }
 .site-header .wordmark { flex-shrink: 0; }
 .site-header #main-nav { margin-left: auto; gap: 30px; }
