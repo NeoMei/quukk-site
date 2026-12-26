@@ -1,6 +1,9 @@
 (() => {
   'use strict';
 
+  const isEn = document.documentElement.lang.startsWith('en');
+  const defaultTitle = document.title;
+
   // Draw paths between the real, clickable product marks. The layout determines the anchors.
   const svgNS = 'http://www.w3.org/2000/svg';
   function vector(tag, attrs) {
@@ -220,9 +223,12 @@
       more.hidden = !open;
       const step = toggle.closest('.episode-row');
       const label = step.querySelector('h4').textContent;
-      toggle.setAttribute('aria-label', (open ? '收起' : '展开') + label + '对话');
+      toggle.setAttribute(
+        'aria-label',
+        isEn ? (open ? 'Hide ' : 'Read ') + label + ' dialogue' : (open ? '收起' : '展开') + label + '对话',
+      );
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.textContent = open ? '收起对话' : '查看对话';
+      toggle.textContent = isEn ? (open ? 'Hide dialogue' : 'Read dialogue') : open ? '收起对话' : '查看对话';
       if (open && more.getBoundingClientRect().bottom > innerHeight - 12) step.scrollIntoView({ block: 'start' });
     });
   }
@@ -233,7 +239,7 @@
   function toggleMenu(open) {
     nav.classList.toggle('open', open);
     menu.setAttribute('aria-expanded', String(open));
-    menu.textContent = open ? '收起' : '菜单';
+    menu.textContent = isEn ? (open ? 'Close' : 'Menu') : open ? '收起' : '菜单';
   }
   menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
   document.addEventListener('click', (e) => {
@@ -297,7 +303,13 @@
     const destination = sector ? industries[index].id : source.closest('.episode-row').dataset.step;
     for (const back of returns) {
       back.href = '#' + destination;
-      back.textContent = sector ? '返回行业场景 ↑' : '返回协作示例 ↑';
+      back.textContent = isEn
+        ? sector
+          ? 'Back to industry cases ↑'
+          : 'Back to walkthrough ↑'
+        : sector
+          ? '返回行业场景 ↑'
+          : '返回协作示例 ↑';
     }
   }
   document.querySelectorAll('.station').forEach((s) => s.addEventListener('click', () => rememberSection(s)));
@@ -312,34 +324,31 @@
       xiashuo: 'agentsbb',
     }),
   );
-  const englishSections = new Map([...legacy].map(([oldName, newName]) => [newName, oldName]));
-  function updateEnglishLink() {
+  function updateLanguageLink() {
+    const switcher = $('.switch-en');
+    if (!switcher) return;
     const current = location.hash.slice(1);
-    const en = $('.switch-en');
-    en.pathname = current === 'other' ? '/en/products/' : '/en/';
-    if (current === 'other' || current === 'home') en.hash = '';
-    else if (
-      steps.some((step) => step.dataset.step === current) ||
-      sheets.some((s) => s.id === current) ||
-      industries.some((s) => s.id === current) ||
-      current === 'story'
-    )
-      en.hash = 'scenarios';
-    else en.hash = englishSections.get(current) || current;
+    const canonical = legacy.get(current) || current;
+    switcher.pathname = isEn ? '/' : '/en/';
+    switcher.hash = !canonical || canonical === 'home' ? '' : '#' + canonical;
   }
   document.addEventListener('DOMContentLoaded', () => {
-    updateEnglishLink();
-    window.addEventListener('hashchange', updateEnglishLink);
+    updateLanguageLink();
+    window.addEventListener('hashchange', updateLanguageLink);
   });
   function route() {
     const fragment = location.hash.slice(1);
     const id = legacy.get(fragment) || fragment,
       directory = id === 'other';
-    updateEnglishLink();
+    updateLanguageLink();
     primary.hidden = directory;
     $('#other').hidden = !directory;
     document.body.classList.toggle('subpage', directory);
-    document.title = directory ? '其他商用产品 · quukk' : 'quukk · 让智能，成为生产力｜智能组织（AgentOrg）与多智能体协作平台';
+    document.title = directory
+      ? isEn
+        ? 'More commercial products · quukk'
+        : '其他商用产品 · quukk'
+      : defaultTitle;
     const row = steps.find((r) => r.dataset.step === id);
     let sheet = sheets.findIndex((s) => s.id === id);
     if (id === 'story') sheet = 0;
@@ -376,8 +385,19 @@
     toggle.onclick = () => {
       const enlarged = item.classList.toggle('enlarged');
       toggle.setAttribute('aria-expanded', String(enlarged));
-      toggle.setAttribute('aria-label', (enlarged ? '还原' : '放大') + toggle.dataset.name + '界面');
-      $('span', toggle).textContent = enlarged ? '还原大小' : '放大查看';
+      toggle.setAttribute(
+        'aria-label',
+        isEn
+          ? (enlarged ? 'Restore ' : 'Enlarge ') + toggle.dataset.name + ' screenshot'
+          : (enlarged ? '还原' : '放大') + toggle.dataset.name + '界面',
+      );
+      $('span', toggle).textContent = isEn
+        ? enlarged
+          ? 'Actual width'
+          : 'Enlarge view'
+        : enlarged
+          ? '还原大小'
+          : '放大查看';
       if (enlarged) {
         screen.tabIndex = 0;
         screen.scrollLeft = 0;
@@ -406,13 +426,20 @@
         .getElementById(tabs[selected].getAttribute('aria-controls'))
         .querySelectorAll('.diagram')
         .forEach(drawDiagram);
-      if (next) next.textContent = selected === 0 ? '看解决方案　→' : '回看问题　↑';
+      if (next)
+        next.textContent = isEn
+          ? selected === 0
+            ? 'See how they solved it →'
+            : 'Back to the problem ↑'
+          : selected === 0
+            ? '看解决方案　→'
+            : '回看问题　↑';
     }
     function activate(i) {
       select(i);
       const hash = '#' + (next ? sheets : industries)[selected].id;
       if (location.hash !== hash) history.replaceState(null, '', hash);
-      updateEnglishLink();
+      updateLanguageLink();
       if (next) {
         const top = section.getBoundingClientRect().top;
         if (top < 0 || top > innerHeight * 0.2) section.scrollIntoView({ block: 'start' });
