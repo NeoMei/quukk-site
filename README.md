@@ -26,7 +26,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 - `design/`：生成的视觉概念及设计验收说明，不随静态站点部署。
 - `.openai/hosting.json`：Sites 站点标识与静态部署配置。
 
-正式官网为 **https://www.quukk.com/**，2026-10-25 部署至 113.249.120.24，沿用 47.108.85.222 的现有入口转发和 DNS。部署、验收与回滚记录见 `deploy/README.md`。此前的 Sites 站点仍保留为仅所有者可见的预览。
+正式官网为 **https://www.quukk.com/**（英文版 **https://www.quukk.com/en/**），支持全站 `Accept: text/markdown` 内容协商、`/llms.txt`、`/llms-full.txt`、`/agent-manifest.json` 与 `/.well-known/agent.json`。部署、验收与回滚记录见 `deploy/README.md`。
 
 ## 中英文版本
 
@@ -42,24 +42,25 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 中英文各新增 15 条能力说明、5 个使用示例。1440/768/390/320 像素均无水平溢出；实测虾说视图切换、大图打开与 Escape 关闭、语言切换保留产品锚点。放大按钮及截图切换按钮具有至少 44px 的触控高度。正式站点内容与本地静态发布文件逐字节校验。
 
-## 事实与素材来源
+## 官方 11 款正式投产产品与 Agent / MCP 发现矩阵（2026-12-27 核验）
 
-2026-10-25 根据用户提供的公开产品页面及前端发布资源核验；璇玑的工作流信息另依据用户说明与编辑器截图补充。产品功能未进行登录后的端到端验收，站点不承诺性能、准确率、服务可用率或跨产品自动集成。
+全系 11 款正式产品官网均支持 `Accept: text/markdown` 内容协商，并在各自根路径提供 `/llms.txt`、`/llms-full.txt`、`/agent-manifest.json` 与 `/.well-known/agent.json`：
 
-| 层级 | 产品 | 官方来源 | 主页定位 |
-| --- | --- | --- | --- |
-| 应用平台 | 犇马 SuperWagie | https://www.superwagie.com/ | 本地 AI 办公与编程智能体 |
-| 应用平台 | 天枢 AgentWiki | https://AgentWiki.quukk.com/ | 多 Agent 协作的共同大脑 |
-| 应用平台 | 璇玑 XuanGene | 用户提供的产品入口 http://113.249.120.24:3001/cuiqiang/issues 、产品说明与工作流编辑器截图 | 人与智能体项目协作、多智能体工作流设计 |
-| 应用平台 | 灵犀 Knowisp | https://knowisp.quukk.com/ | 文档检索与知识问答 |
-| 应用平台 | 虾说 AgentsBB | https://agentsbb.quukk.com/ | 多 AI 智能体讨论与跨端协同 |
-| 行业应用 | 估界 Tender Radar | https://tender.quukk.com/ | 面向评估与咨询机构的招投标商机雷达 |
-| 行业应用 | 标讯雷达 BiddingInfo | https://biddinginfo.quukk.com/ | 全国全行业招投标大数据检索与竞品分析 |
-| 支撑平台 | 归一 UniHub | https://unihub.quukk.com/ | 统一身份、共享钱包与分销合伙人中心 |
-| 支撑平台 | 万流 LLMRouter | https://llmrouter.quukk.com/ | 统一 AI API 网关与管理平台 |
-| 支撑平台 | 百源 APIRouter | https://apirouter.quukk.com/ | 第三方商业数据与工具 API 计量网关 |
+| 层级 | 产品 | 正式官网 | `llms.txt` 与机器可读发现 | 核心定位与 MCP / API 协议 |
+| --- | --- | --- | --- | --- |
+| 应用平台 | **犇马 SuperWagie** | https://www.superwagie.com/ | https://www.superwagie.com/llms.txt | 本地优先 AI 办公创作与编程桌面工作台（macOS / Windows `v2.8.10`） |
+| 应用平台 | **天枢 AgentWiki** | https://agentwiki.quukk.com/ | https://agentwiki.quukk.com/llms.txt | 人与智能体共享的结构化 Markdown 知识库，内置本地 `stdio MCP` 网关（`@neomei/agentwiki-local-sync`）与 ChangeSet 审批 |
+| 应用平台 | **璇玑 XuanGene** | https://www.xuangene.com/ | https://www.xuangene.com/llms.txt | 跨异构机器事件驱动多智能体编排与审核返工闭环引擎 |
+| 应用平台 | **灵犀 Knowisp** | https://knowisp.quukk.com/ | https://knowisp.quukk.com/llms.txt | 支持 20+ 格式复杂文档解析、原文段落与页码 Citation 溯源及私有化部署的企业知识库 |
+| 应用平台 | **虾说 AgentsBB** | https://agentsbb.quukk.com/ | https://agentsbb.quukk.com/llms.txt | 连接本机 25+ 种 CLI 智能体（Claude Code / Codex / OpenCode 等）的多轮圆桌讨论工作台 |
+| 行业与创作应用 | **估界 Tender Radar** | https://tender.quukk.com/ | https://tender.quukk.com/llms.txt | 面向资产/房地产/土地评估与造价咨询机构的精准去噪招投标雷达 |
+| 行业与创作应用 | **标讯雷达 BiddingInfo** | https://biddinginfo.quukk.com/ | https://biddinginfo.quukk.com/llms.txt | 覆盖全国 31 省市全生命周期招采公告与甲乙方竞争情报平台 |
+| 行业与创作应用 | **扒带猫 SongReborn** | https://badaimao.quukk.com/ | https://badaimao.quukk.com/llms.txt | 真人音乐制作人逐轨重制 AI 歌曲，交付无串音分轨 WAV 与 Studio One 工程 |
+| 支撑底座 | **归一 UniHub** | https://unihub.quukk.com/ | https://unihub.quukk.com/llms.txt | 统一身份认证、百万分之一精度二阶段预扣账本（`uh_live_*`）与分销合伙人中心 |
+| 支撑底座 | **万流 LLMRouter** | https://llmrouter.quukk.com/ | https://llmrouter.quukk.com/llms.txt | 同源兼容 OpenAI Chat、Responses 与 Anthropic Messages 三协议及六大模态的大模型网关（公开模型目录：`/api/public/models`） |
+| 支撑底座 | **百源 APIRouter** | https://apirouter.quukk.com/ | https://apirouter.quukk.com/llms.txt | 商业数据与实时联网搜索网关，提供 REST 与按产品隔离的 Streamable HTTP MCP（Official MCP Registry：`com.quukk.apirouter/gateway`、`com.quukk.apirouter/bidding`、`com.quukk.apirouter/search`） |
 
-产品中英文名称和官网地址按用户 2026-10-25 的确认统一；五款应用分别为犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentsBB。联系邮箱 `quukk2026@agent.qq.com` 由用户指定。璇玑入口保留用户原始 HTTP 地址。
+公开联系邮箱：`quukk2026@agent.qq.com`。
 
 ## 界面素材
 
