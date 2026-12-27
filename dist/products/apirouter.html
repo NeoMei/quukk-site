@@ -15,7 +15,7 @@
   <meta name="theme-color" content="#fbfaf6">
   <title>百源 APIRouter — 第三方商业数据与工具 API 统一缓存与二阶段计费网关｜quukk 智能组织产品目录</title>
   <meta name="description" content="面向第三方收费商业数据与工具 API 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。适用客群：接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队。官方入口：apirouter.quukk.com。">
-  <meta name="keywords" content="百源 APIRouter,百源,APIRouter,APIRouter 数据接口网关,商业数据与工具 API 统一计量网关,商业数据 API 统一转接,智能缓存与二阶段计量,智能组织,AgentOrg,quukk,quukk产品列表">
+  <meta name="keywords" content="百源 APIRouter,百源,APIRouter,APIRouter 数据接口网关,商业数据与工具 API 统一计量网关,按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*）,标准化商业数据与工具 REST 接口（/v1/*）,Singleflight 并发合并缓存与二阶段失败零扣费,智能组织,AgentOrg,quukk,quukk产品列表">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://www.quukk.com/products/apirouter.html">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/apirouter.html">
@@ -102,7 +102,7 @@
         "https://www.superwagie.com/",
         "https://www.xuangene.com/"
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "WebSite",
@@ -117,7 +117,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "WebPage",
@@ -126,7 +126,7 @@
       "name": "百源 APIRouter — 第三方商业数据与工具 API 统一缓存与二阶段计费网关｜quukk 智能组织产品目录",
       "description": "面向第三方收费商业数据与工具 API 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。适用客群：接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队。官方入口：apirouter.quukk.com。",
       "inLanguage": "zh-CN",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       },
@@ -169,7 +169,7 @@
       "url": "https://www.quukk.com/products/apirouter.html",
       "sameAs": "https://apirouter.quukk.com/",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -180,13 +180,14 @@
         "audienceType": "接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队"
       },
       "featureList": [
-        "商业数据 API 统一转接",
-        "智能缓存与二阶段计量"
+        "按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*）",
+        "标准化商业数据与工具 REST 接口（/v1/*）",
+        "Singleflight 并发合并缓存与二阶段失败零扣费"
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -317,21 +318,21 @@
       <dl class="tldr-grid">
         <div><dt>所属分层</dt><dd>支撑底座</dd></div>
         <div><dt>智能组织分工</dt><dd>商业数据与工具 API 统一计量网关</dd></div>
-        <div><dt>运行形态</dt><dd>Web</dd></div>
+        <div><dt>运行形态</dt><dd>Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)</dd></div>
         <div><dt>官方产品入口</dt><dd><a href="https://apirouter.quukk.com/" target="_blank" rel="noopener noreferrer">apirouter.quukk.com ↗</a></dd></div>
         <div><dt>合伙人推广支持</dt><dd>产品官网直达</dd></div>
-        <div><dt>最后核验</dt><dd>2026-12-23</dd></div>
+        <div><dt>最后核验</dt><dd>2026-12-27</dd></div>
       </dl>
     </section>
     <section aria-labelledby="collab-title"><h2 id="collab-title">在智能组织（AgentOrg）中的协作位置</h2><p>在智能组织中承担“外部商业数据与工具接口的安全计量网关”：起草智能体在犇马查询外部采购公告、或估界与标讯雷达拉取招投标情报时，均经由百源代调三方接口，保护上游密钥安全并自动完成缓存加速与二阶段精确计费。</p></section>
-    <section aria-labelledby="selection-title"><h2 id="selection-title">选型对比与适用边界</h2><p>当应用或智能体需要调用外部收费商业数据（如招投标、企业工商情报）或第三方工具 API，且要求上游凭证零暴露、防并发击穿缓存与失败自动退费时选择百源 APIRouter；调用大模型推理选万流 LLMRouter。</p></section>
+    <section aria-labelledby="selection-title"><h2 id="selection-title">选型对比与适用边界</h2><p>当应用或智能体需要调用外部收费商业数据（如招投标、企业工商情报）或第三方工具 API，且要求上游凭证零暴露、防并发击穿缓存与失败自动退费时选择百源 APIRouter；调用大模型推理选万流 LLMRouter。</p><h3>与外部主流工具 / 传统方案对比</h3><p>相比分别采购多家商业数据供应商 API（需自行签约、维护多套签名鉴权、承担并发击穿与上游报错扣费损失）或挂载把上百个工具塞进单一端点的臃肿聚合 MCP，百源将每个数据/工具套件封装为即插即用的独立 Streamable HTTP MCP（如 `/mcp/bidding`、`/mcp/search`）与标准 REST 接口，一把 `uh_live_*` 令牌通行且自带缓存与退费保护。</p><h3>计费模式与起步体验</h3><p>复用与万流相同的归一 `uh_live_*` 令牌按次/按实际成功请求计量结算（详见 https://apirouter.quukk.com/services/ 各套件说明）；命中网关缓存极速响应，上游超时或业务失败 100% 自动退回预扣额度，免鉴权可随时调用 `GET /v1/services` 或 MCP `tools/list` 查看全量工具 Schema。</p></section>
     <section aria-labelledby="audience-title"><h2 id="audience-title">适用客群</h2><p>接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队</p></section>
-    <section aria-labelledby="highlights-title"><h2 id="highlights-title">核心卖点</h2><ul><li>上游密钥零暴露托管：业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证</li><li>业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次</li><li>高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护</li></ul></section>
-    <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">能力清单</h2><ul><li><strong>商业数据 API 统一转接</strong> <span class="status">(public_description)</span></li><li><strong>智能缓存与二阶段计量</strong> <span class="status">(public_description)</span></li></ul></section>
+    <section aria-labelledby="highlights-title"><h2 id="highlights-title">核心卖点</h2><ul><li>按产品隔离的 Streamable HTTP MCP（/mcp/&lt;产品ID&gt;）：将招投标商业情报（/mcp/bidding）、实时联网搜索与网页正文提取（/mcp/search）等拆分为独立 MCP 端点，按需挂载不污染大模型上下文</li><li>标准 REST（/v1/*）与原生 MCP 双协议同源：传统后端代码直调 REST 与 Claude Code / Codex / Cursor / 犇马挂载 MCP 共用同一把归一 uh_live_* 令牌与在线自发现目录（GET /v1/services）</li><li>Singleflight 防击穿缓存与失败零扣费：内置高并发请求合并与规范化响应缓存，深度校验上游业务级状态，超时或报错 100% 自动释放预扣额度</li></ul></section>
+    <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">能力清单</h2><ul><li><strong>按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*）</strong> <span class="status">(production)</span></li><li><strong>标准化商业数据与工具 REST 接口（/v1/*）</strong> <span class="status">(production)</span></li><li><strong>Singleflight 并发合并缓存与二阶段失败零扣费</strong> <span class="status">(production)</span></li></ul></section>
     <section id="faq-section" aria-labelledby="faq-title"><h2 id="faq-title">关于 百源 APIRouter 的常见问题</h2><div class="faq-grid"><article class="faq-card"><h3>什么是百源 APIRouter 的“二阶段计费与退费保护”？</h3><p>请求发起前先根据路由规则预扣额度，随后深度校验第三方上游返回的业务级状态：若上游超时、报错或业务状态失败则自动释放预扣额度；对于异步轮询任务，仅在任务成功完成时计费一次。</p></article><article class="faq-card"><h3>百源如何提升高频商业数据查询的速度并节省配额？</h3><p>内置 Singleflight 高并发请求合并与规范化响应缓存，相同参数的并发查询只向上游穿透一次，在实现毫秒级响应的同时保护昂贵的三方数据配额。</p></article><article class="faq-card"><h3>开发者在哪里查看百源的接入协议与在线数据路由？</h3><p>可访问 https://apirouter.quukk.com/ 查看在线商业数据路由目录，并在 https://apirouter.quukk.com/docs/ 查阅完整鉴权协议、缓存控制头与错误码规范。</p></article></div></section>
-    <section aria-labelledby="limits-title"><h2 id="limits-title">边界说明</h2><ul><li>公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。</li></ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">证据与核验元数据</h2><dl class="meta"><dt>官方产品入口</dt><dd><a href="https://apirouter.quukk.com/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/</a></dd><dt>品牌与标志</dt><dd><a href="https://apirouter.quukk.com/brand/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/brand/</a></dd><dt>运行形态</dt><dd>Web</dd><dt>合伙人推广支持</dt><dd>产品官网直达</dd><dt>访问方式</dt><dd>external_site</dd><dt>证据状态</dt><dd>public_description</dd><dt>最后核验</dt><dd>2026-12-23</dd><dt>公开动作</dt><dd>当前未声明公开动作</dd></dl></section>
-    <section aria-labelledby="evidence-title"><h2 id="evidence-title">证据来源</h2><ul><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/">https://apirouter.quukk.com/</a> · 百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/docs/">https://apirouter.quukk.com/docs/</a> · 百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/brand/">https://apirouter.quukk.com/brand/</a> · 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。</li></ul><p>本页记录公开介绍及证据边界，不是生产环境验收报告。</p></section>
+    <section aria-labelledby="limits-title"><h2 id="limits-title">边界说明</h2><ul><li>专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。</li></ul></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">证据与核验元数据</h2><dl class="meta"><dt>官方产品入口</dt><dd><a href="https://apirouter.quukk.com/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/</a></dd><dt>品牌与标志</dt><dd><a href="https://apirouter.quukk.com/brand/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/brand/</a></dd><dt>运行形态</dt><dd>Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)</dd><dt>合伙人推广支持</dt><dd>产品官网直达</dd><dt>访问方式</dt><dd>external_site</dd><dt>证据状态</dt><dd>production</dd><dt>最后核验</dt><dd>2026-12-27</dd><dt>公开动作</dt><dd>当前未声明公开动作</dd></dl></section>
+    <section aria-labelledby="evidence-title"><h2 id="evidence-title">证据来源</h2><ul><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/">https://apirouter.quukk.com/</a> · 百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/docs/">https://apirouter.quukk.com/docs/</a> · 百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/brand/">https://apirouter.quukk.com/brand/</a> · 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。</li></ul><p>本页为 quukk 智能组织生态官方核验产品档案。</p></section>
     <section aria-labelledby="related-title"><h2 id="related-title">相关产品与生态底座</h2><ul><li><a href="/products/unihub.html"><strong>归一 UniHub</strong></a> — 统一账户、共享钱包与合伙人推广底座</li><li><a href="/products/llmrouter.html"><strong>万流 LLMRouter</strong></a> — 统一大模型 API 网关 · 路由与计量</li><li><a href="/products/superwagie.html"><strong>犇马 SuperWagie</strong></a> — AI 桌面工作台 · 任务执行</li><li><a href="/products/agentwiki.html"><strong>天枢 AgentWiki</strong></a> — 人机协同知识库 · 信息交换</li><li><a href="/products/xuanji.html"><strong>璇玑 XuanGene</strong></a> — 多智能体工作流 · 流程调度</li></ul></section>
   </main>
   <footer><a href="/products/">产品列表</a> · <a href="/glossary.html">术语说明</a> · <a href="https://www.quukk.com/products/apirouter.md">Markdown</a> · <a href="https://www.quukk.com/products/apirouter.json">JSON</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></footer>

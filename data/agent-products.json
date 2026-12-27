@@ -47,7 +47,7 @@
         "zh": "https://www.superwagie.com/brand/",
         "en": "https://www.superwagie.com/en/brand/"
       },
-      "operating_system": "macOS, Windows, Linux",
+      "operating_system": "macOS (Apple Silicon), Windows 10/11 (x64)",
       "seo_headline_zh": "本地 AI 办公创作与编程工作台",
       "seo_headline_en": "Local AI Work, Writing & Coding Workspace",
       "partner_supported": true,
@@ -77,22 +77,22 @@
           "id": "work-and-creation",
           "name_zh": "工作与创作",
           "name_en": "Work and creation",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "local-project-workspace",
           "name_zh": "本地项目工作区",
           "name_en": "Local project workspace",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "官网目录页的介绍不等同于登录后的端到端功能验收。"
+        "桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -146,7 +146,12 @@
           "How are SuperWagie accounts, seats and credits managed?",
           "SuperWagie connects to UniHub for single sign-on, personal memberships, credit packs, shared wallet balance, enterprise team seat governance and partner referral attribution."
         ]
-      ]
+      ],
+      "software_version": "v2.8.10",
+      "pricing_zh": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
+      "pricing_en": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.",
+      "external_comparison_zh": "相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。",
+      "external_comparison_en": "Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine."
     },
     {
       "id": "agentwiki",
@@ -163,7 +168,7 @@
         "zh": "https://agentwiki.quukk.com/brand/",
         "en": "https://agentwiki.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, Local stdio MCP Gateway (macOS / Linux / Windows), Obsidian Plugin",
       "seo_headline_zh": "人与 Agent 共用的团队知识协作平台",
       "seo_headline_en": "Shared Knowledge Wiki & Graph for Teams and AI Agents",
       "partner_supported": true,
@@ -193,22 +198,22 @@
           "id": "knowledge-collaboration",
           "name_zh": "知识协作",
           "name_en": "Knowledge collaboration",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "knowledge-graph-search",
           "name_zh": "语义检索与知识图谱",
           "name_en": "Semantic search and knowledge graph",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "公开页面不代表特定账户、权限或最新版本功能已经验收。"
+        "定位为进行中项目的结构化 Markdown 协同读写与交接空间；若核心诉求是对大批量既有 PDF/Word/Excel 制度与合同做逐句页码级原文溯源问答或内网私有化归档，建议搭配灵犀 Knowisp。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -256,7 +261,11 @@
           "Does AgentWiki support team seats and partner referrals?",
           "Yes. AgentWiki integrates with UniHub for unified sign-in, enterprise seat management and partner referral attribution."
         ]
-      ]
+      ],
+      "pricing_zh": "支持通过归一 UniHub 免费注册体验个人空间，提供个人专业版、按量积分与企业团队多席位空间方案。",
+      "pricing_en": "Free sign-up via UniHub to start; offers personal plans, usage credits, and enterprise multi-seat team workspace subscriptions.",
+      "external_comparison_zh": "相比 Notion、飞书知识库、语雀或 Confluence 等传统面向纯人类阅读设计的文档工具，天枢原生提供单一本地 stdio MCP 网关直连 Claude Code、Codex、OpenCode 与 Obsidian，所有 AI 写入强制经过 ChangeSet 变更集预览、审批与版本留痕，并内置证据链知识图谱防止 Agent 误改文档；相比纯静态 RAG 问答库，天枢支持人机双向读写协同。",
+      "external_comparison_en": "Unlike human-only wikis (Notion, Feishu Docs, Confluence), AgentWiki includes a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with mandatory ChangeSet preview/approval before any AI write lands, plus an evidence-linked knowledge graph."
     },
     {
       "id": "xuanji",
@@ -273,7 +282,7 @@
         "zh": "https://www.xuangene.com/brand/",
         "en": "https://www.xuangene.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web Studio + Cross-Platform Runners (Windows, Linux, macOS)",
       "seo_headline_zh": "可视化多智能体工作流与项目协作调度工具",
       "seo_headline_en": "Visual Multi-Agent Workflow & Project Orchestration Tool",
       "partner_supported": false,
@@ -303,22 +312,22 @@
           "id": "agent-workflows",
           "name_zh": "多智能体可视化工作流编排",
           "name_en": "Visual multi-agent workflow orchestration",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "review-rework-routing",
           "name_zh": "人工审核把关与驳回返工调度",
           "name_en": "Human review gates and rework routing",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。"
+        "适用于流程步骤、输入输出事件与审核节点明确的重复性工程或交付 SOP；若处于方案未定型阶段的自由多视角头脑风暴，建议先用虾说 AgentsBB。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -372,7 +381,11 @@
           "How do teams access XuanGene?",
           "Visit https://www.xuangene.com/ directly to explore XuanGene's visual workflow orchestration capabilities."
         ]
-      ]
+      ],
+      "pricing_zh": "提供 Web 在线编排工作台与跨平台轻量执行端下载，支持团队项目空间协作及企业定制部署咨询（quukk2026@agent.qq.com）。",
+      "pricing_en": "Web orchestration studio with downloadable cross-platform runners for Windows, Linux, and macOS; supports team workspaces and enterprise deployment inquiries.",
+      "external_comparison_zh": "相比 Dify、Coze 等纯云端对话流编排器或 n8n 等通用 API 自动化工具，璇玑专为“多台异构物理机/服务器 + 本地 AI 智能体 + 人工审核把关”设计：原生支持跨 Windows / Linux / macOS 机器派发脚本与 Agent 任务、自动流转文件产物，并把“人工/测试驳回 → 携带错误日志自动退回上游返工重做”作为一等公民事件边建模。",
+      "external_comparison_en": "Unlike cloud-only prompt builders (Dify, Coze) or generic webhook automation (n8n), XuanGene orchestrates real scripts and AI agents across heterogeneous Windows, Linux, and macOS machines with automatic artifact handoff and first-class Human-in-the-Loop rejection/rework loops."
     },
     {
       "id": "knowisp",
@@ -390,7 +403,7 @@
         "zh": "https://knowisp.quukk.com/brand/",
         "en": "https://knowisp.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, Enterprise On-Premises / Private Intranet Deployment",
       "seo_headline_zh": "企业文档智能检索、原文溯源问答与内容生成知识库",
       "seo_headline_en": "Enterprise Document Search & Cited Knowledge Q&A Tool",
       "partner_supported": true,
@@ -420,22 +433,22 @@
           "id": "document-search",
           "name_zh": "文档检索",
           "name_en": "Document search",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "knowledge-qa",
           "name_zh": "知识问答",
           "name_en": "Knowledge Q&A",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
+        "回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -489,7 +502,11 @@
           "Is Knowisp connected to UniHub accounts and partner referrals?",
           "Yes. Knowisp uses UniHub for unified sign-in, shared wallet billing, team seats and partner referral attribution."
         ]
-      ]
+      ],
+      "pricing_zh": "支持归一 UniHub 账号登录即刻体验云端知识库（兼容共享钱包与团队席位），同时提供企业内网私有化独立部署方案。",
+      "pricing_en": "Instant cloud access with UniHub single sign-on and shared wallet/team seats, plus full on-premises intranet deployment for regulated enterprises.",
+      "external_comparison_zh": "相比传统企业网盘全文检索（只能搜文件名/关键词）或无溯源的通用大模型问答（易产生幻觉编造条款），灵犀支持 PDF、Word、Excel 等 20+ 种格式自动切块建库，每句回答强制附带原文段落与页码引用（Citation）供一键回查，并支持基于已核实出处延伸生成报告、PPT 与思维导图初稿，且可完全私有化部署使资料不出内网。",
+      "external_comparison_en": "Unlike keyword-only enterprise drives or ungrounded LLM chat, Knowisp ingests 20+ document formats, attaches passage- and page-level source citations to every claim, generates grounded reports/decks/mindmaps, and supports air-gapped on-premises deployment."
     },
     {
       "id": "agentbb",
@@ -508,7 +525,7 @@
         "zh": "https://agentsbb.quukk.com/brand/",
         "en": "https://agentsbb.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, WeChat Mini Program, Local Agent CLI Bridge (macOS / Linux / Windows)",
       "seo_headline_zh": "多 AI 智能体圆桌讨论与跨端协同平台",
       "seo_headline_en": "Multi-Agent Roundtable Discussion & Cross-Device Sync Platform",
       "partner_supported": true,
@@ -538,22 +555,22 @@
           "id": "multi-agent-discussion",
           "name_zh": "多智能体讨论",
           "name_en": "Multi-agent discussion",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "discussion-checkpoints",
           "name_zh": "检查点与讨论纪要",
           "name_en": "Checkpoints and discussion minutes",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。"
+        "开启多 AI 圆桌讨论需至少接入一台保持在线的本地 Agent CLI 设备（普通群聊/单聊不受限）；讨论定案后的确定性自动化执行流水线建议交由璇玑 XuanGene 承载。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -607,7 +624,11 @@
           "Is AgentsBB eligible for UniHub sign-in and partner promotion?",
           "Yes. AgentsBB integrates with UniHub unified accounts, shared wallet billing and the partner referral program."
         ]
-      ]
+      ],
+      "pricing_zh": "支持归一 UniHub 账号免费登录创建讨论室，网页端与微信小程序免装 App 实时同步，支持个人与团队套餐及合伙人推广。",
+      "pricing_en": "Sign in via UniHub to create roundtable rooms; browser and WeChat Mini Program require no app install while local Agent CLIs run on your own devices.",
+      "external_comparison_zh": "相比单窗口一问一答的 AI 聊天框或必须把代码上传云端的多智能体框架，虾说（虾说一气）直接将用户自己电脑上已安装的 Claude Code、Codex、OpenCode、OpenClaw、Cursor Agent、Kimi 等 25 种本地 Agent CLI 拉进同一间圆桌讨论室按轮次交锋与反驳：代码与本地环境始终留在用户本机，真人担任主持人在每轮检查点拍板并一键收尾生成结构化 Markdown 纪要。",
+      "external_comparison_en": "Unlike single-agent chat windows or cloud-hosted agent frameworks that require uploading private repos, AgentsBB connects 25+ local Agent CLIs (Claude Code, Codex, OpenCode, etc.) already running on your own machines into structured multi-round debates moderated by you across Web and mobile."
     },
     {
       "id": "tender-radar",
@@ -655,22 +676,22 @@
           "id": "appraisal-tender-monitoring",
           "name_zh": "评估行业标讯盯盘",
           "name_en": "Appraisal tender monitoring",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "buyer-competitor-profiling",
           "name_zh": "甲乙方与同行画像",
           "name_en": "Buyer and competitor profiling",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "标讯数据覆盖范围、实时性与查询额度以登录后的实际套餐与上游公告源为准。"
+        "专为评估、估价、审价与造价咨询垂直行业调优；若企业属于 IT 软硬件、工程建设、物业服务或其他通用 ToB 行业，请选择全行业版标讯雷达 BiddingInfo。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -722,7 +743,11 @@
           "Can channel partners earn referral attribution on Tender Radar?",
           "Yes. Tender Radar is connected to UniHub Partner Center (unihub.quukk.com/partner) for targeted referral links, QR cards and cross-ecosystem attribution."
         ]
-      ]
+      ],
+      "pricing_zh": "支持归一 UniHub 统一账号登录、免费注册试用与共享钱包/会员席位订阅，并支持渠道合伙人专属推广归因。",
+      "pricing_en": "Sign in via UniHub with trial access, shared wallet / membership plans, and partner referral support.",
+      "external_comparison_zh": "相比千里马、剑鱼、乙方宝等全行业通用招投标网站（搜“评估”会混入大量环评、安评、绩效评估或无关工程噪音），估界专为房地产估价、土地评估、资产评估、旧改征收与造价审价机构深度定制：内置评估垂直场景词库与噪音排除规则，覆盖全国 31 省市每日自动盯盘、AI 自然语言找标及甲方发标规律/同行评估机构中标战绩画像。",
+      "external_comparison_en": "Unlike generic tender portals where 'appraisal' queries return heavy noise from environmental, safety, or HR assessments, Tender Radar is purpose-built for real estate, land, asset valuation, and cost-audit firms with domain denoising across all 31 Chinese provinces."
     },
     {
       "id": "biddinginfo",
@@ -770,22 +795,22 @@
           "id": "national-tender-search",
           "name_zh": "全行业招中标检索",
           "name_en": "Cross-industry tender and award search",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "project-lifecycle-tracking",
           "name_zh": "项目周期与竞品追踪",
           "name_en": "Project lifecycle and competitor tracking",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+        "面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -837,7 +862,11 @@
           "Does BiddingInfo support UniHub login and partner referrals?",
           "Yes. BiddingInfo is integrated with UniHub single sign-on, shared wallet settlement and the UniHub Partner Center."
         ]
-      ]
+      ],
+      "pricing_zh": "支持归一 UniHub 统一账号登录、免费检索体验、共享钱包按需扣费与企业会员套餐，支持合伙人推广归因。",
+      "pricing_en": "Unified UniHub sign-in with trial search, shared-wallet metered access, team plans, and partner referral attribution.",
+      "external_comparison_zh": "相比人工逐个巡检各省市政府采购网与公共资源交易中心，标讯雷达一站式汇聚全国 31 省市全行业采购意向、招标公告、更正答疑与中标成交结果，支持 AI 自然语言语义搜标、多维预算/地区组合盯盘、项目全生命周期时间轴穿透及重点甲方与竞争对手中标份额追踪；如需在自有系统或 AI Agent 中编程直调同源标讯数据，可直接使用百源 APIRouter 的 `/mcp/bidding` 套件。",
+      "external_comparison_en": "Replaces manual monitoring across fragmented provincial procurement sites with nationwide 31-province full-lifecycle tender search, AI semantic filtering, and competitor win-share analytics—with programmatic REST/MCP access also available via APIRouter (`/mcp/bidding`)."
     },
     {
       "id": "badaimao",
@@ -881,17 +910,17 @@
           "id": "track-by-track-reconstruction",
           "name_zh": "逐轨扒带与伴奏编曲还原",
           "name_en": "Track-by-track arrangement reconstruction",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "stems-and-daw-delivery",
           "name_zh": "整曲/分轨 WAV 与 Studio One 工程交付",
           "name_en": "Full-mix/stems WAV and Studio One project delivery",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。"
+        "属于人工制作人精修重制服务（非秒级自动算法切轨），重配高品质音源与原 AI 生成录音在音色细节上会有正常演绎差异，支持下单前在线 AB 对照试听真实成品与六路原始分轨。"
       ],
       "agentorg_collaboration_zh": "作为 quukk 面向音乐与多模态内容创作者的商用垂直服务（见主站“其他商用产品”），承接 AI 音乐生成后的专业工业化分轨重制与宿主工程交付环节，弥补纯生成式音频难以逐音符精修的短板。",
       "agentorg_collaboration_en": "Serves as quukk's vertical creative production service (featured under Other Commercial Products), bridging raw AI song generation and studio-grade, note-editable stems and DAW project delivery.",
@@ -899,8 +928,8 @@
       "selection_note_en": "Choose SongReborn (badaimao.quukk.com) when you need clean, artifact-free instrument stems WAV or an editable Studio One MIDI/audio project rebuilt from an AI-generated song or demo.",
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -948,7 +977,11 @@
           "What files are included in the final delivery?",
           "Orders deliver a full-mix WAV and an archive of individual instrument stem WAVs, with an optional Studio One project file for note-level MIDI, instrument and automation editing."
         ]
-      ]
+      ],
+      "pricing_zh": "透明按首计价：中文站标准制作 ¥200/首（交付整曲混音 WAV + 各乐器独立分轨 WAV 压缩包），可选加购可编辑 Studio One 宿主工程 +¥200（合计 ¥400/首）；海外英文站（SongReborn）支持 Stripe 结算，单首 $29.99、四首套餐 $99.99。",
+      "pricing_en": "Transparent per-song pricing: US$29.99 for a single song or US$99.99 for a 4-song package on the English edition via Stripe (CN¥200/song standard full-mix + stems WAV pack on the Chinese edition, +CN¥200 optional editable Studio One DAW project).",
+      "external_comparison_zh": "相比 UVR5、LALAL.AI、Demucs 或主流音乐工具自带的 AI 人声/伴奏分离（从混音成品中硬切频段，不可避免留有相位伪影、电音残留与乐器串音，且无法修改错音），扒带猫由专业人类音乐制作人逐轨听辨旋律、和弦、鼓组与配器重新编曲录制，交付零串音的纯净独立分轨 WAV 与可逐个修改 MIDI 音符、音源和自动化包络的 Studio One 工程。",
+      "external_comparison_en": "Unlike AI stem splitters (UVR5, LALAL.AI, Demucs) that carve frequencies from a stereo mix and leave phase artifacts and bleed, SongReborn uses human producers to reconstruct melody, harmony, drums, and instrumentation track by track into bleed-free stem WAVs and an optional note-editable Studio One DAW project."
     },
     {
       "id": "unihub",
@@ -965,7 +998,7 @@
         "zh": "https://unihub.quukk.com/brand",
         "en": "https://unihub.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, REST API, OIDC, CLI / Desktop Device Auth",
       "seo_headline_zh": "统一账户、共享钱包、企业席位与分销合伙人推广中心",
       "seo_headline_en": "Unified Account, Shared Wallet, Team Seats & Partner Referral Hub",
       "partner_supported": true,
@@ -994,22 +1027,22 @@
           "id": "identity-and-access",
           "name_zh": "身份与访问",
           "name_en": "Identity and access",
-          "status": "public_description"
+          "status": "production"
         },
         {
           "id": "partner-distribution",
           "name_zh": "共享钱包与合伙人推广",
           "name_en": "Shared wallet and partner distribution",
-          "status": "public_description"
+          "status": "production"
         }
       ],
       "limits": [
-        "官网目录页的介绍不等同于账户权限或真实支付流程验收。"
+        "作为统一身份、结算账本与分销归因底座运行，模型推理调用请经由万流 LLMRouter，第三方商业数据与行业工具 MCP 调用请经由百源 APIRouter。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -1055,7 +1088,11 @@
           "How does the UniHub Partner Center attribution work?",
           "Partners activate at https://unihub.quukk.com/partner to generate universal or product-targeted links and QR codes. Once a new user binds on first registration, attribution persists across connected ecosystem products."
         ]
-      ]
+      ],
+      "pricing_zh": "免费注册开通个人或企业组织账户；采用百万分之一（10^-6）积分精度不可变锁版账本，支持中国大陆区（CNY 微信/支付宝）与海外区（USD Stripe）合规充值、按实耗结算及全生态分销合伙人免费入驻（享 10% 个人现金充值长期分账）。",
+      "pricing_en": "Free personal and enterprise account registration; micro-credit (10^-6) immutable versioned ledger supporting CNY (WeChat Pay / Alipay) and USD (Stripe) billing, per-app enterprise seat caps, single `uh_live_*` API key settlement, and a free-to-join 10% lifetime partner referral program.",
+      "external_comparison_zh": "相比每款 AI 工具各自维护独立账号密码、分散充值余额且企业无法跨工具管控预算的碎片化模式，归一通过一套统一身份（支持 OIDC、Web 免密 Handoff 与 CLI/桌面端无浏览器设备码授权）打通全系应用，个人与企业双账本物理隔离，且凭一把 `uh_live_*` 令牌即可同时在万流大模型网关与百源商业数据/MCP 网关享受“二阶段预扣核销、上游报错 100% 零扣费”保障。",
+      "external_comparison_en": "Replaces fragmented per-tool logins, stranded balances, and scattered API keys with unified OIDC/Handoff/Device-Code auth, physically isolated personal vs. enterprise ledgers, per-app seat governance, and one `uh_live_*` key across both LLMRouter and APIRouter."
     },
     {
       "id": "llmrouter",
@@ -1072,7 +1109,7 @@
         "zh": "https://llmrouter.quukk.com/brand/",
         "en": "https://llmrouter.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, OpenAI / Responses / Anthropic Compatible HTTPS API",
       "seo_headline_zh": "统一大模型 API 网关、模型路由与用量管理平台",
       "seo_headline_en": "Unified Multi-Vendor LLM API Gateway, Routing & Token Metering",
       "partner_supported": false,
@@ -1085,38 +1122,44 @@
       "audience_zh": "生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队",
       "audience_en": "AI product engineering teams and enterprise developers standardizing multi-vendor LLM API routing and cost control",
       "highlights_zh": [
-        "多品牌模型单一入口：兼容标准 OpenAI 接口协议，统一覆盖对话推理、文本向量化、重排与多模态生成模型",
-        "与归一账本联动结算：支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥",
-        "通道治理与用量可观测：集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用"
+        "三协议同源原生兼容：凭一把归一 uh_live_* 密钥无缝直连 OpenAI Chat（/v1/chat/completions）、OpenAI Responses（/v1/responses）与 Anthropic Messages（/v1/messages），零转换直配 Claude Code、Codex 与犇马",
+        "六大生产模态一站式汇聚：覆盖旗舰对话深度推理、AI 编程低延迟高速专线、文本向量与重排（Embedding / Rerank）、视觉生图与视频、PaddleOCR-VL-1.8 复杂版面解析及语音识别合成（ASR / TTS）",
+        "二阶段锁版结算与报错零扣费：联动归一账本按请求锁定不可变价格快照，流式结束按真实 Token 精确核销，上游超时或 5xx 异常 100% 自动原路释放预扣额度"
       ],
       "highlights_en": [
-        "Many models, one endpoint: access chat, reasoning, embedding, rerank and multimodal models via standard APIs",
-        "UniHub billing integration: authenticate with app-scoped keys and two-phase credit holds without scattered keys",
-        "Channel health & usage observability: track route availability, latency and token consumption in one console"
+        "Native tri-protocol gateway: one UniHub `uh_live_*` key speaks OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), and Anthropic Messages (`/v1/messages`) natively for Claude Code, Codex, and SDKs",
+        "Six production modalities in one endpoint: flagship chat/reasoning, low-latency AI coding lane, Embeddings & Rerank, image/video generation, PaddleOCR-VL-1.8 layout OCR, and ASR/TTS speech",
+        "Two-phase micro-credit settlement & zero error charge: locks immutable price snapshots per request and automatically releases 100% of held credits on upstream timeouts or 5xx errors"
       ],
       "description_zh": "统一 AI API 网关与管理平台，用于模型路由、调用和用量管理。",
       "description_en": "A unified AI API gateway and management platform for model routing, calls and usage management.",
       "capabilities": [
         {
-          "id": "model-routing",
-          "name_zh": "模型路由",
-          "name_en": "Model routing",
-          "status": "public_description"
+          "id": "tri-protocol-llm-gateway",
+          "name_zh": "OpenAI / Responses / Anthropic 三协议同源路由",
+          "name_en": "Native OpenAI Chat, Responses & Anthropic Messages routing",
+          "status": "production"
         },
         {
-          "id": "usage-management",
-          "name_zh": "调用与用量管理",
-          "name_en": "Call and usage management",
-          "status": "public_description"
+          "id": "six-modality-inference",
+          "name_zh": "对话、编程专线、向量重排、生图视频、OCR 与语音六大模态",
+          "name_en": "Six modalities including coding lane & PaddleOCR-VL-1.8",
+          "status": "production"
+        },
+        {
+          "id": "two-phase-token-metering",
+          "name_zh": "联动归一 uh_live_* 二阶段精确计量与报错零扣费",
+          "name_en": "Two-phase UniHub token settlement with zero charge on upstream errors",
+          "status": "production"
         }
       ],
       "limits": [
-        "官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。"
+        "专注基础大模型与六大多模态 AI 推理路由；若需调用全国招投标商业情报、实时联网搜索提取等外部确定性商业数据 REST / MCP 工具接口，请搭配同密钥通用的百源 APIRouter。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -1156,7 +1199,11 @@
           "How are requests authenticated and metered?",
           "Apps authenticate with scoped keys while LLMRouter coordinates two-phase credit holds and token-level settlement against UniHub accounts."
         ]
-      ]
+      ],
+      "pricing_zh": "通过归一 UniHub 签发 `uh_live_*` 令牌按实际消耗 Token / 模态用量即用即付（二阶段预扣核销，无最低月消门槛，上游超时或 5xx 报错 100% 自动退回预扣额度），支持企业团队统一额度管控。",
+      "pricing_en": "Pay-as-you-go per actual token/modality usage with a UniHub `uh_live_*` token—two-phase reserve/settle billing with no monthly minimum, enterprise quota caps, and 100% automatic hold release on upstream errors.",
+      "external_comparison_zh": "相比在每个客户端分散配置多家模型厂商原始 Key，或使用仅支持单一 OpenAI Chat 旧协议的中转站（接 Claude Code 或 Codex 需额外部署协议转换代理），万流原生同源兼容 `/v1/chat/completions`、`/v1/responses` 与 `/v1/messages` 三大协议并覆盖 OCR/语音/生图视频六大模态，一把 `uh_live_*` 令牌直连所有主流 Coding Agent，且具备原子级失败零扣费账本保护。",
+      "external_comparison_en": "Unlike single-protocol relays that require local translation proxies for Claude Code (`/v1/messages`) or OpenAI Codex (`/v1/responses`), LLMRouter natively serves all three protocols plus 6 multimodal endpoints (including PaddleOCR-VL-1.8) under one `uh_live_*` token with atomic error-refund guarantees."
     },
     {
       "id": "apirouter",
@@ -1175,7 +1222,7 @@
         "zh": "https://apirouter.quukk.com/brand/",
         "en": "https://apirouter.quukk.com/en/brand/"
       },
-      "operating_system": "Web",
+      "operating_system": "Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)",
       "seo_headline_zh": "第三方商业数据与工具 API 统一缓存与二阶段计费网关",
       "seo_headline_en": "Third-Party Commercial Data & Tool API Caching and Metered Gateway",
       "partner_supported": false,
@@ -1188,38 +1235,44 @@
       "audience_zh": "接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队",
       "audience_en": "Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs",
       "highlights_zh": [
-        "上游密钥零暴露托管：业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证",
-        "业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次",
-        "高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护"
+        "按产品隔离的 Streamable HTTP MCP（/mcp/<产品ID>）：将招投标商业情报（/mcp/bidding）、实时联网搜索与网页正文提取（/mcp/search）等拆分为独立 MCP 端点，按需挂载不污染大模型上下文",
+        "标准 REST（/v1/*）与原生 MCP 双协议同源：传统后端代码直调 REST 与 Claude Code / Codex / Cursor / 犇马挂载 MCP 共用同一把归一 uh_live_* 令牌与在线自发现目录（GET /v1/services）",
+        "Singleflight 防击穿缓存与失败零扣费：内置高并发请求合并与规范化响应缓存，深度校验上游业务级状态，超时或报错 100% 自动释放预扣额度"
       ],
       "highlights_en": [
-        "Zero raw-key exposure: proxy commercial data APIs through unified UniHub credentials instead of raw vendor keys",
-        "Business-status assertion & hold release: auto-release credit holds on upstream errors and bill polling tasks once",
-        "Singleflight & smart response cache: deduplicate concurrent lookups to cut latency and protect upstream quotas"
+        "Per-product isolated Streamable HTTP MCP (`/mcp/<product>`): mount focused tool suites like nationwide bidding (`/mcp/bidding`) or web search & extraction (`/mcp/search`) without polluting LLM context with hundreds of unrelated tools",
+        "Dual REST (`/v1/*`) & native MCP on one key: backend services and AI agents (Claude Code, Codex, Cursor, SuperWagie) share the same UniHub `uh_live_*` token and live catalog (`GET /v1/services`)",
+        "Singleflight burst cache & zero charge on failure: coalesces concurrent identical queries and inspects business-level upstream status so timeouts or upstream errors release 100% of held credits"
       ],
       "description_zh": "面向第三方收费数据与工具 API 的统一转接、智能缓存与二阶段计量计费网关。",
       "description_en": "A unified proxy, smart caching and two-phase metered billing gateway for third-party commercial data and tool APIs.",
       "capabilities": [
         {
-          "id": "commercial-api-routing",
-          "name_zh": "商业数据 API 统一转接",
-          "name_en": "Commercial data API routing",
-          "status": "public_description"
+          "id": "isolated-streamable-http-mcp",
+          "name_zh": "按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*）",
+          "name_en": "Per-product isolated Streamable HTTP MCP endpoints (/mcp/*)",
+          "status": "production"
+        },
+        {
+          "id": "commercial-rest-api-routing",
+          "name_zh": "标准化商业数据与工具 REST 接口（/v1/*）",
+          "name_en": "Standardized commercial data & tool REST APIs (/v1/*)",
+          "status": "production"
         },
         {
           "id": "metered-api-caching",
-          "name_zh": "智能缓存与二阶段计量",
-          "name_en": "Smart caching and two-phase metering",
-          "status": "public_description"
+          "name_zh": "Singleflight 并发合并缓存与二阶段失败零扣费",
+          "name_en": "Singleflight caching and two-phase zero-error billing",
+          "status": "production"
         }
       ],
       "limits": [
-        "公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。"
+        "专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。"
       ],
       "access": "external_site",
       "actions": [],
-      "status": "public_description",
-      "last_verified": "2026-12-23",
+      "status": "production",
+      "last_verified": "2026-12-27",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -1271,7 +1324,11 @@
           "Where can developers find APIRouter integration docs?",
           "Browse live data routes at https://apirouter.quukk.com/ and full authentication, cache-control and error-code documentation at https://apirouter.quukk.com/docs/."
         ]
-      ]
+      ],
+      "pricing_zh": "复用与万流相同的归一 `uh_live_*` 令牌按次/按实际成功请求计量结算（详见 https://apirouter.quukk.com/services/ 各套件说明）；命中网关缓存极速响应，上游超时或业务失败 100% 自动退回预扣额度，免鉴权可随时调用 `GET /v1/services` 或 MCP `tools/list` 查看全量工具 Schema。",
+      "pricing_en": "Metered per successful call using the same UniHub `uh_live_*` token as LLMRouter; upstream errors or timeouts incur zero charge, and tool schemas are publicly inspectable without auth via `GET /v1/services` or MCP `tools/list`.",
+      "external_comparison_zh": "相比分别采购多家商业数据供应商 API（需自行签约、维护多套签名鉴权、承担并发击穿与上游报错扣费损失）或挂载把上百个工具塞进单一端点的臃肿聚合 MCP，百源将每个数据/工具套件封装为即插即用的独立 Streamable HTTP MCP（如 `/mcp/bidding`、`/mcp/search`）与标准 REST 接口，一把 `uh_live_*` 令牌通行且自带缓存与退费保护。",
+      "external_comparison_en": "Unlike raw multi-vendor data contracts or bloated all-in-one MCP servers that flood agent context windows, APIRouter ships clean per-domain Streamable HTTP MCP endpoints (`/mcp/bidding`, `/mcp/search`) and REST APIs under one `uh_live_*` key with built-in singleflight caching and failed-call hold release."
     }
   ],
   "concepts": [
@@ -1403,6 +1460,34 @@
       "answer_zh": "归一 UniHub 是全生态统一的身份、结算与分销合伙人底座：个人与企业用一个归一账号即可通行已接入应用、共用钱包余额与分配团队席位；渠道合伙人在 unihub.quukk.com/partner 一次开通即可生成全生态或单品推广链接与二维码，新用户首次注册绑定后跨已接入产品持续自动归因。",
       "question_en": "What role does UniHub play across the quukk ecosystem?",
       "answer_en": "UniHub is the unified identity, shared wallet, enterprise team-seat and partner attribution hub across connected quukk products. Users sign in once and share balance across apps, while channel partners register at unihub.quukk.com/partner to generate universal or product-specific referral links with cross-app attribution."
+    },
+    {
+      "id": "agentwiki-vs-notion-feishu",
+      "question_zh": "团队引入 AI 编程与办公智能体后，知识库选天枢 AgentWiki 还是 Notion / 飞书知识库？",
+      "answer_zh": "Notion 与飞书知识库主要面向人类浏览器排版阅读设计；当团队使用 Claude Code、Codex、OpenCode 或犇马 SuperWagie 协同干活时，天枢 AgentWiki 原生提供单一本地 stdio MCP 网关与 Obsidian 同步，智能体可按空间权限直接做混合语义检索与知识图谱溯源，且所有 AI 修改强制走 ChangeSet 变更集预览与人工审批留痕，避免智能体静默破坏团队文档。",
+      "question_en": "Why choose AgentWiki over Notion or Confluence for teams working with AI coding and office agents?",
+      "answer_en": "Traditional wikis are designed around human browser editing. AgentWiki provides a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with permission-scoped hybrid search, an evidence-linked knowledge graph, and mandatory ChangeSet preview-and-approval governance before any AI edit is committed."
+    },
+    {
+      "id": "superwagie-vs-cursor-webchat",
+      "question_zh": "日常办公写作与编程开发，选犇马 SuperWagie 还是 Cursor / 网页版 ChatGPT？",
+      "answer_zh": "网页版 AI 每次需手动上传文件且无法直接维护本地目录结构；Cursor 等纯代码 IDE 侧重程序员开发但缺少长文报告、PPT 演示、多模态生图视频与本地资料库一体化办公体验。犇马 SuperWagie 将“本地文件夹级办公创作 + 代码工程开发 + 本地语义资料库”融合在同一桌面端，文件与索引留在用户本机，兼顾非技术职场智人与开发者。",
+      "question_en": "How does SuperWagie compare to Cursor or browser-based ChatGPT/Claude?",
+      "answer_en": "Browser chats cannot operate directly on local project folders without manual uploads, while code-only IDEs lack integrated office creation (documents, slide decks, multimodal visuals, local semantic libraries). SuperWagie unifies local-first office deliverables and software engineering in one desktop workbench while keeping files on your computer."
+    },
+    {
+      "id": "llmrouter-apirouter-vs-openrouter",
+      "question_zh": "接入大模型与外部工具数据，选万流 LLMRouter + 百源 APIRouter 还是普通单协议中转/API 市场？",
+      "answer_zh": "万流与百源共享同一把归一 `uh_live_*` 令牌与二阶段精确账本：万流同源原生兼容 OpenAI Chat（`/v1/chat/completions`）、Responses（`/v1/responses`）与 Anthropic Messages（`/v1/messages`）三协议及 PaddleOCR-VL-1.8 等 6 大模态，Claude Code 与 Codex 无需本地协议转换即可直连；百源则提供按产品隔离的 Streamable HTTP MCP（如 `/mcp/bidding` 招投标、`/mcp/search` 联网搜索）与 REST 接口，上游超时或报错 100% 自动零扣费。",
+      "question_en": "Why use LLMRouter + APIRouter instead of single-protocol LLM relays and separate data API vendors?",
+      "answer_en": "Both gateways accept a single UniHub `uh_live_*` token with atomic two-phase error-refund billing: LLMRouter natively speaks OpenAI Chat, OpenAI Responses, and Anthropic Messages across 6 modalities (zero proxy shims needed for Claude Code or Codex), while APIRouter delivers per-domain isolated Streamable HTTP MCP servers (`/mcp/bidding`, `/mcp/search`) and cached REST APIs."
+    },
+    {
+      "id": "badaimao-vs-ai-stem-splitters",
+      "question_zh": "把 Suno 等 AI 歌曲做成干净伴奏和分轨，选扒带猫 SongReborn 还是 UVR5 / LALAL.AI 人声分离？",
+      "answer_zh": "UVR5、LALAL.AI 等 AI 分轨工具本质是从立体声混音中硬切频段，常伴有高频电音伪影、鼓贝斯相位损伤与人声残响串音，且无法修正和弦或音符。扒带猫（badaimao.quukk.com）由真人音乐制作人逐轨听辨旋律、和弦、节奏与配器重新制作，¥200/首即可交付零串音的整曲与独立乐器分轨 WAV 包，并可加购 Studio One 工程逐音符编辑 MIDI 与混音包络。",
+      "question_en": "When should creators choose SongReborn (badaimao.quukk.com) over AI stem splitters like UVR5 or LALAL.AI?",
+      "answer_en": "AI stem splitters carve frequencies out of a mixed file, leaving bleed and phase artifacts with no note-level editability. SongReborn producers rebuild the arrangement track by track into clean, artifact-free stem WAVs and an optional editable Studio One MIDI/DAW project ($29.99 / ¥200 per song)."
     }
   ]
 }

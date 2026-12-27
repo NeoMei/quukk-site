@@ -20,6 +20,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
   <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" href="/products/index.md">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
@@ -106,7 +107,7 @@
         "https://www.superwagie.com/",
         "https://www.xuangene.com/"
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "WebSite",
@@ -121,7 +122,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "CollectionPage",
@@ -130,7 +131,7 @@
       "name": "quukk 全系 11 款产品列表与推广目录｜智能组织 AI 办公、团队知识库、标讯雷达与大模型网关",
       "description": "quukk 全系 11 款 AI 与企业垂直应用总览：涵盖犇马 SuperWagie、天枢 AgentWiki、璇玑 XuanGene、灵犀 Knowisp、虾说 AgentsBB、估界 Tender Radar、标讯雷达 BiddingInfo、扒带猫 SongReborn，以及归一 UniHub、万流 LLMRouter、百源 APIRouter。",
       "inLanguage": "zh-CN",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       },
@@ -297,7 +298,7 @@
           "name": "quukk 旗下目前有哪些产品？分别解决什么业务需求？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "quukk 当前提供 11 款在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。"
+            "text": "quukk 当前提供 11 款正式在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。"
           }
         },
         {
@@ -334,6 +335,46 @@
         },
         {
           "@type": "Question",
+          "name": "归一 UniHub 在 quukk 全系产品中承担什么角色？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "归一 UniHub 是全生态统一的身份、结算与分销合伙人底座：个人与企业用一个归一账号即可通行已接入应用、共用钱包余额与分配团队席位；渠道合伙人在 unihub.quukk.com/partner 一次开通即可生成全生态或单品推广链接与二维码，新用户首次注册绑定后跨已接入产品持续自动归因。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "团队引入 AI 编程与办公智能体后，知识库选天枢 AgentWiki 还是 Notion / 飞书知识库？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Notion 与飞书知识库主要面向人类浏览器排版阅读设计；当团队使用 Claude Code、Codex、OpenCode 或犇马 SuperWagie 协同干活时，天枢 AgentWiki 原生提供单一本地 stdio MCP 网关与 Obsidian 同步，智能体可按空间权限直接做混合语义检索与知识图谱溯源，且所有 AI 修改强制走 ChangeSet 变更集预览与人工审批留痕，避免智能体静默破坏团队文档。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日常办公写作与编程开发，选犇马 SuperWagie 还是 Cursor / 网页版 ChatGPT？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "网页版 AI 每次需手动上传文件且无法直接维护本地目录结构；Cursor 等纯代码 IDE 侧重程序员开发但缺少长文报告、PPT 演示、多模态生图视频与本地资料库一体化办公体验。犇马 SuperWagie 将“本地文件夹级办公创作 + 代码工程开发 + 本地语义资料库”融合在同一桌面端，文件与索引留在用户本机，兼顾非技术职场智人与开发者。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "接入大模型与外部工具数据，选万流 LLMRouter + 百源 APIRouter 还是普通单协议中转/API 市场？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "万流与百源共享同一把归一 `uh_live_*` 令牌与二阶段精确账本：万流同源原生兼容 OpenAI Chat（`/v1/chat/completions`）、Responses（`/v1/responses`）与 Anthropic Messages（`/v1/messages`）三协议及 PaddleOCR-VL-1.8 等 6 大模态，Claude Code 与 Codex 无需本地协议转换即可直连；百源则提供按产品隔离的 Streamable HTTP MCP（如 `/mcp/bidding` 招投标、`/mcp/search` 联网搜索）与 REST 接口，上游超时或报错 100% 自动零扣费。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把 Suno 等 AI 歌曲做成干净伴奏和分轨，选扒带猫 SongReborn 还是 UVR5 / LALAL.AI 人声分离？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UVR5、LALAL.AI 等 AI 分轨工具本质是从立体声混音中硬切频段，常伴有高频电音伪影、鼓贝斯相位损伤与人声残响串音，且无法修正和弦或音符。扒带猫（badaimao.quukk.com）由真人音乐制作人逐轨听辨旋律、和弦、节奏与配器重新制作，¥200/首即可交付零串音的整曲与独立乐器分轨 WAV 包，并可加购 Studio One 工程逐音符编辑 MIDI 与混音包络。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "经销商推广归因与企业统一账号如何运作？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -354,7 +395,7 @@
       "url": "https://www.quukk.com/products/superwagie.html",
       "sameAs": "https://www.superwagie.com/",
       "applicationCategory": "AI application",
-      "operatingSystem": "macOS, Windows, Linux",
+      "operatingSystem": "macOS (Apple Silicon), Windows 10/11 (x64)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -371,10 +412,11 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
-      }
+      },
+      "softwareVersion": "v2.8.10"
     },
     {
       "@type": "SoftwareApplication",
@@ -388,7 +430,7 @@
       "url": "https://www.quukk.com/products/agentwiki.html",
       "sameAs": "https://agentwiki.quukk.com/",
       "applicationCategory": "AI application",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, Local stdio MCP Gateway (macOS / Linux / Windows), Obsidian Plugin",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -405,7 +447,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -422,7 +464,7 @@
       "url": "https://www.quukk.com/products/xuanji.html",
       "sameAs": "https://www.xuangene.com/",
       "applicationCategory": "AI application",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web Studio + Cross-Platform Runners (Windows, Linux, macOS)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -439,7 +481,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -457,7 +499,7 @@
       "url": "https://www.quukk.com/products/knowisp.html",
       "sameAs": "https://knowisp.quukk.com/",
       "applicationCategory": "AI application",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, Enterprise On-Premises / Private Intranet Deployment",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -474,7 +516,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -493,7 +535,7 @@
       "url": "https://www.quukk.com/products/agentbb.html",
       "sameAs": "https://agentsbb.quukk.com/",
       "applicationCategory": "AI application",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, WeChat Mini Program, Local Agent CLI Bridge (macOS / Linux / Windows)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -510,7 +552,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -546,7 +588,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -582,7 +624,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -618,7 +660,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -635,7 +677,7 @@
       "url": "https://www.quukk.com/products/unihub.html",
       "sameAs": "https://unihub.quukk.com/",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, REST API, OIDC, CLI / Desktop Device Auth",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -652,7 +694,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -669,7 +711,7 @@
       "url": "https://www.quukk.com/products/llmrouter.html",
       "sameAs": "https://llmrouter.quukk.com/",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, OpenAI / Responses / Anthropic Compatible HTTPS API",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -680,13 +722,14 @@
         "audienceType": "生态内各 AI 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 API 的企业技术团队"
       },
       "featureList": [
-        "模型路由",
-        "调用与用量管理"
+        "OpenAI / Responses / Anthropic 三协议同源路由",
+        "对话、编程专线、向量重排、生图视频、OCR 与语音六大模态",
+        "联动归一 uh_live_* 二阶段精确计量与报错零扣费"
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -705,7 +748,7 @@
       "url": "https://www.quukk.com/products/apirouter.html",
       "sameAs": "https://apirouter.quukk.com/",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -716,13 +759,14 @@
         "audienceType": "接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队"
       },
       "featureList": [
-        "商业数据 API 统一转接",
-        "智能缓存与二阶段计量"
+        "按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*）",
+        "标准化商业数据与工具 REST 接口（/v1/*）",
+        "Singleflight 并发合并缓存与二阶段失败零扣费"
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -1155,7 +1199,7 @@
             </div>
           </div>
         </article>
-        <article id="prod-llmrouter" class="catalog-card" data-product-card data-category="support" data-partner="false" data-search="llmrouter 万流 llmrouter llmrouter 万流 llmrouter 统一大模型 api 网关 · 路由与计量 以单一标准接口汇聚多家主流大模型，集中完成智能路由、调用鉴权与精细化 token 用量核算。 生态内各 ai 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 api 的企业技术团队 多品牌模型单一入口：兼容标准 openai 接口协议，统一覆盖对话推理、文本向量化、重排与多模态生成模型 与归一账本联动结算：支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥 通道治理与用量可观测：集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用 llmrouter.quukk.com">
+        <article id="prod-llmrouter" class="catalog-card" data-product-card data-category="support" data-partner="false" data-search="llmrouter 万流 llmrouter llmrouter 万流 llmrouter 统一大模型 api 网关 · 路由与计量 以单一标准接口汇聚多家主流大模型，集中完成智能路由、调用鉴权与精细化 token 用量核算。 生态内各 ai 应用研发团队、需要标准兼容接口统一接入与治理多品牌大模型 api 的企业技术团队 三协议同源原生兼容：凭一把归一 uh_live_* 密钥无缝直连 openai chat（/v1/chat/completions）、openai responses（/v1/responses）与 anthropic messages（/v1/messages），零转换直配 claude code、codex 与犇马 六大生产模态一站式汇聚：覆盖旗舰对话深度推理、ai 编程低延迟高速专线、文本向量与重排（embedding / rerank）、视觉生图与视频、paddleocr-vl-1.8 复杂版面解析及语音识别合成（asr / tts） 二阶段锁版结算与报错零扣费：联动归一账本按请求锁定不可变价格快照，流式结束按真实 token 精确核销，上游超时或 5xx 异常 100% 自动原路释放预扣额度 llmrouter.quukk.com">
           <div class="catalog-card-head">
             <div class="catalog-identity">
               <img class="catalog-logo" src="/assets/llmrouter-confluence.svg" alt="万流 LLMRouter 标志" width="42" height="42" loading="lazy">
@@ -1173,7 +1217,7 @@
           </div>
           <div class="catalog-highlights-wrap">
             <span class="catalog-field-label">核心卖点</span>
-            <ul class="catalog-highlights"><li><strong>多品牌模型单一入口：</strong><span>兼容标准 OpenAI 接口协议，统一覆盖对话推理、文本向量化、重排与多模态生成模型</span></li><li><strong>与归一账本联动结算：</strong><span>支持应用级密钥鉴权与预扣结算机制，免除在每个业务工具中分散配置上游密钥</span></li><li><strong>通道治理与用量可观测：</strong><span>集中追踪各模型路由状态、响应耗时与调用明细，保障生产环境稳定调用</span></li></ul>
+            <ul class="catalog-highlights"><li><strong>三协议同源原生兼容：</strong><span>凭一把归一 uh_live_* 密钥无缝直连 OpenAI Chat（/v1/chat/completions）、OpenAI Responses（/v1/responses）与 Anthropic Messages（/v1/messages），零转换直配 Claude Code、Codex 与犇马</span></li><li><strong>六大生产模态一站式汇聚：</strong><span>覆盖旗舰对话深度推理、AI 编程低延迟高速专线、文本向量与重排（Embedding / Rerank）、视觉生图与视频、PaddleOCR-VL-1.8 复杂版面解析及语音识别合成（ASR / TTS）</span></li><li><strong>二阶段锁版结算与报错零扣费：</strong><span>联动归一账本按请求锁定不可变价格快照，流式结束按真实 Token 精确核销，上游超时或 5xx 异常 100% 自动原路释放预扣额度</span></li></ul>
           </div>
           <div class="catalog-card-foot">
             <div class="catalog-domain-bar">
@@ -1191,7 +1235,7 @@
             </div>
           </div>
         </article>
-        <article id="prod-apirouter" class="catalog-card" data-product-card data-category="support" data-partner="false" data-search="apirouter 百源 apirouter apirouter 百源 apirouter 百源 apirouter apirouter 数据接口网关 商业数据与工具 api 统一计量网关 面向第三方收费商业数据与工具 api 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。 接入招投标大数据、企业工商情报等第三方收费 api 的行业 saas 应用与企业后端研发团队 上游密钥零暴露托管：业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证 业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次 高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护 apirouter.quukk.com">
+        <article id="prod-apirouter" class="catalog-card" data-product-card data-category="support" data-partner="false" data-search="apirouter 百源 apirouter apirouter 百源 apirouter 百源 apirouter apirouter 数据接口网关 商业数据与工具 api 统一计量网关 面向第三方收费商业数据与工具 api 的统一安全转接、高并发防击穿缓存与二阶段精确计费网关。 接入招投标大数据、企业工商情报等第三方收费 api 的行业 saas 应用与企业后端研发团队 按产品隔离的 streamable http mcp（/mcp/&lt;产品id&gt;）：将招投标商业情报（/mcp/bidding）、实时联网搜索与网页正文提取（/mcp/search）等拆分为独立 mcp 端点，按需挂载不污染大模型上下文 标准 rest（/v1/*）与原生 mcp 双协议同源：传统后端代码直调 rest 与 claude code / codex / cursor / 犇马挂载 mcp 共用同一把归一 uh_live_* 令牌与在线自发现目录（get /v1/services） singleflight 防击穿缓存与失败零扣费：内置高并发请求合并与规范化响应缓存，深度校验上游业务级状态，超时或报错 100% 自动释放预扣额度 apirouter.quukk.com">
           <div class="catalog-card-head">
             <div class="catalog-identity">
               <img class="catalog-logo" src="/assets/brand/apirouter/apirouter-symbol-color.svg" alt="百源 APIRouter 标志" width="42" height="42" loading="lazy">
@@ -1209,7 +1253,7 @@
           </div>
           <div class="catalog-highlights-wrap">
             <span class="catalog-field-label">核心卖点</span>
-            <ul class="catalog-highlights"><li><strong>上游密钥零暴露托管：</strong><span>业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证</span></li><li><strong>业务级成功断言与退费保护：</strong><span>深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次</span></li><li><strong>高并发合并与智能缓存：</strong><span>内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护</span></li></ul>
+            <ul class="catalog-highlights"><li><strong>按产品隔离的 Streamable HTTP MCP（/mcp/&lt;产品ID&gt;）：</strong><span>将招投标商业情报（/mcp/bidding）、实时联网搜索与网页正文提取（/mcp/search）等拆分为独立 MCP 端点，按需挂载不污染大模型上下文</span></li><li><strong>标准 REST（/v1/*）与原生 MCP 双协议同源：</strong><span>传统后端代码直调 REST 与 Claude Code / Codex / Cursor / 犇马挂载 MCP 共用同一把归一 uh_live_* 令牌与在线自发现目录（GET /v1/services）</span></li><li><strong>Singleflight 防击穿缓存与失败零扣费：</strong><span>内置高并发请求合并与规范化响应缓存，深度校验上游业务级状态，超时或报错 100% 自动释放预扣额度</span></li></ul>
           </div>
           <div class="catalog-card-foot">
             <div class="catalog-domain-bar">
@@ -1313,11 +1357,16 @@
         <p>汇总企业采购选型、多产品组合搭配与渠道经销商在推广过程中最常关心的核心边界问题。</p>
       </div>
       <div class="faq-list">
-        <article class="faq-item"><h3>quukk 旗下目前有哪些产品？分别解决什么业务需求？</h3><p>quukk 当前提供 11 款在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。</p></article>
+        <article class="faq-item"><h3>quukk 旗下目前有哪些产品？分别解决什么业务需求？</h3><p>quukk 当前提供 11 款正式在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。</p></article>
         <article class="faq-item"><h3>天枢 AgentWiki 与灵犀 Knowisp 有什么区别？企业该如何选择？</h3><p>天枢 AgentWiki 是面向项目过程的“人机协同读写知识库”，侧重人与智能体共同编辑 Markdown 页面、交接任务待办、查看知识图谱与追踪版本变更；灵犀 Knowisp 是面向规章制度、合同与手册档案的“企业文档溯源问答库”，侧重上传多格式参考资料、带原文段落引用（Citation）精准问答及基于出处生成初稿。两者常配合使用：灵犀查制度依据，天枢记项目交接。</p></article>
         <article class="faq-item"><h3>虾说 AgentsBB 与璇玑 XuanGene 有什么区别？</h3><p>虾说 AgentsBB 解决“开放议题的多视角圆桌讨论与跨端会商”，适合在方案未定型时让不同角色的人和本地/云端智能体分轮交锋、中途插话并提炼纪要；璇玑 XuanGene 解决“结构化工作流编排与审核调度”，适合把确定性的作业步骤、并行采集、质量复核、驳回返工分支与人工审批节点固化成可复用的流程图。</p></article>
         <article class="faq-item"><h3>估界 Tender Radar 与标讯雷达 BiddingInfo 有什么区别？</h3><p>估界（tender.quukk.com）垂直聚焦房地产估价、土地评估、资产评估与工程造价审价咨询机构，内置评估专业词库与非相关标讯去噪；标讯雷达（biddinginfo.quukk.com）覆盖全国全行业政企招投标与中标大数据，适合 IT 软硬件、工程建设、物业服务及各类 ToB 销售团队检索商机、查业主画像与盯竞争对手。</p></article>
         <article class="faq-item"><h3>万流 LLMRouter 与百源 APIRouter 有什么区别？</h3><p>万流 LLMRouter 是“统一大模型推理 API 网关”，用兼容 OpenAI 的标准接口聚合多家主流对话、推理、向量与多模态模型并按 Token 计量；百源 APIRouter 是“第三方商业数据与工具 API 计量网关”，用于安全代调招投标、企业工商等外部收费数据接口，提供上游密钥零暴露托管、并发合并缓存以及上游报错自动退费的二阶段计费保护。</p></article>
+        <article class="faq-item"><h3>归一 UniHub 在 quukk 全系产品中承担什么角色？</h3><p>归一 UniHub 是全生态统一的身份、结算与分销合伙人底座：个人与企业用一个归一账号即可通行已接入应用、共用钱包余额与分配团队席位；渠道合伙人在 unihub.quukk.com/partner 一次开通即可生成全生态或单品推广链接与二维码，新用户首次注册绑定后跨已接入产品持续自动归因。</p></article>
+        <article class="faq-item"><h3>团队引入 AI 编程与办公智能体后，知识库选天枢 AgentWiki 还是 Notion / 飞书知识库？</h3><p>Notion 与飞书知识库主要面向人类浏览器排版阅读设计；当团队使用 Claude Code、Codex、OpenCode 或犇马 SuperWagie 协同干活时，天枢 AgentWiki 原生提供单一本地 stdio MCP 网关与 Obsidian 同步，智能体可按空间权限直接做混合语义检索与知识图谱溯源，且所有 AI 修改强制走 ChangeSet 变更集预览与人工审批留痕，避免智能体静默破坏团队文档。</p></article>
+        <article class="faq-item"><h3>日常办公写作与编程开发，选犇马 SuperWagie 还是 Cursor / 网页版 ChatGPT？</h3><p>网页版 AI 每次需手动上传文件且无法直接维护本地目录结构；Cursor 等纯代码 IDE 侧重程序员开发但缺少长文报告、PPT 演示、多模态生图视频与本地资料库一体化办公体验。犇马 SuperWagie 将“本地文件夹级办公创作 + 代码工程开发 + 本地语义资料库”融合在同一桌面端，文件与索引留在用户本机，兼顾非技术职场智人与开发者。</p></article>
+        <article class="faq-item"><h3>接入大模型与外部工具数据，选万流 LLMRouter + 百源 APIRouter 还是普通单协议中转/API 市场？</h3><p>万流与百源共享同一把归一 `uh_live_*` 令牌与二阶段精确账本：万流同源原生兼容 OpenAI Chat（`/v1/chat/completions`）、Responses（`/v1/responses`）与 Anthropic Messages（`/v1/messages`）三协议及 PaddleOCR-VL-1.8 等 6 大模态，Claude Code 与 Codex 无需本地协议转换即可直连；百源则提供按产品隔离的 Streamable HTTP MCP（如 `/mcp/bidding` 招投标、`/mcp/search` 联网搜索）与 REST 接口，上游超时或报错 100% 自动零扣费。</p></article>
+        <article class="faq-item"><h3>把 Suno 等 AI 歌曲做成干净伴奏和分轨，选扒带猫 SongReborn 还是 UVR5 / LALAL.AI 人声分离？</h3><p>UVR5、LALAL.AI 等 AI 分轨工具本质是从立体声混音中硬切频段，常伴有高频电音伪影、鼓贝斯相位损伤与人声残响串音，且无法修正和弦或音符。扒带猫（badaimao.quukk.com）由真人音乐制作人逐轨听辨旋律、和弦、节奏与配器重新制作，¥200/首即可交付零串音的整曲与独立乐器分轨 WAV 包，并可加购 Studio One 工程逐音符编辑 MIDI 与混音包络。</p></article>
         <article class="faq-item"><h3>经销商推广归因与企业统一账号如何运作？</h3><p>已接入归一 UniHub 的产品共用同一套账号体系、共享钱包与企业席位管控；分销合伙人在 unihub.quukk.com/partner 自助开通即可获取专属邀请码、全生态通用链接、单品定向推广链接与可嵌头像二维码，新用户首次注册完成绑定后在全部已接入产品中自动持续归因。</p></article>
       </div>
     </section>

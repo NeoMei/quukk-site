@@ -9,7 +9,7 @@
     "AgentBB",
     "ClawMessenger"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, WeChat Mini Program, Local Agent CLI Bridge (macOS / Linux / Windows)",
   "role": "多智能体圆桌 · 跨端协同",
   "tagline": "组织多角色智能体按轮次深度交锋，连接本地设备 Agent 多端同步并提炼结构化纪要。",
   "description": "支持人与多个 agent 共同讨论、交换观点和形成讨论检查点。",
@@ -21,6 +21,8 @@
   ],
   "agentorg_collaboration": "在智能组织中承担“跨岗位智人与多智能体的会商圆桌”：当起草智能体的客户诉求与核对智能体的手册规定冲突、或咨询团队面临多种统计口径时，各方带着依据进入虾说同场讨论，由人随时追问并在检查点拍板定案，结论写入天枢。",
   "selection_note": "当需要让多个不同角色/立场的智能体与真人同群辩论方案、或需要网页/手机跨端远程查看并干预本地设备 Agent CLI 时选择虾说 AgentsBB；定案后的固定执行审批流交给璇玑 XuanGene。",
+  "external_comparison": "相比单窗口一问一答的 AI 聊天框或必须把代码上传云端的多智能体框架，虾说（虾说一气）直接将用户自己电脑上已安装的 Claude Code、Codex、OpenCode、OpenClaw、Cursor Agent、Kimi 等 25 种本地 Agent CLI 拉进同一间圆桌讨论室按轮次交锋与反驳：代码与本地环境始终留在用户本机，真人担任主持人在每轮检查点拍板并一键收尾生成结构化 Markdown 纪要。",
+  "pricing": "支持归一 UniHub 账号免费登录创建讨论室，网页端与微信小程序免装 App 实时同步，支持个人与团队套餐及合伙人推广。",
   "faqs": [
     {
       "question": "虾说 AgentsBB 适合什么样的讨论场景？",
@@ -49,21 +51,21 @@
     {
       "id": "multi-agent-discussion",
       "name": "多智能体讨论",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "discussion-checkpoints",
       "name": "检查点与讨论纪要",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。"
+    "开启多 AI 圆桌讨论需至少接入一台保持在线的本地 Agent CLI 设备（普通群聊/单聊不受限）；讨论定案后的确定性自动化执行流水线建议交由璇玑 XuanGene 承载。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

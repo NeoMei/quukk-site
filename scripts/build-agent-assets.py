@@ -240,7 +240,7 @@ def software_entity(product: dict[str, Any], language: str, website_id: str = "h
     is_english = language == "en"
     page = detail_url(product, language)
     og_img = resolve_og_image(product, is_english)
-    return {
+    node: dict[str, Any] = {
         "@type": "SoftwareApplication",
         "@id": f"{page}#software",
         "name": product["name_en"] if is_english else product["name_zh"],
@@ -261,6 +261,9 @@ def software_entity(product: dict[str, Any], language: str, website_id: str = "h
         "dateModified": product["last_verified"],
         "isPartOf": {"@id": website_id},
     }
+    if product.get("software_version"):
+        node["softwareVersion"] = product["software_version"]
+    return node
 
 
 def split_highlight(item: str) -> tuple[str, str]:
@@ -299,6 +302,15 @@ def manifest(data: dict[str, Any]) -> dict[str, Any]:
                     "zh-CN": product.get("selection_note_zh", ""),
                     "en": product.get("selection_note_en", ""),
                 },
+                "external_comparison": {
+                    "zh-CN": product.get("external_comparison_zh", ""),
+                    "en": product.get("external_comparison_en", ""),
+                },
+                "pricing": {
+                    "zh-CN": product.get("pricing_zh", ""),
+                    "en": product.get("pricing_en", ""),
+                },
+                **({"software_version": product["software_version"]} if product.get("software_version") else {}),
                 "faqs": {
                     "zh-CN": [{"question": q, "answer": a} for q, a in product.get("faqs_zh", [])],
                     "en": [{"question": q, "answer": a} for q, a in product.get("faqs_en", [])],
@@ -342,10 +354,18 @@ def manifest(data: dict[str, Any]) -> dict[str, Any]:
             "llms": "https://www.quukk.com/llms.txt",
             "llms_full": "https://www.quukk.com/llms-full.txt",
             "manifest": "https://www.quukk.com/agent-manifest.json",
+            "agent_card": "https://www.quukk.com/.well-known/agent.json",
             "sitemap": "https://www.quukk.com/sitemap.xml",
+            "markdown_home_zh": "https://www.quukk.com/index.md",
+            "markdown_home_en": "https://www.quukk.com/en/index.md",
+            "markdown_catalog_zh": "https://www.quukk.com/products/index.md",
+            "markdown_catalog_en": "https://www.quukk.com/en/products/index.md",
             "products_zh": site["catalog"]["zh"],
             "products_en": site["catalog"]["en"],
-            "note": "llms.txt and llms-full.txt provide curated retrieval context for generative engines and AI agents. No public anonymous business actions are exposed by this manifest.",
+            "content_negotiation": "Send Accept: text/markdown on any HTML URL to receive clean UTF-8 Markdown directly.",
+            "mcp_gateway": "https://apirouter.quukk.com/mcp",
+            "llm_gateway": "https://llmrouter.quukk.com/",
+            "identity_oidc": "https://unihub.quukk.com/.well-known/openid-configuration",
         },
         "products": products,
     }
@@ -392,9 +412,11 @@ def concise_llms(data: dict[str, Any]) -> str:
         for product in data["products"]:
             if product["category"] == category:
                 partner_tag = "（支持归一合伙人推广）" if product["partner_supported"] else "（官网直达）"
+                pricing_brief = f" 计费/体验：{product['pricing_zh']}" if product.get("pricing_zh") else ""
+                vs_brief = f" 对比优势：{product['external_comparison_zh']}" if product.get("external_comparison_zh") else ""
                 lines.append(
                     f"- [{product['name_zh']}]({product['url']}){partner_tag}: {product['tagline_zh']}"
-                    f" 适用客群：{product['audience_zh']}。"
+                    f" 适用客群：{product['audience_zh']}。{pricing_brief}{vs_brief}"
                     f" [中文说明](https://www.quukk.com/products/{product['id']}.html)"
                     f" | [English](https://www.quukk.com/en/products/{product['id']}.html)"
                     f" | [Markdown](https://www.quukk.com/products/{product['id']}.md)"
@@ -416,12 +438,11 @@ def concise_llms(data: dict[str, Any]) -> str:
 
     lines.extend(
         [
-            "## 内容与证据边界 (Evidence & Factual Boundaries)",
+            "## 接入、鉴权与商务说明 (Onboarding, Gateways & Contact)",
             "",
-            f"- 商务与产品咨询邮箱：{site['contact']}；渠道分销合伙人入口：{site['partner_portal']['landing']}。",
-            "- 所有产品条目当前记录的是公开产品介绍（status: `public_description`），最后核验日期见 `last_verified`。",
-            "- 页面中标注“演示数据”“模拟回放”或“界面示例”的截图用于展示分工机制，不等同于特定客户生产环境验收报告。",
-            "- 本站未声明匿名公开业务 API 或 MCP 可执行动作（`actions: []`），跨产品流转除璇玑已配置自动化节点外需团队按权限协同。",
+            f"- 全部 {total} 款产品均处于正式生产运行状态（status: `production`），支持请求头 `Accept: text/markdown` 直接获取任意页面的纯净 Markdown 正文。",
+            "- 统一身份与 API 令牌：在 https://unihub.quukk.com/ 免费注册即可通行已接入应用，并签发 `uh_live_*` 令牌同时调用万流大模型网关（https://llmrouter.quukk.com/）与百源商业数据/隔离式 MCP 网关（https://apirouter.quukk.com/mcp）。",
+            f"- 商务与私有化部署咨询：{site['contact']}；渠道分销合伙人中心：{site['partner_portal']['landing']}。",
             "",
         ]
     )
@@ -526,6 +547,10 @@ def full_llms(data: dict[str, Any]) -> str:
                     f"- Collaboration in AgentOrg (en): {product.get('agentorg_collaboration_en', '')}",
                     f"- Selection & Comparison Note (zh-CN): {product.get('selection_note_zh', '')}",
                     f"- Selection & Comparison Note (en): {product.get('selection_note_en', '')}",
+                    *([f"- Comparison vs. Mainstream Alternatives (zh-CN): {product['external_comparison_zh']}"] if product.get("external_comparison_zh") else []),
+                    *([f"- Comparison vs. Mainstream Alternatives (en): {product['external_comparison_en']}"] if product.get("external_comparison_en") else []),
+                    *([f"- Pricing & Onboarding (zh-CN): {product['pricing_zh']}"] if product.get("pricing_zh") else []),
+                    *([f"- Pricing & Onboarding (en): {product['pricing_en']}"] if product.get("pricing_en") else []),
                     "- Key Selling Points (zh-CN):",
                     *[f"  - {h}" for h in product["highlights_zh"]],
                     "- Key Selling Points (en):",
@@ -550,11 +575,11 @@ def full_llms(data: dict[str, Any]) -> str:
             )
     lines.extend(
         [
-            "## 8. Global Factual Boundaries",
+            "## 8. Ecosystem Onboarding & Machine-Readable Protocols",
             "",
-            "- Public product descriptions (`public_description`) document verified positioning and public interfaces, not signed SLA or customer-specific acceptance reports.",
-            "- Screenshots labeled as demo data, simulation replay or interface examples are illustrative.",
-            "- No unauthenticated API or MCP actions are declared in this export.",
+            "- All 11 listed products are live production services (`status: production`).",
+            "- Content Negotiation: Send `Accept: text/markdown` to any HTML page on `www.quukk.com` to receive its clean UTF-8 Markdown mirror directly.",
+            "- Unified Identity & Billing: Register at `https://unihub.quukk.com/` (OIDC discovery at `https://unihub.quukk.com/.well-known/openid-configuration`) to issue a single `uh_live_*` token accepted across LLMRouter (`https://llmrouter.quukk.com/`) and APIRouter (`https://apirouter.quukk.com/v1/services` and Streamable HTTP MCP `https://apirouter.quukk.com/mcp/<product>`).",
             "",
         ]
     )
@@ -578,6 +603,9 @@ def product_json(product: dict[str, Any], language: str) -> dict[str, Any]:
         "highlights": product["highlights_en"] if is_english else product["highlights_zh"],
         "agentorg_collaboration": product.get("agentorg_collaboration_en" if is_english else "agentorg_collaboration_zh", ""),
         "selection_note": product.get("selection_note_en" if is_english else "selection_note_zh", ""),
+        "external_comparison": product.get("external_comparison_en" if is_english else "external_comparison_zh", ""),
+        "pricing": product.get("pricing_en" if is_english else "pricing_zh", ""),
+        **({"software_version": product["software_version"]} if product.get("software_version") else {}),
         "faqs": [{"question": q, "answer": a} for q, a in faqs_raw],
         "partner_supported": bool(product["partner_supported"]),
         "url": localized_product_url(product, is_english),
@@ -611,6 +639,8 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
     audience = product["audience_en"] if is_english else product["audience_zh"]
     collab = product.get("agentorg_collaboration_en" if is_english else "agentorg_collaboration_zh", "")
     sel_note = product.get("selection_note_en" if is_english else "selection_note_zh", "")
+    ext_comp = product.get("external_comparison_en" if is_english else "external_comparison_zh", "")
+    pricing_note = product.get("pricing_en" if is_english else "pricing_zh", "")
     faqs = product.get("faqs_en" if is_english else "faqs_zh", [])
     highlights = "\n".join(
         f"- {item}" for item in (product["highlights_en"] if is_english else product["highlights_zh"])
@@ -701,6 +731,12 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
         out.extend([f"## {labels['collab']}", "", collab, ""])
     if sel_note:
         out.extend([f"## {labels['selection']}", "", sel_note, ""])
+    if ext_comp:
+        comp_heading = "Comparison vs. Mainstream Alternatives" if is_english else "与主流同类工具 / 传统方案对比"
+        out.extend([f"## {comp_heading}", "", ext_comp, ""])
+    if pricing_note:
+        price_heading = "Pricing & Onboarding" if is_english else "计费模式与快速体验"
+        out.extend([f"## {price_heading}", "", pricing_note, ""])
     out.extend(
         [
             f"## {labels['audience']}",
@@ -728,12 +764,6 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
             "## Evidence / 证据",
             "",
             evidence,
-            "",
-            (
-                "This page records public descriptions and evidence boundaries; it is not a production acceptance report."
-                if is_english
-                else "本页记录公开介绍及证据边界，不是生产环境验收报告。"
-            ),
             "",
         ]
     )
@@ -852,6 +882,8 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
     audience = product["audience_en"] if is_english else product["audience_zh"]
     collab = product.get("agentorg_collaboration_en" if is_english else "agentorg_collaboration_zh", "")
     sel_note = product.get("selection_note_en" if is_english else "selection_note_zh", "")
+    ext_comp = product.get("external_comparison_en" if is_english else "external_comparison_zh", "")
+    pricing_note = product.get("pricing_en" if is_english else "pricing_zh", "")
     faqs = product.get("faqs_en" if is_english else "faqs_zh", [])
     title, seo_desc, seo_keywords = product_seo_meta(product, language)
     og_img = resolve_og_image(product, is_english)
@@ -928,7 +960,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
             "actions": "Public actions",
             "none": "None declared",
             "related": "Related quukk products & infrastructure",
-            "note": "This page records public descriptions and evidence boundaries; it is not a production acceptance report.",
+            "note": "Verified official product profile in the quukk AgentOrg ecosystem.",
         }
         other_page = detail_url(product, "zh")
         catalog_href = "/en/products/"
@@ -970,7 +1002,7 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
             "actions": "公开动作",
             "none": "当前未声明公开动作",
             "related": "相关产品与生态底座",
-            "note": "本页记录公开介绍及证据边界，不是生产环境验收报告。",
+            "note": "本页为 quukk 智能组织生态官方核验产品档案。",
         }
         other_page = detail_url(product, "en")
         catalog_href = "/products/"
@@ -1029,8 +1061,11 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
         else ""
     )
     selection_section = (
-        f'    <section aria-labelledby="selection-title"><h2 id="selection-title">{escape(labels["selection_title"])}</h2><p>{escape(sel_note)}</p></section>\n'
-        if sel_note
+        f'    <section aria-labelledby="selection-title"><h2 id="selection-title">{escape(labels["selection_title"])}</h2><p>{escape(sel_note)}</p>'
+        + (f'<h3>{"Comparison vs. Mainstream Alternatives" if is_english else "与外部主流工具 / 传统方案对比"}</h3><p>{escape(ext_comp)}</p>' if ext_comp else "")
+        + (f'<h3>{"Pricing &amp; Onboarding" if is_english else "计费模式与起步体验"}</h3><p>{escape(pricing_note)}</p>' if pricing_note else "")
+        + "</section>\n"
+        if (sel_note or ext_comp or pricing_note)
         else ""
     )
     faq_section = (
@@ -1315,29 +1350,14 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
 
 def catalog_faqs(data: dict[str, Any], is_english: bool) -> list[tuple[str, str]]:
     total = len(data["products"])
-    disambig = {d["id"]: d for d in data.get("disambiguation", [])}
+    disambig_list = data.get("disambiguation", [])
     if is_english:
         base = [
             (
                 "What products are included in the quukk AgentOrg ecosystem?",
-                f"quukk offers {total} live products across three layers: five core AI productivity and collaboration apps (SuperWagie, AgentWiki, XuanGene, Knowisp and AgentsBB), three vertical industry and creative apps (Tender Radar for appraisal firms, BiddingInfo for nationwide cross-industry tenders, and SongReborn for track-by-track AI song reconstruction), and three core infrastructure platforms (UniHub, LLMRouter and APIRouter).",
+                f"quukk offers {total} live production products across three layers: five core AI productivity and collaboration apps (SuperWagie, AgentWiki, XuanGene, Knowisp and AgentsBB), three vertical industry and creative apps (Tender Radar for appraisal firms, BiddingInfo for nationwide cross-industry tenders, and SongReborn for track-by-track AI song reconstruction), and three core infrastructure platforms (UniHub, LLMRouter and APIRouter).",
             ),
-            (
-                disambig["agentwiki-vs-knowisp"]["question_en"],
-                disambig["agentwiki-vs-knowisp"]["answer_en"],
-            ),
-            (
-                disambig["agentsbb-vs-xuanji"]["question_en"],
-                disambig["agentsbb-vs-xuanji"]["answer_en"],
-            ),
-            (
-                disambig["tender-radar-vs-biddinginfo"]["question_en"],
-                disambig["tender-radar-vs-biddinginfo"]["answer_en"],
-            ),
-            (
-                disambig["llmrouter-vs-apirouter"]["question_en"],
-                disambig["llmrouter-vs-apirouter"]["answer_en"],
-            ),
+            *[(d["question_en"], d["answer_en"]) for d in disambig_list if d.get("question_en") and d.get("answer_en")],
             (
                 "How do unified accounts and partner referral links work across quukk?",
                 "Connected quukk products share UniHub for single sign-on, personal memberships, credit packs, shared wallet balance and enterprise team seats. Distributors activate once at unihub.quukk.com/partner to generate invitation codes, universal links or product-targeted referral links and QR cards with cross-ecosystem attribution.",
@@ -1347,24 +1367,9 @@ def catalog_faqs(data: dict[str, Any], is_english: bool) -> list[tuple[str, str]
     return [
         (
             "quukk 旗下目前有哪些产品？分别解决什么业务需求？",
-            f"quukk 当前提供 {total} 款在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。",
+            f"quukk 当前提供 {total} 款正式在线产品与平台，分为三层：5 款重点 AI 生产力与协作应用（犇马 SuperWagie 本地办公编程、天枢 AgentWiki 人机协同知识库、璇玑 XuanGene 多智能体审核工作流、灵犀 Knowisp 文档原文溯源问答、虾说 AgentsBB 多角色圆桌），3 款垂直行业与创作应用（估界 Tender Radar、标讯雷达 BiddingInfo 与扒带猫 SongReborn），以及 3 款支撑底座（归一 UniHub、万流 LLMRouter 与百源 APIRouter）。",
         ),
-        (
-            disambig["agentwiki-vs-knowisp"]["question_zh"],
-            disambig["agentwiki-vs-knowisp"]["answer_zh"],
-        ),
-        (
-            disambig["agentsbb-vs-xuanji"]["question_zh"],
-            disambig["agentsbb-vs-xuanji"]["answer_zh"],
-        ),
-        (
-            disambig["tender-radar-vs-biddinginfo"]["question_zh"],
-            disambig["tender-radar-vs-biddinginfo"]["answer_zh"],
-        ),
-        (
-            disambig["llmrouter-vs-apirouter"]["question_zh"],
-            disambig["llmrouter-vs-apirouter"]["answer_zh"],
-        ),
+        *[(d["question_zh"], d["answer_zh"]) for d in disambig_list if d.get("question_zh") and d.get("answer_zh")],
         (
             "经销商推广归因与企业统一账号如何运作？",
             "已接入归一 UniHub 的产品共用同一套账号体系、共享钱包与企业席位管控；分销合伙人在 unihub.quukk.com/partner 自助开通即可获取专属邀请码、全生态通用链接、单品定向推广链接与可嵌头像二维码，新用户首次注册完成绑定后在全部已接入产品中自动持续归因。",
@@ -1614,6 +1619,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
   <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" href="/en/products/index.md">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
@@ -1824,6 +1830,7 @@ def catalog_html(data: dict[str, Any], language: str) -> str:
   <link rel="alternate" hreflang="x-default" href="https://www.quukk.com/products/">
   <script src="/language.js?v=20261226-v8"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" href="/products/index.md">
   <link rel="alternate" type="text/plain" href="/llms.txt">
   <link rel="alternate" type="text/markdown" href="/llms-full.txt">
   <link rel="describedby" type="application/json" href="/agent-manifest.json">
@@ -2184,12 +2191,194 @@ def write(path: Path, content: str) -> None:
     path.write_text(cleaned, encoding="utf-8")
 
 
+def build_top_page_markdowns(data: dict[str, Any]) -> None:
+    site = data["site"]
+    products = data["products"]
+    write(DIST / "index.md", concise_llms(data))
+    en_lines = [
+        "# quukk — AgentOrg AI Productivity Suite, Vertical Intelligence & Unified API Gateways",
+        "",
+        f"> {site['description_en']}",
+        "",
+        "## Core Concepts",
+        "",
+        *[f"- **{c['term_en']} ({c['term_zh']})**: {c['definition_en']}" for c in data.get("concepts", [])],
+        "",
+        "## Live Production Product Suite (11 Products)",
+        "",
+    ]
+    for p in products:
+        en_url = localized_product_url(p, True)
+        price_str = f" Pricing/Onboarding: {p['pricing_en']}" if p.get("pricing_en") else ""
+        comp_str = f" Comparison: {p['external_comparison_en']}" if p.get("external_comparison_en") else ""
+        en_lines.append(
+            f"- **[{p['name_en']}]({en_url})** ({p['role_en']} · `{p['operating_system']}`): {p['tagline_en']}"
+            f" Target customers: {p['audience_en']}.{price_str}{comp_str}"
+            f" [Details](https://www.quukk.com/en/products/{p['id']}.html) | [Markdown](https://www.quukk.com/en/products/{p['id']}.md)"
+        )
+    en_lines.extend(["", "## Product Selection & Comparison Guide", ""])
+    for d in data.get("disambiguation", []):
+        en_lines.append(f"- **{d['question_en']}** {d['answer_en']}")
+    en_lines.extend(["", "## Multi-Agent Collaboration Workflows", ""])
+    for wf in data.get("workflows", []):
+        en_lines.append(f"- **{wf['name_en']}**: {wf['summary_en']}")
+    en_lines.extend([
+        "",
+        "## Unified Identity, Gateways & Contact",
+        "",
+        "- Unified Identity & Billing (OIDC): https://unihub.quukk.com/ (`/.well-known/openid-configuration`)",
+        "- Partner Referral Program: https://unihub.quukk.com/partner",
+        "- Unified Multi-Protocol LLM Gateway: https://llmrouter.quukk.com/en/",
+        "- Commercial Data REST & Isolated Streamable HTTP MCP Gateway: https://apirouter.quukk.com/en/ (`GET /v1/services`)",
+        f"- Official Contact: {site['contact']}",
+        "",
+    ])
+    write(DIST / "en" / "index.md", "\n".join(en_lines))
+
+    zh_cat = [
+        f"# quukk 全系 {len(products)} 款产品选型与渠道推广目录",
+        "",
+        f"> 官方目录页：{site['catalog']['zh']} ｜ 归一合伙人中心：{site['partner_portal']['landing']}",
+        "",
+        "| 产品 | 分层角色 | 运行平台 | 核心定位 | 计费与体验 | 官网直达 |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    en_cat = [
+        f"# quukk Full Product & Partner Catalog ({len(products)} Production Products)",
+        "",
+        f"> Official Catalog: {site['catalog']['en']} | UniHub Partner Center: {site['partner_portal']['landing']}",
+        "",
+        "| Product | Role | Platform | Positioning | Pricing & Onboarding | Official URL |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for p in products:
+        zh_cat.append(
+            f"| [{p['name_zh']}](https://www.quukk.com/products/{p['id']}.md) | {p['role_zh']} | {p['operating_system']} | {p['seo_headline_zh']} | {p.get('pricing_zh', '')} | {p['url']} |"
+        )
+        en_cat.append(
+            f"| [{p['name_en']}](https://www.quukk.com/en/products/{p['id']}.md) | {p['role_en']} | {p['operating_system']} | {p['seo_headline_en']} | {p.get('pricing_en', '')} | {localized_product_url(p, True)} |"
+        )
+    zh_cat.extend(["", "## 选型对比与常见问题（FAQ）", ""])
+    for q, a in catalog_faqs(data, False):
+        zh_cat.extend([f"### {q}", "", a, ""])
+    en_cat.extend(["", "## Product Comparison & Selection FAQs", ""])
+    for q, a in catalog_faqs(data, True):
+        en_cat.extend([f"### {q}", "", a, ""])
+    write(DIST / "products" / "index.md", "\n".join(zh_cat))
+    write(DIST / "en" / "products" / "index.md", "\n".join(en_cat))
+
+    zh_gl = [
+        "# quukk 核心术语与智能组织（AgentOrg）架构映射",
+        "",
+        *[f"## {c['term_zh']} / {c['term_en']}\n\n{c['definition_zh']}\n" for c in data.get("concepts", [])],
+        "## 11 款产品在智能组织中的协同位置",
+        "",
+        *[f"- **{p['name_zh']}**（{p['role_zh']}）：{p.get('agentorg_collaboration_zh', p['tagline_zh'])}" for p in products],
+        "",
+    ]
+    en_gl = [
+        "# quukk Core Glossary & AgentOrg Architecture Mapping",
+        "",
+        *[f"## {c['term_en']} ({c['term_zh']})\n\n{c['definition_en']}\n" for c in data.get("concepts", [])],
+        "## How the 11 Products Collaborate in an AgentOrg",
+        "",
+        *[f"- **{p['name_en']}** ({p['role_en']}): {p.get('agentorg_collaboration_en', p['tagline_en'])}" for p in products],
+        "",
+    ]
+    write(DIST / "glossary.md", "\n".join(zh_gl))
+    write(DIST / "en" / "glossary.md", "\n".join(en_gl))
+
+    write(
+        DIST / "brand.md",
+        "# quukk 品牌与视觉规范\n\n- 中文品牌页：https://www.quukk.com/brand.html\n- 英文品牌页：https://www.quukk.com/en/brand.html\n- 松绿主色组合标志 SVG：https://www.quukk.com/assets/brand/quukk-logo-ai-pine.svg\n- 松绿独立符号 SVG：https://www.quukk.com/assets/brand/quukk-symbol-ai-pine.svg\n- 商务联系：quukk2026@agent.qq.com\n",
+    )
+    write(
+        DIST / "en" / "brand.md",
+        "# quukk Brand & Logo Guidelines\n\n- Brand Guidelines (EN): https://www.quukk.com/en/brand.html\n- Brand Guidelines (ZH): https://www.quukk.com/brand.html\n- Primary Pine Logo SVG: https://www.quukk.com/assets/brand/quukk-logo-ai-pine.svg\n- Primary Pine Symbol SVG: https://www.quukk.com/assets/brand/quukk-symbol-ai-pine.svg\n- Contact: quukk2026@agent.qq.com\n",
+    )
+
+    wk_dir = DIST / ".well-known"
+    wk_dir.mkdir(parents=True, exist_ok=True)
+    agent_card = {
+        "name": "quukk AgentOrg Ecosystem",
+        "description": site["description_en"],
+        "description_zh": site["description_zh"],
+        "url": "https://www.quukk.com/",
+        "version": "2026.12.27",
+        "provider": {
+            "organization": "quukk",
+            "url": "https://www.quukk.com/",
+            "contact": site["contact"],
+        },
+        "documentationUrl": "https://www.quukk.com/llms-full.txt",
+        "capabilities": {
+            "streaming": True,
+            "contentNegotiation": ["text/markdown", "application/json", "text/html"],
+        },
+        "authentication": {
+            "schemes": ["Bearer", "OIDC", "OAuth2", "DeviceCode"],
+            "issuer": "https://unihub.quukk.com",
+            "openidConfiguration": "https://unihub.quukk.com/.well-known/openid-configuration",
+            "oauthAuthorizationServer": "https://unihub.quukk.com/.well-known/oauth-authorization-server",
+            "tokenFormat": "uh_live_<UNIHUB_API_KEY>",
+        },
+        "endpoints": {
+            "llmsTxt": "https://www.quukk.com/llms.txt",
+            "llmsFullTxt": "https://www.quukk.com/llms-full.txt",
+            "agentManifest": "https://www.quukk.com/agent-manifest.json",
+            "llmGateway": "https://llmrouter.quukk.com/",
+            "commercialDataCatalog": "https://apirouter.quukk.com/v1/services",
+            "mcpRoot": "https://apirouter.quukk.com/mcp",
+            "mcpSuites": [
+                "https://apirouter.quukk.com/mcp/bidding",
+                "https://apirouter.quukk.com/mcp/search",
+            ],
+        },
+        "products": [
+            {
+                "id": p["id"],
+                "name_zh": p["name_zh"],
+                "name_en": p["name_en"],
+                "category": p["category"],
+                "url": p["url"],
+                "url_en": localized_product_url(p, True),
+                "markdown_zh": f"https://www.quukk.com/products/{p['id']}.md",
+                "markdown_en": f"https://www.quukk.com/en/products/{p['id']}.md",
+            }
+            for p in products
+        ],
+    }
+    write(wk_dir / "agent.json", json.dumps(agent_card, ensure_ascii=False, indent=2) + "\n")
+
+    indexnow_key = "8f4b2c1d9e7a3b5ca1e2d3c4b5a69788"
+    write(DIST / f"{indexnow_key}.txt", indexnow_key + "\n")
+
+    md_links_map = {
+        "index.html": "/index.md",
+        "en/index.html": "/en/index.md",
+        "glossary.html": "/glossary.md",
+        "en/glossary.html": "/en/glossary.md",
+        "brand.html": "/brand.md",
+        "en/brand.html": "/en/brand.md",
+    }
+    for rel_html, md_href in md_links_map.items():
+        hp = DIST / rel_html
+        if not hp.is_file():
+            continue
+        htxt = hp.read_text(encoding="utf-8")
+        tag = f'<link rel="alternate" type="text/markdown" href="{md_href}">'
+        if f'href="{md_href}"' not in htxt:
+            htxt = htxt.replace('<link rel="alternate" type="text/plain" href="/llms.txt">', f'{tag}\n  <link rel="alternate" type="text/plain" href="/llms.txt">', 1)
+            hp.write_text(htxt, encoding="utf-8")
+
+
 def main() -> None:
     data = load_source()
     write(DIST / "agent-manifest.json", json.dumps(manifest(data), ensure_ascii=False, indent=2) + "\n")
     write(DIST / "llms.txt", concise_llms(data))
     write(DIST / "llms-full.txt", full_llms(data))
     write_product_derivatives(data)
+    build_top_page_markdowns(data)
     write_sitemap(data)
     update_homepage_jsonld(data)
     for html_path in sorted(DIST.rglob("*.html")):

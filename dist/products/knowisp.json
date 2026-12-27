@@ -8,7 +8,7 @@
     "Knowisp",
     "LingXi"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, Enterprise On-Premises / Private Intranet Deployment",
   "role": "组织公共资料库 · 溯源问答",
   "tagline": "围绕企业文档开展检索与问答，每条结论附带原文片段引用，有据可查。",
   "description": "用于文档检索、知识问答和内容生成的知识工具。",
@@ -20,6 +20,8 @@
   ],
   "agentorg_collaboration": "在智能组织中承担“制度档案库与原文溯源核查台”：核对智能体与业务负责人在灵犀中检索试点手册、财报附注或设备维修规程，沿着段落引用核实原文条款，再将查证结论带入虾说讨论或写回天枢归档。",
   "selection_note": "当业务要求“每一条回答都必须附带原文段落出处、严禁凭空编造”的制度/合同/手册检索问答时选择灵犀 Knowisp；若需围绕进行中的项目多人多 Agent 持续改稿交接，选择天枢 AgentWiki。",
+  "external_comparison": "相比传统企业网盘全文检索（只能搜文件名/关键词）或无溯源的通用大模型问答（易产生幻觉编造条款），灵犀支持 PDF、Word、Excel 等 20+ 种格式自动切块建库，每句回答强制附带原文段落与页码引用（Citation）供一键回查，并支持基于已核实出处延伸生成报告、PPT 与思维导图初稿，且可完全私有化部署使资料不出内网。",
+  "pricing": "支持归一 UniHub 账号登录即刻体验云端知识库（兼容共享钱包与团队席位），同时提供企业内网私有化独立部署方案。",
   "faqs": [
     {
       "question": "灵犀 Knowisp 如何降低大模型问答的“幻觉”风险？",
@@ -48,21 +50,21 @@
     {
       "id": "document-search",
       "name": "文档检索",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "knowledge-qa",
       "name": "知识问答",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
+    "回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

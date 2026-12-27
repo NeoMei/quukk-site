@@ -21,6 +21,8 @@
   ],
   "agentorg_collaboration": "Serves as quukk's vertical creative production service (featured under Other Commercial Products), bridging raw AI song generation and studio-grade, note-editable stems and DAW project delivery.",
   "selection_note": "Choose SongReborn (badaimao.quukk.com) when you need clean, artifact-free instrument stems WAV or an editable Studio One MIDI/audio project rebuilt from an AI-generated song or demo.",
+  "external_comparison": "Unlike AI stem splitters (UVR5, LALAL.AI, Demucs) that carve frequencies from a stereo mix and leave phase artifacts and bleed, SongReborn uses human producers to reconstruct melody, harmony, drums, and instrumentation track by track into bleed-free stem WAVs and an optional note-editable Studio One DAW project.",
+  "pricing": "Transparent per-song pricing: US$29.99 for a single song or US$99.99 for a 4-song package on the English edition via Stripe (CN¥200/song standard full-mix + stems WAV pack on the Chinese edition, +CN¥200 optional editable Studio One DAW project).",
   "faqs": [
     {
       "question": "How is SongReborn different from AI stem separation?",
@@ -45,21 +47,21 @@
     {
       "id": "track-by-track-reconstruction",
       "name": "Track-by-track arrangement reconstruction",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "stems-and-daw-delivery",
       "name": "Full-mix/stems WAV and Studio One project delivery",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。"
+    "属于人工制作人精修重制服务（非秒级自动算法切轨），重配高品质音源与原 AI 生成录音在音色细节上会有正常演绎差异，支持下单前在线 AB 对照试听真实成品与六路原始分轨。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

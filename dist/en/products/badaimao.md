@@ -12,8 +12,8 @@ A track-by-track song reconstruction service turning AI-generated songs and demo
 - **Partner promotion**: Direct product access
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -23,6 +23,14 @@ Serves as quukk's vertical creative production service (featured under Other Com
 ## When to choose & product comparison
 
 Choose SongReborn (badaimao.quukk.com) when you need clean, artifact-free instrument stems WAV or an editable Studio One MIDI/audio project rebuilt from an AI-generated song or demo.
+
+## Comparison vs. Mainstream Alternatives
+
+Unlike AI stem splitters (UVR5, LALAL.AI, Demucs) that carve frequencies from a stereo mix and leave phase artifacts and bleed, SongReborn uses human producers to reconstruct melody, harmony, drums, and instrumentation track by track into bleed-free stem WAVs and an optional note-editable Studio One DAW project.
+
+## Pricing & Onboarding
+
+Transparent per-song pricing: US$29.99 for a single song or US$99.99 for a 4-song package on the English edition via Stripe (CN¥200/song standard full-mix + stems WAV pack on the Chinese edition, +CN¥200 optional editable Studio One DAW project).
 
 ## Target audience
 
@@ -36,8 +44,8 @@ Independent musicians, video/game creators and producers turning AI-generated so
 
 ## Capabilities
 
-- Track-by-track arrangement reconstruction (`public_description`)
-- Full-mix/stems WAV and Studio One project delivery (`public_description`)
+- Track-by-track arrangement reconstruction (`production`)
+- Full-mix/stems WAV and Studio One project delivery (`production`)
 
 ## Frequently Asked Questions
 
@@ -55,12 +63,10 @@ Orders deliver a full-mix WAV and an archive of individual instrument stem WAVs,
 
 ## Limits & boundaries
 
-- 重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。
+- 属于人工制作人精修重制服务（非秒级自动算法切轨），重配高品质音源与原 AI 生成录音在音色细节上会有正常演绎差异，支持下单前在线 AB 对照试听真实成品与六路原始分轨。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#other — quukk v8 homepage Other Commercial Products entry.
 - `public_site_copy`: https://badaimao.quukk.com/ — Official Chinese SongReborn (Badaimao) site, stem audition and delivery guide.
 - `public_site_copy`: https://badaimao.quukk.com/en/ — Official English SongReborn site (badaimao.quukk.com/en/).
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

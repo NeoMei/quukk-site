@@ -7,7 +7,7 @@
     "归一",
     "UniHub"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, REST API, OIDC, CLI / Desktop Device Auth",
   "role": "Unified identity, shared wallet & partner hub",
   "tagline": "One identity connecting ecosystem apps with memberships, shared wallets, enterprise seat governance and partner referrals.",
   "description": "A support platform for managing personal and team accounts, product memberships, shared wallets, quotas and partner referrals.",
@@ -19,6 +19,8 @@
   ],
   "agentorg_collaboration": "Forms the identity, team-seat governance, shared wallet and partner attribution bedrock of an AgentOrg: admins provision seats and spending limits once in UniHub so authorized Agentors and agents can operate across connected apps and gateways.",
   "selection_note": "Use UniHub whenever managing cross-app sign-in, personal memberships or credit packs, enterprise team seats and budget caps, or channel partner referral links (unihub.quukk.com/partner).",
+  "external_comparison": "Replaces fragmented per-tool logins, stranded balances, and scattered API keys with unified OIDC/Handoff/Device-Code auth, physically isolated personal vs. enterprise ledgers, per-app seat governance, and one `uh_live_*` key across both LLMRouter and APIRouter.",
+  "pricing": "Free personal and enterprise account registration; micro-credit (10^-6) immutable versioned ledger supporting CNY (WeChat Pay / Alipay) and USD (Stripe) billing, per-app enterprise seat caps, single `uh_live_*` API key settlement, and a free-to-join 10% lifetime partner referral program.",
   "faqs": [
     {
       "question": "How do enterprise admins govern team usage in UniHub?",
@@ -47,21 +49,21 @@
     {
       "id": "identity-and-access",
       "name": "Identity and access",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "partner-distribution",
       "name": "Shared wallet and partner distribution",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网目录页的介绍不等同于账户权限或真实支付流程验收。"
+    "作为统一身份、结算账本与分销归因底座运行，模型推理调用请经由万流 LLMRouter，第三方商业数据与行业工具 MCP 调用请经由百源 APIRouter。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

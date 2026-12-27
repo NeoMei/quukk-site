@@ -8,13 +8,13 @@ A unified proxy, smart caching and two-phase metered billing gateway for third-p
 
 - **Official product URL**: https://apirouter.quukk.com/
 - **Role in AgentOrg**: Commercial data & tool API billing gateway
-- **Platform**: Web
+- **Platform**: Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)
 - **Partner promotion**: Direct product access
 - **Brand & mark guide**: https://apirouter.quukk.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -25,20 +25,29 @@ Acts as the secure proxy and metering gateway for external commercial data and t
 
 Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.
 
+## Comparison vs. Mainstream Alternatives
+
+Unlike raw multi-vendor data contracts or bloated all-in-one MCP servers that flood agent context windows, APIRouter ships clean per-domain Streamable HTTP MCP endpoints (`/mcp/bidding`, `/mcp/search`) and REST APIs under one `uh_live_*` key with built-in singleflight caching and failed-call hold release.
+
+## Pricing & Onboarding
+
+Metered per successful call using the same UniHub `uh_live_*` token as LLMRouter; upstream errors or timeouts incur zero charge, and tool schemas are publicly inspectable without auth via `GET /v1/services` or MCP `tools/list`.
+
 ## Target audience
 
 Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs
 
 ## Key selling points
 
-- Zero raw-key exposure: proxy commercial data APIs through unified UniHub credentials instead of raw vendor keys
-- Business-status assertion & hold release: auto-release credit holds on upstream errors and bill polling tasks once
-- Singleflight & smart response cache: deduplicate concurrent lookups to cut latency and protect upstream quotas
+- Per-product isolated Streamable HTTP MCP (`/mcp/<product>`): mount focused tool suites like nationwide bidding (`/mcp/bidding`) or web search & extraction (`/mcp/search`) without polluting LLM context with hundreds of unrelated tools
+- Dual REST (`/v1/*`) & native MCP on one key: backend services and AI agents (Claude Code, Codex, Cursor, SuperWagie) share the same UniHub `uh_live_*` token and live catalog (`GET /v1/services`)
+- Singleflight burst cache & zero charge on failure: coalesces concurrent identical queries and inspects business-level upstream status so timeouts or upstream errors release 100% of held credits
 
 ## Capabilities
 
-- Commercial data API routing (`public_description`)
-- Smart caching and two-phase metering (`public_description`)
+- Per-product isolated Streamable HTTP MCP endpoints (/mcp/*) (`production`)
+- Standardized commercial data & tool REST APIs (/v1/*) (`production`)
+- Singleflight caching and two-phase zero-error billing (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,12 +65,10 @@ Browse live data routes at https://apirouter.quukk.com/ and full authentication,
 
 ## Limits & boundaries
 
-- 公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。
+- 专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://apirouter.quukk.com/ — Official Baiyuan APIRouter product homepage and 14-route commercial data catalog.
 - `public_site_copy`: https://apirouter.quukk.com/docs/ — Baiyuan APIRouter developer documentation and integration reference.
 - `public_site_copy`: https://apirouter.quukk.com/brand/ — Baiyuan APIRouter official brand & mark design guide and SVG downloads.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

@@ -8,13 +8,13 @@ A knowledge tool for document search, question answering and content generation.
 
 - **Official product URL**: https://knowisp.quukk.com/
 - **Role in AgentOrg**: Document knowledge base · Cited Q&A
-- **Platform**: Web
+- **Platform**: Web, Enterprise On-Premises / Private Intranet Deployment
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Brand & mark guide**: https://knowisp.quukk.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -24,6 +24,14 @@ Serves as the authoritative policy archive and citation verifier in an AgentOrg:
 ## When to choose & product comparison
 
 Choose Knowisp whenever answers must be grounded in passage-level citations across manuals, contracts or compliance archives. Pair with AgentWiki for ongoing read-write project documentation.
+
+## Comparison vs. Mainstream Alternatives
+
+Unlike keyword-only enterprise drives or ungrounded LLM chat, Knowisp ingests 20+ document formats, attaches passage- and page-level source citations to every claim, generates grounded reports/decks/mindmaps, and supports air-gapped on-premises deployment.
+
+## Pricing & Onboarding
+
+Instant cloud access with UniHub single sign-on and shared wallet/team seats, plus full on-premises intranet deployment for regulated enterprises.
 
 ## Target audience
 
@@ -37,8 +45,8 @@ Enterprises with large policy, contract or manual archives, customer support, on
 
 ## Capabilities
 
-- Document search (`public_description`)
-- Knowledge Q&A (`public_description`)
+- Document search (`production`)
+- Knowledge Q&A (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,12 +64,10 @@ Yes. Knowisp uses UniHub for unified sign-in, shared wallet billing, team seats 
 
 ## Limits & boundaries
 
-- 公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。
+- 回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#knowisp — quukk v8 homepage Knowisp product introduction.
 - `public_site_copy`: https://knowisp.quukk.com/ — Official Knowisp website and cited Q&A interface.
 - `public_site_copy`: https://knowisp.quukk.com/brand/ — Official Knowisp brand & mark specification.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

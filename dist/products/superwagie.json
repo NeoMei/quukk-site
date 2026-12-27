@@ -7,7 +7,7 @@
     "犇马",
     "SuperWagie"
   ],
-  "operating_system": "macOS, Windows, Linux",
+  "operating_system": "macOS (Apple Silicon), Windows 10/11 (x64)",
   "role": "AI 桌面工作台 · 任务执行",
   "tagline": "在本地工作区把资料检索、内容创作与代码开发推进到可交付成果。",
   "description": "本地 AI 办公与编程智能体，面向工作和创作任务。",
@@ -19,6 +19,9 @@
   ],
   "agentorg_collaboration": "在智能组织中承担“个人与岗位级任务执行器”：智人在本地目录用犇马整理访谈、编写代码或修改文档，通过归一账号调用万流的模型与百源的外部数据，再把产出的方案初稿或修订稿同步至天枢供团队与下游智能体接力。",
   "selection_note": "当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。",
+  "external_comparison": "相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。",
+  "pricing": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
+  "software_version": "v2.8.10",
   "faqs": [
     {
       "question": "犇马 SuperWagie 支持哪些操作系统？",
@@ -47,21 +50,21 @@
     {
       "id": "work-and-creation",
       "name": "工作与创作",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "local-project-workspace",
       "name": "本地项目工作区",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网目录页的介绍不等同于登录后的端到端功能验收。"
+    "桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

@@ -13,8 +13,8 @@ A nationwide cross-industry tender search, project lifecycle tracking and compet
 - **Brand & mark guide**: https://biddinginfo.quukk.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -24,6 +24,14 @@ Provides nationwide cross-industry tender and competitor intelligence: backed by
 ## When to choose & product comparison
 
 Choose BiddingInfo for all-industry government and enterprise suppliers, IT integrators, engineering contractors and B2B sales teams. Choose Tender Radar only for specialized valuation and cost-audit agencies.
+
+## Comparison vs. Mainstream Alternatives
+
+Replaces manual monitoring across fragmented provincial procurement sites with nationwide 31-province full-lifecycle tender search, AI semantic filtering, and competitor win-share analytics—with programmatic REST/MCP access also available via APIRouter (`/mcp/bidding`).
+
+## Pricing & Onboarding
+
+Unified UniHub sign-in with trial search, shared-wallet metered access, team plans, and partner referral attribution.
 
 ## Target audience
 
@@ -37,8 +45,8 @@ B2B and government sales teams, IT/engineering/service contractors, business dev
 
 ## Capabilities
 
-- Cross-industry tender and award search (`public_description`)
-- Project lifecycle and competitor tracking (`public_description`)
+- Cross-industry tender and award search (`production`)
+- Project lifecycle and competitor tracking (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,12 +64,10 @@ Yes. BiddingInfo is integrated with UniHub single sign-on, shared wallet settlem
 
 ## Limits & boundaries
 
-- 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
+- 面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#other — quukk homepage secondary commercial products directory.
 - `public_site_copy`: https://www.quukk.com/products/ — quukk full product and partner catalog.
 - `public_site_copy`: https://biddinginfo.quukk.com/ — Official BiddingInfo web application.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

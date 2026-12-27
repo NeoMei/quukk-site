@@ -13,8 +13,8 @@
 - **品牌与标志规范**: https://biddinginfo.quukk.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 面向全国全行业政企供应商、软硬件集成商、工程物业服务商与通用 ToB 销售团队时选择标讯雷达 BiddingInfo；仅针对房地产/土地/资产评估及造价审价机构时选垂直版估界 Tender Radar。
+
+## 与主流同类工具 / 传统方案对比
+
+相比人工逐个巡检各省市政府采购网与公共资源交易中心，标讯雷达一站式汇聚全国 31 省市全行业采购意向、招标公告、更正答疑与中标成交结果，支持 AI 自然语言语义搜标、多维预算/地区组合盯盘、项目全生命周期时间轴穿透及重点甲方与竞争对手中标份额追踪；如需在自有系统或 AI Agent 中编程直调同源标讯数据，可直接使用百源 APIRouter 的 `/mcp/bidding` 套件。
+
+## 计费模式与快速体验
+
+支持归一 UniHub 统一账号登录、免费检索体验、共享钱包按需扣费与企业会员套餐，支持合伙人推广归因。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 全行业招中标检索 (`public_description`)
-- 项目周期与竞品追踪 (`public_description`)
+- 全行业招中标检索 (`production`)
+- 项目周期与竞品追踪 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,12 +64,10 @@
 
 ## 证据与能力边界
 
-- 标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。
+- 面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#other — quukk 主站其他商用产品目录公开介绍。
 - `public_site_copy`: https://www.quukk.com/products/ — quukk 全系产品与推广目录介绍。
 - `public_site_copy`: https://biddinginfo.quukk.com/ — 标讯雷达 BiddingInfo 正式站点入口。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

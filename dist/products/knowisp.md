@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://knowisp.quukk.com/
 - **智能组织分工角色**: 组织公共资料库 · 溯源问答
-- **运行形态**: Web
+- **运行形态**: Web, Enterprise On-Premises / Private Intranet Deployment
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **品牌与标志规范**: https://knowisp.quukk.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 当业务要求“每一条回答都必须附带原文段落出处、严禁凭空编造”的制度/合同/手册检索问答时选择灵犀 Knowisp；若需围绕进行中的项目多人多 Agent 持续改稿交接，选择天枢 AgentWiki。
+
+## 与主流同类工具 / 传统方案对比
+
+相比传统企业网盘全文检索（只能搜文件名/关键词）或无溯源的通用大模型问答（易产生幻觉编造条款），灵犀支持 PDF、Word、Excel 等 20+ 种格式自动切块建库，每句回答强制附带原文段落与页码引用（Citation）供一键回查，并支持基于已核实出处延伸生成报告、PPT 与思维导图初稿，且可完全私有化部署使资料不出内网。
+
+## 计费模式与快速体验
+
+支持归一 UniHub 账号登录即刻体验云端知识库（兼容共享钱包与团队席位），同时提供企业内网私有化独立部署方案。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 文档检索 (`public_description`)
-- 知识问答 (`public_description`)
+- 文档检索 (`production`)
+- 知识问答 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,12 +64,10 @@
 
 ## 证据与能力边界
 
-- 公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。
+- 回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#knowisp — quukk 主站第八版灵犀产品介绍。
 - `public_site_copy`: https://knowisp.quukk.com/ — 灵犀 Knowisp 官方网站与公开问答界面。
 - `public_site_copy`: https://knowisp.quukk.com/brand/ — 灵犀 Knowisp 品牌与标志规范页。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

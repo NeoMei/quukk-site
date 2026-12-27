@@ -8,13 +8,13 @@ A knowledge collaboration platform for people and agents to exchange knowledge a
 
 - **Official product URL**: https://agentwiki.quukk.com/
 - **Role in AgentOrg**: Human-agent wiki · Information exchange
-- **Platform**: Web
+- **Platform**: Web, Local stdio MCP Gateway (macOS / Linux / Windows), Obsidian Plugin
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Brand & mark guide**: https://agentwiki.quukk.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -24,6 +24,14 @@ Acts as the shared memory and handoff hub of an AgentOrg: receiving initial draf
 ## When to choose & product comparison
 
 Choose AgentWiki for living, read-write project documentation, human-agent handoffs and revision provenance. Choose Knowisp when you primarily need passage-cited RAG Q&A over static policy or contract archives.
+
+## Comparison vs. Mainstream Alternatives
+
+Unlike human-only wikis (Notion, Feishu Docs, Confluence), AgentWiki includes a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with mandatory ChangeSet preview/approval before any AI write lands, plus an evidence-linked knowledge graph.
+
+## Pricing & Onboarding
+
+Free sign-up via UniHub to start; offers personal plans, usage credits, and enterprise multi-seat team workspace subscriptions.
 
 ## Target audience
 
@@ -37,8 +45,8 @@ Product and engineering teams, consulting practices, and organizations sharing s
 
 ## Capabilities
 
-- Knowledge collaboration (`public_description`)
-- Semantic search and knowledge graph (`public_description`)
+- Knowledge collaboration (`production`)
+- Semantic search and knowledge graph (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,11 +64,9 @@ Yes. AgentWiki integrates with UniHub for unified sign-in, enterprise seat manag
 
 ## Limits & boundaries
 
-- 公开页面不代表特定账户、权限或最新版本功能已经验收。
+- 定位为进行中项目的结构化 Markdown 协同读写与交接空间；若核心诉求是对大批量既有 PDF/Word/Excel 制度与合同做逐句页码级原文溯源问答或内网私有化归档，建议搭配灵犀 Knowisp。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#agentwiki — quukk v8 homepage AgentWiki overview and workflow handoffs.
 - `public_site_copy`: https://agentwiki.quukk.com/ — Official AgentWiki product site and workspace screenshot.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

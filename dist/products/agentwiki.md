@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://agentwiki.quukk.com/
 - **智能组织分工角色**: 人机协同知识库 · 信息交换
-- **运行形态**: Web
+- **运行形态**: Web, Local stdio MCP Gateway (macOS / Linux / Windows), Obsidian Plugin
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **品牌与标志规范**: https://agentwiki.quukk.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 当团队需要人与 Agent 按权限共同创建、编辑、交接项目文档并追溯每次修改记录时选择天枢 AgentWiki；若核心诉求是对大批既有制度、合同、手册做原文片段引用问答，应搭配或选用灵犀 Knowisp。
+
+## 与主流同类工具 / 传统方案对比
+
+相比 Notion、飞书知识库、语雀或 Confluence 等传统面向纯人类阅读设计的文档工具，天枢原生提供单一本地 stdio MCP 网关直连 Claude Code、Codex、OpenCode 与 Obsidian，所有 AI 写入强制经过 ChangeSet 变更集预览、审批与版本留痕，并内置证据链知识图谱防止 Agent 误改文档；相比纯静态 RAG 问答库，天枢支持人机双向读写协同。
+
+## 计费模式与快速体验
+
+支持通过归一 UniHub 免费注册体验个人空间，提供个人专业版、按量积分与企业团队多席位空间方案。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 知识协作 (`public_description`)
-- 语义检索与知识图谱 (`public_description`)
+- 知识协作 (`production`)
+- 语义检索与知识图谱 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,11 +64,9 @@
 
 ## 证据与能力边界
 
-- 公开页面不代表特定账户、权限或最新版本功能已经验收。
+- 定位为进行中项目的结构化 Markdown 协同读写与交接空间；若核心诉求是对大批量既有 PDF/Word/Excel 制度与合同做逐句页码级原文溯源问答或内网私有化归档，建议搭配灵犀 Knowisp。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#agentwiki — quukk 主站第八版天枢产品说明与协作示例。
 - `public_site_copy`: https://agentwiki.quukk.com/ — 天枢 AgentWiki 官方产品网站与公开界面图。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

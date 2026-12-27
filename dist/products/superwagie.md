@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://www.superwagie.com/
 - **智能组织分工角色**: AI 桌面工作台 · 任务执行
-- **运行形态**: macOS, Windows, Linux
+- **运行形态**: macOS (Apple Silicon), Windows 10/11 (x64)
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **品牌与标志规范**: https://www.superwagie.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。
+
+## 与主流同类工具 / 传统方案对比
+
+相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。
+
+## 计费模式与快速体验
+
+免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 工作与创作 (`public_description`)
-- 本地项目工作区 (`public_description`)
+- 工作与创作 (`production`)
+- 本地项目工作区 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,12 +64,10 @@
 
 ## 证据与能力边界
 
-- 官网目录页的介绍不等同于登录后的端到端功能验收。
+- 桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#superwagie — quukk 主站第八版应用产品介绍。
 - `interface_example`: https://www.quukk.com/#superwagie — 主站展示的犇马工作台真实组件截图（标注为演示数据）。
 - `public_site_copy`: https://www.superwagie.com/ — 犇马 SuperWagie 官方产品网站。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

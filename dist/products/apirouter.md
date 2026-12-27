@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://apirouter.quukk.com/
 - **智能组织分工角色**: 商业数据与工具 API 统一计量网关
-- **运行形态**: Web
+- **运行形态**: Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)
 - **合伙人推广支持**: 产品官网直达
 - **品牌与标志规范**: https://apirouter.quukk.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -25,20 +25,29 @@
 
 当应用或智能体需要调用外部收费商业数据（如招投标、企业工商情报）或第三方工具 API，且要求上游凭证零暴露、防并发击穿缓存与失败自动退费时选择百源 APIRouter；调用大模型推理选万流 LLMRouter。
 
+## 与主流同类工具 / 传统方案对比
+
+相比分别采购多家商业数据供应商 API（需自行签约、维护多套签名鉴权、承担并发击穿与上游报错扣费损失）或挂载把上百个工具塞进单一端点的臃肿聚合 MCP，百源将每个数据/工具套件封装为即插即用的独立 Streamable HTTP MCP（如 `/mcp/bidding`、`/mcp/search`）与标准 REST 接口，一把 `uh_live_*` 令牌通行且自带缓存与退费保护。
+
+## 计费模式与快速体验
+
+复用与万流相同的归一 `uh_live_*` 令牌按次/按实际成功请求计量结算（详见 https://apirouter.quukk.com/services/ 各套件说明）；命中网关缓存极速响应，上游超时或业务失败 100% 自动退回预扣额度，免鉴权可随时调用 `GET /v1/services` 或 MCP `tools/list` 查看全量工具 Schema。
+
 ## 适用客群
 
 接入招投标大数据、企业工商情报等第三方收费 API 的行业 SaaS 应用与企业后端研发团队
 
 ## 核心卖点
 
-- 上游密钥零暴露托管：业务应用通过归一统一密钥安全代调三方数据接口，无需在客户端或各业务端分发原始凭证
-- 业务级成功断言与退费保护：深度校验上游返回状态，上游超时或报错自动释放预扣额度，异步轮询任务仅在完成时计费一次
-- 高并发合并与智能缓存：内置并发请求合并与规范化响应缓存，兼顾高频检索毫秒级响应与上游配额保护
+- 按产品隔离的 Streamable HTTP MCP（/mcp/<产品ID>）：将招投标商业情报（/mcp/bidding）、实时联网搜索与网页正文提取（/mcp/search）等拆分为独立 MCP 端点，按需挂载不污染大模型上下文
+- 标准 REST（/v1/*）与原生 MCP 双协议同源：传统后端代码直调 REST 与 Claude Code / Codex / Cursor / 犇马挂载 MCP 共用同一把归一 uh_live_* 令牌与在线自发现目录（GET /v1/services）
+- Singleflight 防击穿缓存与失败零扣费：内置高并发请求合并与规范化响应缓存，深度校验上游业务级状态，超时或报错 100% 自动释放预扣额度
 
 ## 能力清单
 
-- 商业数据 API 统一转接 (`public_description`)
-- 智能缓存与二阶段计量 (`public_description`)
+- 按产品隔离的 Streamable HTTP MCP 服务端点（/mcp/*） (`production`)
+- 标准化商业数据与工具 REST 接口（/v1/*） (`production`)
+- Singleflight 并发合并缓存与二阶段失败零扣费 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,12 +65,10 @@
 
 ## 证据与能力边界
 
-- 公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。
+- 专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://apirouter.quukk.com/ — 百源 APIRouter 正式产品官网与 14 个在线商业数据路由目录。
 - `public_site_copy`: https://apirouter.quukk.com/docs/ — 百源 APIRouter 开发接入文档（鉴权协议、缓存控制与错误码速查）。
 - `public_site_copy`: https://apirouter.quukk.com/brand/ — 百源 APIRouter 品牌与标志规范页（含几何拆解与全套 SVG 矢量下载）。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

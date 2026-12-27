@@ -21,6 +21,8 @@
   ],
   "agentorg_collaboration": "Provides nationwide cross-industry tender and competitor intelligence: backed by APIRouter's commercial data gateway and UniHub's unified account system so sales Agentors and drafting agents can research procurement benchmarks, key accounts and rival awards.",
   "selection_note": "Choose BiddingInfo for all-industry government and enterprise suppliers, IT integrators, engineering contractors and B2B sales teams. Choose Tender Radar only for specialized valuation and cost-audit agencies.",
+  "external_comparison": "Replaces manual monitoring across fragmented provincial procurement sites with nationwide 31-province full-lifecycle tender search, AI semantic filtering, and competitor win-share analytics—with programmatic REST/MCP access also available via APIRouter (`/mcp/bidding`).",
+  "pricing": "Unified UniHub sign-in with trial search, shared-wallet metered access, team plans, and partner referral attribution.",
   "faqs": [
     {
       "question": "What search and monitoring features does BiddingInfo offer?",
@@ -49,21 +51,21 @@
     {
       "id": "national-tender-search",
       "name": "Cross-industry tender and award search",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "project-lifecycle-tracking",
       "name": "Project lifecycle and competitor tracking",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+    "面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",
