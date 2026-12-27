@@ -21,6 +21,8 @@
   ],
   "agentorg_collaboration": "在智能组织中承担“全行业外部招投标商机与竞品情报台”：依托百源 APIRouter 的高并发商业数据接口与归一 UniHub 的账号钱包体系，供销售智人与起草智能体检索同类采购规模、跟踪重点甲方与竞争对手动态。",
   "selection_note": "面向全国全行业政企供应商、软硬件集成商、工程物业服务商与通用 ToB 销售团队时选择标讯雷达 BiddingInfo；仅针对房地产/土地/资产评估及造价审价机构时选垂直版估界 Tender Radar。",
+  "external_comparison": "相比人工逐个巡检各省市政府采购网与公共资源交易中心，标讯雷达一站式汇聚全国 31 省市全行业采购意向、招标公告、更正答疑与中标成交结果，支持 AI 自然语言语义搜标、多维预算/地区组合盯盘、项目全生命周期时间轴穿透及重点甲方与竞争对手中标份额追踪；如需在自有系统或 AI Agent 中编程直调同源标讯数据，可直接使用百源 APIRouter 的 `/mcp/bidding` 套件。",
+  "pricing": "支持归一 UniHub 统一账号登录、免费检索体验、共享钱包按需扣费与企业会员套餐，支持合伙人推广归因。",
   "faqs": [
     {
       "question": "标讯雷达 BiddingInfo 支持哪些检索与盯盘能力？",
@@ -49,21 +51,21 @@
     {
       "id": "national-tender-search",
       "name": "全行业招中标检索",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "project-lifecycle-tracking",
       "name": "项目周期与竞品追踪",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "标讯覆盖范围、联系人信息深度及积分消耗规则以平台实际生效套餐说明为准。"
+    "面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

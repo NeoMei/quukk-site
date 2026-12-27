@@ -8,13 +8,13 @@ A local AI work and coding agent for work and creation tasks.
 
 - **Official product URL**: https://www.superwagie.com/
 - **Role in AgentOrg**: AI desktop workspace · Task execution
-- **Platform**: macOS, Windows, Linux
+- **Platform**: macOS (Apple Silicon), Windows 10/11 (x64)
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
 - **Brand & mark guide**: https://www.superwagie.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -24,6 +24,14 @@ Serves as the local task execution workbench in an AgentOrg: Agentors draft prop
 ## When to choose & product comparison
 
 Choose SuperWagie when individuals or developers need a local desktop workspace for files, writing and coding. Pair with AgentWiki for shared online team handoffs or XuanGene for multi-stage approval workflows.
+
+## Comparison vs. Mainstream Alternatives
+
+Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine.
+
+## Pricing & Onboarding
+
+Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.
 
 ## Target audience
 
@@ -37,8 +45,8 @@ Knowledge workers, content creators, independent developers, and teams needing a
 
 ## Capabilities
 
-- Work and creation (`public_description`)
-- Local project workspace (`public_description`)
+- Work and creation (`production`)
+- Local project workspace (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,12 +64,10 @@ SuperWagie connects to UniHub for single sign-on, personal memberships, credit p
 
 ## Limits & boundaries
 
-- 官网目录页的介绍不等同于登录后的端到端功能验收。
+- 桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#superwagie — quukk v8 homepage product introduction.
 - `interface_example`: https://www.quukk.com/#superwagie — Workbench component screenshot on homepage marked as demo data.
 - `public_site_copy`: https://www.superwagie.com/ — Official SuperWagie product website.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

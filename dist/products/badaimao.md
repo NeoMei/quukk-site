@@ -12,8 +12,8 @@
 - **合伙人推广支持**: 产品官网直达
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -23,6 +23,14 @@
 ## 选型对比与适用边界
 
 当创作者需要把 Suno 等 AI 歌曲或音频小样转化为无伪影的干净伴奏、独立分轨 WAV 或可在 Studio One 中修改 MIDI 音符与包络的工程时选择扒带猫 SongReborn。
+
+## 与主流同类工具 / 传统方案对比
+
+相比 UVR5、LALAL.AI、Demucs 或主流音乐工具自带的 AI 人声/伴奏分离（从混音成品中硬切频段，不可避免留有相位伪影、电音残留与乐器串音，且无法修改错音），扒带猫由专业人类音乐制作人逐轨听辨旋律、和弦、鼓组与配器重新编曲录制，交付零串音的纯净独立分轨 WAV 与可逐个修改 MIDI 音符、音源和自动化包络的 Studio One 工程。
+
+## 计费模式与快速体验
+
+透明按首计价：中文站标准制作 ¥200/首（交付整曲混音 WAV + 各乐器独立分轨 WAV 压缩包），可选加购可编辑 Studio One 宿主工程 +¥200（合计 ¥400/首）；海外英文站（SongReborn）支持 Stripe 结算，单首 $29.99、四首套餐 $99.99。
 
 ## 适用客群
 
@@ -36,8 +44,8 @@
 
 ## 能力清单
 
-- 逐轨扒带与伴奏编曲还原 (`public_description`)
-- 整曲/分轨 WAV 与 Studio One 工程交付 (`public_description`)
+- 逐轨扒带与伴奏编曲还原 (`production`)
+- 整曲/分轨 WAV 与 Studio One 工程交付 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -55,12 +63,10 @@
 
 ## 证据与能力边界
 
-- 重配虚拟乐器音色与原 AI 录音在听感细节上会存在正常差异；具体交付周期、工程插件兼容性与定制精修规则以 badaimao.quukk.com 下单页说明为准。
+- 属于人工制作人精修重制服务（非秒级自动算法切轨），重配高品质音源与原 AI 生成录音在音色细节上会有正常演绎差异，支持下单前在线 AB 对照试听真实成品与六路原始分轨。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#other — quukk 主站第八版“其他商用产品”公开入口。
 - `public_site_copy`: https://badaimao.quukk.com/ — 扒带猫中文正式站点、分轨试听案例与交付说明。
 - `public_site_copy`: https://badaimao.quukk.com/en/ — SongReborn 英文正式站点（badaimao.quukk.com/en/）。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

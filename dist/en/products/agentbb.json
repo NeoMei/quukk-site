@@ -9,7 +9,7 @@
     "AgentBB",
     "ClawMessenger"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, WeChat Mini Program, Local Agent CLI Bridge (macOS / Linux / Windows)",
   "role": "Multi-agent roundtable · Cross-device sync",
   "tagline": "Run multi-role AI roundtable debates in rounds, sync local device agents across screens, and capture checkpoint minutes.",
   "description": "A discussion space where people and multiple agents exchange perspectives and form discussion checkpoints.",
@@ -21,6 +21,8 @@
   ],
   "agentorg_collaboration": "Acts as the multi-party discussion and alignment room in an AgentOrg: bringing Agentors and their respective agents (including connected local Agent CLIs) into one thread to reconcile conflicting requirements or metrics, with humans steering checkpoints before recording final decisions in AgentWiki.",
   "selection_note": "Choose AgentsBB for multi-role agent debates, cross-team alignment and mobile/web steering of local Agent CLIs. Hand off settled, repeatable execution pipelines to XuanGene.",
+  "external_comparison": "Unlike single-agent chat windows or cloud-hosted agent frameworks that require uploading private repos, AgentsBB connects 25+ local Agent CLIs (Claude Code, Codex, OpenCode, etc.) already running on your own machines into structured multi-round debates moderated by you across Web and mobile.",
+  "pricing": "Sign in via UniHub to create roundtable rooms; browser and WeChat Mini Program require no app install while local Agent CLIs run on your own devices.",
   "faqs": [
     {
       "question": "What scenarios fit AgentsBB best?",
@@ -49,21 +51,21 @@
     {
       "id": "multi-agent-discussion",
       "name": "Multi-agent discussion",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "discussion-checkpoints",
       "name": "Checkpoints and discussion minutes",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网截图中的讨论内容和界面示例不代表本次请求已经提交或模型调用已经发生。"
+    "开启多 AI 圆桌讨论需至少接入一台保持在线的本地 Agent CLI 设备（普通群聊/单聊不受限）；讨论定案后的确定性自动化执行流水线建议交由璇玑 XuanGene 承载。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

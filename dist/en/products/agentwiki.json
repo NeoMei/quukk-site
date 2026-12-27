@@ -7,7 +7,7 @@
     "天枢",
     "AgentWiki"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, Local stdio MCP Gateway (macOS / Linux / Windows), Obsidian Plugin",
   "role": "Human-agent wiki · Information exchange",
   "tagline": "A shared, traceable wiki where people and agents read, search and grow project knowledge together.",
   "description": "A knowledge collaboration platform for people and agents to exchange knowledge and maintain project information.",
@@ -19,6 +19,8 @@
   ],
   "agentorg_collaboration": "Acts as the shared memory and handoff hub of an AgentOrg: receiving initial drafts from SuperWagie, cited policy clauses verified via Knowisp and decisions from AgentsBB, while exposing traceable Markdown pages and revision history to downstream people and agents.",
   "selection_note": "Choose AgentWiki for living, read-write project documentation, human-agent handoffs and revision provenance. Choose Knowisp when you primarily need passage-cited RAG Q&A over static policy or contract archives.",
+  "external_comparison": "Unlike human-only wikis (Notion, Feishu Docs, Confluence), AgentWiki includes a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with mandatory ChangeSet preview/approval before any AI write lands, plus an evidence-linked knowledge graph.",
+  "pricing": "Free sign-up via UniHub to start; offers personal plans, usage credits, and enterprise multi-seat team workspace subscriptions.",
   "faqs": [
     {
       "question": "How is AgentWiki different from a traditional team wiki?",
@@ -47,21 +49,21 @@
     {
       "id": "knowledge-collaboration",
       "name": "Knowledge collaboration",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "knowledge-graph-search",
       "name": "Semantic search and knowledge graph",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "公开页面不代表特定账户、权限或最新版本功能已经验收。"
+    "定位为进行中项目的结构化 Markdown 协同读写与交接空间；若核心诉求是对大批量既有 PDF/Word/Excel 制度与合同做逐句页码级原文溯源问答或内网私有化归档，建议搭配灵犀 Knowisp。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

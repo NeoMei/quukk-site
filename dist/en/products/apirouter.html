@@ -15,7 +15,7 @@
   <meta name="theme-color" content="#fbfaf6">
   <title>APIRouter — Third-Party Commercial Data &amp; Tool API Caching and Metered Gateway | quukk AgentOrg</title>
   <meta name="description" content="Unified proxy, smart burst caching and two-phase metered settlement gateway for third-party commercial data APIs. Built for Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs. Official access: apirouter.quukk.com.">
-  <meta name="keywords" content="APIRouter,百源,百源 APIRouter,APIRouter 数据接口网关,Commercial data &amp; tool API billing gateway,Commercial data API routing,Smart caching and two-phase metering,AgentOrg,quukk">
+  <meta name="keywords" content="APIRouter,百源,百源 APIRouter,APIRouter 数据接口网关,Commercial data &amp; tool API billing gateway,Per-product isolated Streamable HTTP MCP endpoints (/mcp/*),Standardized commercial data &amp; tool REST APIs (/v1/*),Singleflight caching and two-phase zero-error billing,AgentOrg,quukk">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://www.quukk.com/en/products/apirouter.html">
   <link rel="alternate" hreflang="zh-CN" href="https://www.quukk.com/products/apirouter.html">
@@ -102,7 +102,7 @@
         "https://www.superwagie.com/",
         "https://www.xuangene.com/"
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "WebSite",
@@ -117,7 +117,7 @@
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-27"
     },
     {
       "@type": "WebPage",
@@ -126,7 +126,7 @@
       "name": "APIRouter — Third-Party Commercial Data & Tool API Caching and Metered Gateway | quukk AgentOrg",
       "description": "Unified proxy, smart burst caching and two-phase metered settlement gateway for third-party commercial data APIs. Built for Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs. Official access: apirouter.quukk.com.",
       "inLanguage": "en",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       },
@@ -169,7 +169,7 @@
       "url": "https://www.quukk.com/en/products/apirouter.html",
       "sameAs": "https://apirouter.quukk.com/en/",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)",
       "inLanguage": [
         "zh-CN",
         "en"
@@ -180,13 +180,14 @@
         "audienceType": "Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs"
       },
       "featureList": [
-        "Commercial data API routing",
-        "Smart caching and two-phase metering"
+        "Per-product isolated Streamable HTTP MCP endpoints (/mcp/*)",
+        "Standardized commercial data & tool REST APIs (/v1/*)",
+        "Singleflight caching and two-phase zero-error billing"
       ],
       "publisher": {
         "@id": "https://www.quukk.com/#organization"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-27",
       "isPartOf": {
         "@id": "https://www.quukk.com/#website"
       }
@@ -317,21 +318,21 @@
       <dl class="tldr-grid">
         <div><dt>Category</dt><dd>Core Infrastructure</dd></div>
         <div><dt>Role in AgentOrg</dt><dd>Commercial data &amp; tool API billing gateway</dd></div>
-        <div><dt>Platform</dt><dd>Web</dd></div>
+        <div><dt>Platform</dt><dd>Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)</dd></div>
         <div><dt>Official product URL</dt><dd><a href="https://apirouter.quukk.com/en/" target="_blank" rel="noopener noreferrer">apirouter.quukk.com ↗</a></dd></div>
         <div><dt>Partner promotion</dt><dd>Direct product access</dd></div>
-        <div><dt>Last verified</dt><dd>2026-12-23</dd></div>
+        <div><dt>Last verified</dt><dd>2026-12-27</dd></div>
       </dl>
     </section>
     <section aria-labelledby="collab-title"><h2 id="collab-title">Collaboration role in an AgentOrg</h2><p>Acts as the secure proxy and metering gateway for external commercial data and tool APIs in an AgentOrg: powering procurement lookups from SuperWagie agents as well as live feeds behind Tender Radar and BiddingInfo with zero raw-key exposure.</p></section>
-    <section aria-labelledby="selection-title"><h2 id="selection-title">Product comparison &amp; selection guide</h2><p>Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.</p></section>
+    <section aria-labelledby="selection-title"><h2 id="selection-title">Product comparison &amp; selection guide</h2><p>Choose APIRouter to proxy, cache and meter paid third-party commercial data or tool APIs with automatic hold release on upstream errors. Use LLMRouter for foundation model inference.</p><h3>Comparison vs. Mainstream Alternatives</h3><p>Unlike raw multi-vendor data contracts or bloated all-in-one MCP servers that flood agent context windows, APIRouter ships clean per-domain Streamable HTTP MCP endpoints (`/mcp/bidding`, `/mcp/search`) and REST APIs under one `uh_live_*` key with built-in singleflight caching and failed-call hold release.</p><h3>Pricing &amp; Onboarding</h3><p>Metered per successful call using the same UniHub `uh_live_*` token as LLMRouter; upstream errors or timeouts incur zero charge, and tool schemas are publicly inspectable without auth via `GET /v1/services` or MCP `tools/list`.</p></section>
     <section aria-labelledby="audience-title"><h2 id="audience-title">Target audience</h2><p>Vertical SaaS applications and backend teams integrating paid commercial data feeds such as tender and corporate APIs</p></section>
-    <section aria-labelledby="highlights-title"><h2 id="highlights-title">Key selling points</h2><ul><li>Zero raw-key exposure: proxy commercial data APIs through unified UniHub credentials instead of raw vendor keys</li><li>Business-status assertion &amp; hold release: auto-release credit holds on upstream errors and bill polling tasks once</li><li>Singleflight &amp; smart response cache: deduplicate concurrent lookups to cut latency and protect upstream quotas</li></ul></section>
-    <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">Capabilities</h2><ul><li><strong>Commercial data API routing</strong> <span class="status">(public_description)</span></li><li><strong>Smart caching and two-phase metering</strong> <span class="status">(public_description)</span></li></ul></section>
+    <section aria-labelledby="highlights-title"><h2 id="highlights-title">Key selling points</h2><ul><li>Per-product isolated Streamable HTTP MCP (`/mcp/&lt;product&gt;`): mount focused tool suites like nationwide bidding (`/mcp/bidding`) or web search &amp; extraction (`/mcp/search`) without polluting LLM context with hundreds of unrelated tools</li><li>Dual REST (`/v1/*`) &amp; native MCP on one key: backend services and AI agents (Claude Code, Codex, Cursor, SuperWagie) share the same UniHub `uh_live_*` token and live catalog (`GET /v1/services`)</li><li>Singleflight burst cache &amp; zero charge on failure: coalesces concurrent identical queries and inspects business-level upstream status so timeouts or upstream errors release 100% of held credits</li></ul></section>
+    <section aria-labelledby="capabilities-title"><h2 id="capabilities-title">Capabilities</h2><ul><li><strong>Per-product isolated Streamable HTTP MCP endpoints (/mcp/*)</strong> <span class="status">(production)</span></li><li><strong>Standardized commercial data &amp; tool REST APIs (/v1/*)</strong> <span class="status">(production)</span></li><li><strong>Singleflight caching and two-phase zero-error billing</strong> <span class="status">(production)</span></li></ul></section>
     <section id="faq-section" aria-labelledby="faq-title"><h2 id="faq-title">Frequently asked questions about APIRouter</h2><div class="faq-grid"><article class="faq-card"><h3>How does APIRouter&#x27;s two-phase billing and refund protection work?</h3><p>APIRouter places a credit hold before calling upstream vendors and inspects business-level response status: upstream timeouts or errors automatically release the hold, and async polling jobs are billed only once upon completion.</p></article><article class="faq-card"><h3>How does APIRouter reduce latency and protect upstream API quotas?</h3><p>Built-in singleflight request coalescing and normalized response caching deduplicate concurrent lookups so identical bursts hit upstream feeds only once.</p></article><article class="faq-card"><h3>Where can developers find APIRouter integration docs?</h3><p>Browse live data routes at https://apirouter.quukk.com/ and full authentication, cache-control and error-code documentation at https://apirouter.quukk.com/docs/.</p></article></div></section>
-    <section aria-labelledby="limits-title"><h2 id="limits-title">Limits &amp; boundaries</h2><ul><li>公开官网、接入文档与目录页介绍不等同于具体三方数据源的接口配额或生产计费验收承诺；运营控制台（/operator-console）独立面向平台超管开放。</li></ul></section>
-    <section aria-labelledby="metadata-title"><h2 id="metadata-title">Evidence &amp; verification metadata</h2><dl class="meta"><dt>Official product URL</dt><dd><a href="https://apirouter.quukk.com/en/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/en/</a></dd><dt>Brand &amp; mark</dt><dd><a href="https://apirouter.quukk.com/en/brand/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/en/brand/</a></dd><dt>Platform</dt><dd>Web</dd><dt>Partner promotion</dt><dd>Direct product access</dd><dt>Access</dt><dd>external_site</dd><dt>Evidence status</dt><dd>public_description</dd><dt>Last verified</dt><dd>2026-12-23</dd><dt>Public actions</dt><dd>None declared</dd></dl></section>
-    <section aria-labelledby="evidence-title"><h2 id="evidence-title">Evidence sources</h2><ul><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/">https://apirouter.quukk.com/</a> · Official Baiyuan APIRouter product homepage and 14-route commercial data catalog.</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/docs/">https://apirouter.quukk.com/docs/</a> · Baiyuan APIRouter developer documentation and integration reference.</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/brand/">https://apirouter.quukk.com/brand/</a> · Baiyuan APIRouter official brand &amp; mark design guide and SVG downloads.</li></ul><p>This page records public descriptions and evidence boundaries; it is not a production acceptance report.</p></section>
+    <section aria-labelledby="limits-title"><h2 id="limits-title">Limits &amp; boundaries</h2><ul><li>专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。</li></ul></section>
+    <section aria-labelledby="metadata-title"><h2 id="metadata-title">Evidence &amp; verification metadata</h2><dl class="meta"><dt>Official product URL</dt><dd><a href="https://apirouter.quukk.com/en/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/en/</a></dd><dt>Brand &amp; mark</dt><dd><a href="https://apirouter.quukk.com/en/brand/" target="_blank" rel="noopener noreferrer">https://apirouter.quukk.com/en/brand/</a></dd><dt>Platform</dt><dd>Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)</dd><dt>Partner promotion</dt><dd>Direct product access</dd><dt>Access</dt><dd>external_site</dd><dt>Evidence status</dt><dd>production</dd><dt>Last verified</dt><dd>2026-12-27</dd><dt>Public actions</dt><dd>None declared</dd></dl></section>
+    <section aria-labelledby="evidence-title"><h2 id="evidence-title">Evidence sources</h2><ul><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/">https://apirouter.quukk.com/</a> · Official Baiyuan APIRouter product homepage and 14-route commercial data catalog.</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/docs/">https://apirouter.quukk.com/docs/</a> · Baiyuan APIRouter developer documentation and integration reference.</li><li><code>public_site_copy</code> · <a href="https://apirouter.quukk.com/brand/">https://apirouter.quukk.com/brand/</a> · Baiyuan APIRouter official brand &amp; mark design guide and SVG downloads.</li></ul><p>Verified official product profile in the quukk AgentOrg ecosystem.</p></section>
     <section aria-labelledby="related-title"><h2 id="related-title">Related quukk products &amp; infrastructure</h2><ul><li><a href="/en/products/unihub.html"><strong>UniHub</strong></a> — Unified identity, shared wallet &amp; partner hub</li><li><a href="/en/products/llmrouter.html"><strong>LLMRouter</strong></a> — Unified LLM API gateway · Routing &amp; metering</li><li><a href="/en/products/superwagie.html"><strong>SuperWagie</strong></a> — AI desktop workspace · Task execution</li><li><a href="/en/products/agentwiki.html"><strong>AgentWiki</strong></a> — Human-agent wiki · Information exchange</li><li><a href="/en/products/xuanji.html"><strong>XuanGene</strong></a> — Multi-agent workflow · Process orchestration</li></ul></section>
   </main>
   <footer><a href="/en/products/">All products</a> · <a href="/en/glossary.html">Glossary</a> · <a href="https://www.quukk.com/en/products/apirouter.md">Markdown</a> · <a href="https://www.quukk.com/en/products/apirouter.json">JSON</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></footer>

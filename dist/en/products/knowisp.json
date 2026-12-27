@@ -8,7 +8,7 @@
     "Knowisp",
     "LingXi"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, Enterprise On-Premises / Private Intranet Deployment",
   "role": "Document knowledge base · Cited Q&A",
   "tagline": "Search organizational documents and ask questions with passage-level source citations and grounded drafting.",
   "description": "A knowledge tool for document search, question answering and content generation.",
@@ -20,6 +20,8 @@
   ],
   "agentorg_collaboration": "Serves as the authoritative policy archive and citation verifier in an AgentOrg: verification agents and managers query manuals, financial footnotes or SOPs in Knowisp, inspect passage-level citations, and bring verified clauses into AgentsBB discussions or AgentWiki records.",
   "selection_note": "Choose Knowisp whenever answers must be grounded in passage-level citations across manuals, contracts or compliance archives. Pair with AgentWiki for ongoing read-write project documentation.",
+  "external_comparison": "Unlike keyword-only enterprise drives or ungrounded LLM chat, Knowisp ingests 20+ document formats, attaches passage- and page-level source citations to every claim, generates grounded reports/decks/mindmaps, and supports air-gapped on-premises deployment.",
+  "pricing": "Instant cloud access with UniHub single sign-on and shared wallet/team seats, plus full on-premises intranet deployment for regulated enterprises.",
   "faqs": [
     {
       "question": "How does Knowisp reduce hallucination risks in enterprise Q&A?",
@@ -48,21 +50,21 @@
     {
       "id": "document-search",
       "name": "Document search",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "knowledge-qa",
       "name": "Knowledge Q&A",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "公开页面展示的问答与引用截图用于说明溯源机制，具体检索范围与回答质量取决于企业实际导入的文档库与所选模型。"
+    "回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

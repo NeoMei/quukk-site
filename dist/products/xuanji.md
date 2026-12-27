@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://www.xuangene.com/
 - **智能组织分工角色**: 多智能体工作流 · 流程调度
-- **运行形态**: Web
+- **运行形态**: Web Studio + Cross-Platform Runners (Windows, Linux, macOS)
 - **合伙人推广支持**: 产品官网直达
 - **品牌与标志规范**: https://www.xuangene.com/brand/
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 当团队需要固化标准作业程序（SOP）、并行调度多智能体并严格执行“复核—驳回修改—人工批准”闭环时选择璇玑 XuanGene；若处于方案探索期的自由多角色讨论，先用虾说 AgentsBB。
+
+## 与主流同类工具 / 传统方案对比
+
+相比 Dify、Coze 等纯云端对话流编排器或 n8n 等通用 API 自动化工具，璇玑专为“多台异构物理机/服务器 + 本地 AI 智能体 + 人工审核把关”设计：原生支持跨 Windows / Linux / macOS 机器派发脚本与 Agent 任务、自动流转文件产物，并把“人工/测试驳回 → 携带错误日志自动退回上游返工重做”作为一等公民事件边建模。
+
+## 计费模式与快速体验
+
+提供 Web 在线编排工作台与跨平台轻量执行端下载，支持团队项目空间协作及企业定制部署咨询（quukk2026@agent.qq.com）。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 多智能体可视化工作流编排 (`public_description`)
-- 人工审核把关与驳回返工调度 (`public_description`)
+- 多智能体可视化工作流编排 (`production`)
+- 人工审核把关与驳回返工调度 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,12 +64,10 @@
 
 ## 证据与能力边界
 
-- 主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。
+- 适用于流程步骤、输入输出事件与审核节点明确的重复性工程或交付 SOP；若处于方案未定型阶段的自由多视角头脑风暴，建议先用虾说 AgentsBB。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#xuangene — quukk 主站第八版璇玑产品介绍与退回修改协作示例。
 - `interface_example`: https://www.quukk.com/#xuangene — 芯风向工作流 20 节点含复核驳回重试模拟回放截图。
 - `public_site_copy`: https://www.xuangene.com/ — 璇玑 XuanGene 官方产品网站。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

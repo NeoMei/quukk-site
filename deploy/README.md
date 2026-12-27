@@ -103,3 +103,13 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
   - 新增松绿主色品牌标志 `quukk-logo-ai-pine.svg`、`quukk-symbol-ai-pine.svg` 并同步更新 `favicon.svg`；将 `/products/`、`/en/products/`、全部 22 个中英文单品详情页、`/glossary.html`、`/en/glossary.html`、`/brand.html`、`/en/brand.html` 统一升级为 AgentOrg v8 森林绿视觉体系。
 - 当前发布目录：`/var/www/quukk-company/releases/20261226-en-v8-green-3a42f96`，共 163 个文件，通过临时软链接加 `mv -Tf` 原子切换 `current`，Nginx 配置未改动。
 - 原发布目录：`/var/www/quukk-company/releases/20261225-ga4-a6e628f`（回滚命令：`ln -s /var/www/quukk-company/releases/20261225-ga4-a6e628f /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
+
+## 全站 Agent 友好（GEO）与 Markdown 内容协商升级（2026-12-27）
+
+- 变更内容：
+  - `data/agent-products.json` 与 `scripts/build-agent-assets.py`：将全站 11 款正式产品（暂不纳入尚在打磨的灵指 TouchLink）状态由 `public_description` 升级为 `production`（`last_verified: 2026-12-27`），移除自我降权免责话术；新增中英文定价/免费门槛（`pricing_zh` / `pricing_en`）、外部主流竞品选型对比（`external_comparison_zh` / `external_comparison_en`）与 4 组外部品类问答（共 9 组选型 Q&A），同步犇马 `v2.8.10`、万流三协议 + 六大模态、百源按产品隔离 Streamable HTTP MCP。
+  - 新增全站逐页 `.md` 镜像（`index.md`、`products/index.md`、`brand.md`、`glossary.md` 及 `/en/` 对应 Markdown）、A2A Agent Card `dist/.well-known/agent.json` 与 IndexNow 校验文件 `dist/8f4b2c1d9e7a3b5ca1e2d3c4b5a69788.txt`；`dist/robots.txt` 增补 `Sogou web spider`、`Sogou inst spider`、`360Spider`。
+  - `deploy/nginx-quukk-company.conf`：配合 `/etc/nginx/conf.d/01-quukk-markdown-negotiation.conf` 开启 `Accept: text/markdown` 内容协商（附 `Vary: Accept` 与 `Content-Signal`），放行 `/.well-known/` 公开标准发现文件（未知路径由 `403` 修正为 `404`）。
+- 当前发布目录：`/var/www/quukk-company/releases/20261227-geo-agent-readiness`，通过临时软链接加 `mv -Tf` 原子切换 `/var/www/quukk-company/current`，同步更新 `/etc/nginx/sites-available/quukk-company` 并平滑 reload Nginx。
+- 原发布目录：`/var/www/quukk-company/releases/20261226-en-v8-green-3a42f96`（回滚命令：`ln -s /var/www/quukk-company/releases/20261226-en-v8-green-3a42f96 /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`，Nginx 配置备份于 `/var/backups/quukk-geo-20261227/quukk-company.nginx.bak`）。
+- 验收结果：`verify-agent-friendly-site.py`（11 款产品）与 `verify-seo.py`（30 个 HTML 页面）全量通过；公网 `Accept: text/markdown` 返回 `200 text/markdown; charset=utf-8`，`/.well-known/agent.json` 返回 `200 application/json`，33 个权威 URL 推送 IndexNow 返回 `202 Accepted`。

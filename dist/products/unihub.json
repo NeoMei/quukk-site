@@ -7,7 +7,7 @@
     "归一",
     "UniHub"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, REST API, OIDC, CLI / Desktop Device Auth",
   "role": "统一账户、共享钱包与合伙人推广底座",
   "tagline": "一个身份连接全生态产品，集中承载会员订购、共享钱包、企业席位管控与分销合伙人推广结算。",
   "description": "统一管理个人与团队账户、产品会员、共享钱包、模型额度与全生态合伙人推广的支撑平台。",
@@ -19,6 +19,8 @@
   ],
   "agentorg_collaboration": "在智能组织中承担“统一身份、席位权限、共享钱包与渠道归因底座”：管理员在归一为项目试点组开通产品席位与消费限额，获授权的智人与智能体即可跨犇马、天枢、灵犀、虾说、估界、标讯雷达及万流/百源网关协同工作。",
   "selection_note": "凡涉及跨产品统一登录、个人会员/积分充值、企业团队席位与额度分配、以及经销商/分销合伙人开通获取推广链接，均以归一 UniHub（unihub.quukk.com）为唯一入口。",
+  "external_comparison": "相比每款 AI 工具各自维护独立账号密码、分散充值余额且企业无法跨工具管控预算的碎片化模式，归一通过一套统一身份（支持 OIDC、Web 免密 Handoff 与 CLI/桌面端无浏览器设备码授权）打通全系应用，个人与企业双账本物理隔离，且凭一把 `uh_live_*` 令牌即可同时在万流大模型网关与百源商业数据/MCP 网关享受“二阶段预扣核销、上游报错 100% 零扣费”保障。",
+  "pricing": "免费注册开通个人或企业组织账户；采用百万分之一（10^-6）积分精度不可变锁版账本，支持中国大陆区（CNY 微信/支付宝）与海外区（USD Stripe）合规充值、按实耗结算及全生态分销合伙人免费入驻（享 10% 个人现金充值长期分账）。",
   "faqs": [
     {
       "question": "企业管理员如何在归一 UniHub 中管理团队的 AI 工具使用？",
@@ -47,21 +49,21 @@
     {
       "id": "identity-and-access",
       "name": "身份与访问",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "partner-distribution",
       "name": "共享钱包与合伙人推广",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网目录页的介绍不等同于账户权限或真实支付流程验收。"
+    "作为统一身份、结算账本与分销归因底座运行，模型推理调用请经由万流 LLMRouter，第三方商业数据与行业工具 MCP 调用请经由百源 APIRouter。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

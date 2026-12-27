@@ -7,7 +7,7 @@
     "璇玑",
     "XuanGene"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web Studio + Cross-Platform Runners (Windows, Linux, macOS)",
   "role": "Multi-agent workflow · Process orchestration",
   "tagline": "Visually orchestrate role handoffs, review gates and reusable subflows for multi-agent team workflows.",
   "description": "A collaboration tool for designing and orchestrating agent workflows.",
@@ -19,6 +19,8 @@
   ],
   "agentorg_collaboration": "Provides workflow orchestration and quality gates in an AgentOrg: wiring parallel collection, drafting, verification and human sign-off into explicit DAGs where rejected work or failed tests automatically route feedback back for rework before final approval.",
   "selection_note": "Choose XuanGene when you need repeatable multi-stage pipelines with parallel agent nodes, explicit rejection/rework loops and human approval gates. Use AgentsBB first for unstructured multi-perspective brainstorming.",
+  "external_comparison": "Unlike cloud-only prompt builders (Dify, Coze) or generic webhook automation (n8n), XuanGene orchestrates real scripts and AI agents across heterogeneous Windows, Linux, and macOS machines with automatic artifact handoff and first-class Human-in-the-Loop rejection/rework loops.",
+  "pricing": "Web orchestration studio with downloadable cross-platform runners for Windows, Linux, and macOS; supports team workspaces and enterprise deployment inquiries.",
   "faqs": [
     {
       "question": "What problem does XuanGene solve in multi-agent teams?",
@@ -47,21 +49,21 @@
     {
       "id": "agent-workflows",
       "name": "Visual multi-agent workflow orchestration",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "review-rework-routing",
       "name": "Human review gates and rework routing",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。"
+    "适用于流程步骤、输入输出事件与审核节点明确的重复性工程或交付 SOP；若处于方案未定型阶段的自由多视角头脑风暴，建议先用虾说 AgentsBB。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

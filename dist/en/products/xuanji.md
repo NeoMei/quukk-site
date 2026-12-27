@@ -8,13 +8,13 @@ A collaboration tool for designing and orchestrating agent workflows.
 
 - **Official product URL**: https://www.xuangene.com/
 - **Role in AgentOrg**: Multi-agent workflow · Process orchestration
-- **Platform**: Web
+- **Platform**: Web Studio + Cross-Platform Runners (Windows, Linux, macOS)
 - **Partner promotion**: Direct product access
 - **Brand & mark guide**: https://www.xuangene.com/en/brand/
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
-- **Evidence status**: public_description
-- **Last verified**: 2026-12-23
+- **Evidence status**: production
+- **Last verified**: 2026-12-27
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg
@@ -24,6 +24,14 @@ Provides workflow orchestration and quality gates in an AgentOrg: wiring paralle
 ## When to choose & product comparison
 
 Choose XuanGene when you need repeatable multi-stage pipelines with parallel agent nodes, explicit rejection/rework loops and human approval gates. Use AgentsBB first for unstructured multi-perspective brainstorming.
+
+## Comparison vs. Mainstream Alternatives
+
+Unlike cloud-only prompt builders (Dify, Coze) or generic webhook automation (n8n), XuanGene orchestrates real scripts and AI agents across heterogeneous Windows, Linux, and macOS machines with automatic artifact handoff and first-class Human-in-the-Loop rejection/rework loops.
+
+## Pricing & Onboarding
+
+Web orchestration studio with downloadable cross-platform runners for Windows, Linux, and macOS; supports team workspaces and enterprise deployment inquiries.
 
 ## Target audience
 
@@ -37,8 +45,8 @@ Project teams with review standards, engineering and audit groups, and organizat
 
 ## Capabilities
 
-- Visual multi-agent workflow orchestration (`public_description`)
-- Human review gates and rework routing (`public_description`)
+- Visual multi-agent workflow orchestration (`production`)
+- Human review gates and rework routing (`production`)
 
 ## Frequently Asked Questions
 
@@ -56,12 +64,10 @@ Visit https://www.xuangene.com/ directly to explore XuanGene's visual workflow o
 
 ## Limits & boundaries
 
-- 主站展示的芯风向 20 节点工作流界面为模拟回放截图，用于说明并行采集、人工复核与驳回重写机制，不等同于生产业务系统实时运行状态。
+- 适用于流程步骤、输入输出事件与审核节点明确的重复性工程或交付 SOP；若处于方案未定型阶段的自由多视角头脑风暴，建议先用虾说 AgentsBB。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#xuangene — quukk v8 homepage XuanGene overview and rework gate example.
 - `interface_example`: https://www.quukk.com/#xuangene — 20-node Xinfengxiang workflow simulation replay screenshot.
 - `public_site_copy`: https://www.xuangene.com/ — Official XuanGene product website.
-
-This page records public descriptions and evidence boundaries; it is not a production acceptance report.

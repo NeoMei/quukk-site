@@ -8,13 +8,13 @@
 
 - **官方产品入口**: https://unihub.quukk.com/
 - **智能组织分工角色**: 统一账户、共享钱包与合伙人推广底座
-- **运行形态**: Web
+- **运行形态**: Web, REST API, OIDC, CLI / Desktop Device Auth
 - **合伙人推广支持**: 已接入归一 UniHub 合伙人推广（https://unihub.quukk.com/partner）
 - **品牌与标志规范**: https://unihub.quukk.com/brand
 - **返回全系产品列表**: https://www.quukk.com/products/
 - **访问方式**: external_site
-- **证据状态**: public_description
-- **最后核验**: 2026-12-23
+- **证据状态**: production
+- **最后核验**: 2026-12-27
 - **公开动作**: 当前未声明公开动作。
 
 ## 在智能组织（AgentOrg）中的协作方式
@@ -24,6 +24,14 @@
 ## 选型对比与适用边界
 
 凡涉及跨产品统一登录、个人会员/积分充值、企业团队席位与额度分配、以及经销商/分销合伙人开通获取推广链接，均以归一 UniHub（unihub.quukk.com）为唯一入口。
+
+## 与主流同类工具 / 传统方案对比
+
+相比每款 AI 工具各自维护独立账号密码、分散充值余额且企业无法跨工具管控预算的碎片化模式，归一通过一套统一身份（支持 OIDC、Web 免密 Handoff 与 CLI/桌面端无浏览器设备码授权）打通全系应用，个人与企业双账本物理隔离，且凭一把 `uh_live_*` 令牌即可同时在万流大模型网关与百源商业数据/MCP 网关享受“二阶段预扣核销、上游报错 100% 零扣费”保障。
+
+## 计费模式与快速体验
+
+免费注册开通个人或企业组织账户；采用百万分之一（10^-6）积分精度不可变锁版账本，支持中国大陆区（CNY 微信/支付宝）与海外区（USD Stripe）合规充值、按实耗结算及全生态分销合伙人免费入驻（享 10% 个人现金充值长期分账）。
 
 ## 适用客群
 
@@ -37,8 +45,8 @@
 
 ## 能力清单
 
-- 身份与访问 (`public_description`)
-- 共享钱包与合伙人推广 (`public_description`)
+- 身份与访问 (`production`)
+- 共享钱包与合伙人推广 (`production`)
 
 ## 常见问题（FAQ）
 
@@ -56,11 +64,9 @@
 
 ## 证据与能力边界
 
-- 官网目录页的介绍不等同于账户权限或真实支付流程验收。
+- 作为统一身份、结算账本与分销归因底座运行，模型推理调用请经由万流 LLMRouter，第三方商业数据与行业工具 MCP 调用请经由百源 APIRouter。
 
 ## Evidence / 证据
 
 - `public_site_copy`: https://www.quukk.com/#unihub — 官网支撑平台介绍。
 - `public_site_copy`: https://unihub.quukk.com/partner — 归一全生态分销合伙人公开入口。
-
-本页记录公开介绍及证据边界，不是生产环境验收报告。

@@ -7,7 +7,7 @@
     "犇马",
     "SuperWagie"
   ],
-  "operating_system": "macOS, Windows, Linux",
+  "operating_system": "macOS (Apple Silicon), Windows 10/11 (x64)",
   "role": "AI desktop workspace · Task execution",
   "tagline": "Drive research, writing and coding from raw material to finished deliverables in one local workspace.",
   "description": "A local AI work and coding agent for work and creation tasks.",
@@ -19,6 +19,9 @@
   ],
   "agentorg_collaboration": "Serves as the local task execution workbench in an AgentOrg: Agentors draft proposals, process local files and write code in SuperWagie, calling models via LLMRouter and external data via APIRouter under their UniHub identity before handing deliverables off to AgentWiki.",
   "selection_note": "Choose SuperWagie when individuals or developers need a local desktop workspace for files, writing and coding. Pair with AgentWiki for shared online team handoffs or XuanGene for multi-stage approval workflows.",
+  "external_comparison": "Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine.",
+  "pricing": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.",
+  "software_version": "v2.8.10",
   "faqs": [
     {
       "question": "Which operating systems does SuperWagie support?",
@@ -47,21 +50,21 @@
     {
       "id": "work-and-creation",
       "name": "Work and creation",
-      "status": "public_description"
+      "status": "production"
     },
     {
       "id": "local-project-workspace",
       "name": "Local project workspace",
-      "status": "public_description"
+      "status": "production"
     }
   ],
   "limits": [
-    "官网目录页的介绍不等同于登录后的端到端功能验收。"
+    "桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",

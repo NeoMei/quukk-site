@@ -1,0 +1,157 @@
+{
+  "name": "quukk AgentOrg Ecosystem",
+  "description": "quukk builds AI productivity apps, vertical intelligence products and unified infrastructure for the AgentOrg: Agentors lead teams of AI agents across SuperWagie, AgentWiki, Knowisp, AgentsBB and XuanGene—backed by Tender Radar, BiddingInfo, SongReborn, and the UniHub, LLMRouter and APIRouter foundation.",
+  "description_zh": "quukk 为智能组织（AgentOrg）提供 AI 生产力应用、垂直行业数据与统一网关底座：带领智能体协作的智人（Agentor）借助犇马、天枢、灵犀、虾说与璇玑完成任务起草、文档交接、原文溯源、多智能体讨论与审核调度，结合估界、标讯雷达与扒带猫等垂直应用，并由归一、万流、百源统一承载身份、模型路由与商业数据接口。",
+  "url": "https://www.quukk.com/",
+  "version": "2026.12.27",
+  "provider": {
+    "organization": "quukk",
+    "url": "https://www.quukk.com/",
+    "contact": "quukk2026@agent.qq.com"
+  },
+  "documentationUrl": "https://www.quukk.com/llms-full.txt",
+  "capabilities": {
+    "streaming": true,
+    "contentNegotiation": [
+      "text/markdown",
+      "application/json",
+      "text/html"
+    ]
+  },
+  "authentication": {
+    "schemes": [
+      "Bearer",
+      "OIDC",
+      "OAuth2",
+      "DeviceCode"
+    ],
+    "issuer": "https://unihub.quukk.com",
+    "openidConfiguration": "https://unihub.quukk.com/.well-known/openid-configuration",
+    "oauthAuthorizationServer": "https://unihub.quukk.com/.well-known/oauth-authorization-server",
+    "tokenFormat": "uh_live_<UNIHUB_API_KEY>"
+  },
+  "endpoints": {
+    "llmsTxt": "https://www.quukk.com/llms.txt",
+    "llmsFullTxt": "https://www.quukk.com/llms-full.txt",
+    "agentManifest": "https://www.quukk.com/agent-manifest.json",
+    "llmGateway": "https://llmrouter.quukk.com/",
+    "commercialDataCatalog": "https://apirouter.quukk.com/v1/services",
+    "mcpRoot": "https://apirouter.quukk.com/mcp",
+    "mcpSuites": [
+      "https://apirouter.quukk.com/mcp/bidding",
+      "https://apirouter.quukk.com/mcp/search"
+    ]
+  },
+  "products": [
+    {
+      "id": "superwagie",
+      "name_zh": "犇马 SuperWagie",
+      "name_en": "SuperWagie",
+      "category": "application",
+      "url": "https://www.superwagie.com/",
+      "url_en": "https://www.superwagie.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/superwagie.md",
+      "markdown_en": "https://www.quukk.com/en/products/superwagie.md"
+    },
+    {
+      "id": "agentwiki",
+      "name_zh": "天枢 AgentWiki",
+      "name_en": "AgentWiki",
+      "category": "application",
+      "url": "https://agentwiki.quukk.com/",
+      "url_en": "https://agentwiki.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/agentwiki.md",
+      "markdown_en": "https://www.quukk.com/en/products/agentwiki.md"
+    },
+    {
+      "id": "xuanji",
+      "name_zh": "璇玑 XuanGene",
+      "name_en": "XuanGene",
+      "category": "application",
+      "url": "https://www.xuangene.com/",
+      "url_en": "https://www.xuangene.com/product/en",
+      "markdown_zh": "https://www.quukk.com/products/xuanji.md",
+      "markdown_en": "https://www.quukk.com/en/products/xuanji.md"
+    },
+    {
+      "id": "knowisp",
+      "name_zh": "灵犀 Knowisp",
+      "name_en": "Knowisp",
+      "category": "application",
+      "url": "https://knowisp.quukk.com/",
+      "url_en": "https://knowisp.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/knowisp.md",
+      "markdown_en": "https://www.quukk.com/en/products/knowisp.md"
+    },
+    {
+      "id": "agentbb",
+      "name_zh": "虾说 AgentsBB",
+      "name_en": "AgentsBB",
+      "category": "application",
+      "url": "https://agentsbb.quukk.com/",
+      "url_en": "https://agentsbb.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/agentbb.md",
+      "markdown_en": "https://www.quukk.com/en/products/agentbb.md"
+    },
+    {
+      "id": "tender-radar",
+      "name_zh": "估界 Tender Radar",
+      "name_en": "Tender Radar",
+      "category": "industry",
+      "url": "https://tender.quukk.com/",
+      "url_en": "https://tender.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/tender-radar.md",
+      "markdown_en": "https://www.quukk.com/en/products/tender-radar.md"
+    },
+    {
+      "id": "biddinginfo",
+      "name_zh": "标讯雷达 BiddingInfo",
+      "name_en": "BiddingInfo",
+      "category": "industry",
+      "url": "https://biddinginfo.quukk.com/",
+      "url_en": "https://biddinginfo.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/biddinginfo.md",
+      "markdown_en": "https://www.quukk.com/en/products/biddinginfo.md"
+    },
+    {
+      "id": "badaimao",
+      "name_zh": "扒带猫 SongReborn",
+      "name_en": "SongReborn",
+      "category": "industry",
+      "url": "https://badaimao.quukk.com/",
+      "url_en": "https://badaimao.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/badaimao.md",
+      "markdown_en": "https://www.quukk.com/en/products/badaimao.md"
+    },
+    {
+      "id": "unihub",
+      "name_zh": "归一 UniHub",
+      "name_en": "UniHub",
+      "category": "support",
+      "url": "https://unihub.quukk.com/",
+      "url_en": "https://unihub.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/unihub.md",
+      "markdown_en": "https://www.quukk.com/en/products/unihub.md"
+    },
+    {
+      "id": "llmrouter",
+      "name_zh": "万流 LLMRouter",
+      "name_en": "LLMRouter",
+      "category": "support",
+      "url": "https://llmrouter.quukk.com/",
+      "url_en": "https://llmrouter.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/llmrouter.md",
+      "markdown_en": "https://www.quukk.com/en/products/llmrouter.md"
+    },
+    {
+      "id": "apirouter",
+      "name_zh": "百源 APIRouter",
+      "name_en": "APIRouter",
+      "category": "support",
+      "url": "https://apirouter.quukk.com/",
+      "url_en": "https://apirouter.quukk.com/en/",
+      "markdown_zh": "https://www.quukk.com/products/apirouter.md",
+      "markdown_en": "https://www.quukk.com/en/products/apirouter.md"
+    }
+  ]
+}

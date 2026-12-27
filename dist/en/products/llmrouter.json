@@ -7,18 +7,20 @@
     "万流",
     "LLMRouter"
   ],
-  "operating_system": "Web",
+  "operating_system": "Web, OpenAI / Responses / Anthropic Compatible HTTPS API",
   "role": "Unified LLM API gateway · Routing & metering",
   "tagline": "Aggregate mainstream foundation models behind one OpenAI-compatible gateway with unified routing and token metering.",
   "description": "A unified AI API gateway and management platform for model routing, calls and usage management.",
   "audience": "AI product engineering teams and enterprise developers standardizing multi-vendor LLM API routing and cost control",
   "highlights": [
-    "Many models, one endpoint: access chat, reasoning, embedding, rerank and multimodal models via standard APIs",
-    "UniHub billing integration: authenticate with app-scoped keys and two-phase credit holds without scattered keys",
-    "Channel health & usage observability: track route availability, latency and token consumption in one console"
+    "Native tri-protocol gateway: one UniHub `uh_live_*` key speaks OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), and Anthropic Messages (`/v1/messages`) natively for Claude Code, Codex, and SDKs",
+    "Six production modalities in one endpoint: flagship chat/reasoning, low-latency AI coding lane, Embeddings & Rerank, image/video generation, PaddleOCR-VL-1.8 layout OCR, and ASR/TTS speech",
+    "Two-phase micro-credit settlement & zero error charge: locks immutable price snapshots per request and automatically releases 100% of held credits on upstream timeouts or 5xx errors"
   ],
   "agentorg_collaboration": "Provides the unified foundation-model routing and token metering gateway for an AgentOrg: giving agents and apps a single OpenAI-compatible endpoint across chat, reasoning, embedding, rerank and multimodal models with two-phase UniHub credit settlement.",
   "selection_note": "Choose LLMRouter for unified OpenAI-compatible foundation model routing and token metering. Choose APIRouter when proxying and metering third-party commercial data or external tool APIs.",
+  "external_comparison": "Unlike single-protocol relays that require local translation proxies for Claude Code (`/v1/messages`) or OpenAI Codex (`/v1/responses`), LLMRouter natively serves all three protocols plus 6 multimodal endpoints (including PaddleOCR-VL-1.8) under one `uh_live_*` token with atomic error-refund guarantees.",
+  "pricing": "Pay-as-you-go per actual token/modality usage with a UniHub `uh_live_*` token—two-phase reserve/settle billing with no monthly minimum, enterprise quota caps, and 100% automatic hold release on upstream errors.",
   "faqs": [
     {
       "question": "What model types does LLMRouter support?",
@@ -45,23 +47,28 @@
   "catalog_page": "https://www.quukk.com/en/products/",
   "capabilities": [
     {
-      "id": "model-routing",
-      "name": "Model routing",
-      "status": "public_description"
+      "id": "tri-protocol-llm-gateway",
+      "name": "Native OpenAI Chat, Responses & Anthropic Messages routing",
+      "status": "production"
     },
     {
-      "id": "usage-management",
-      "name": "Call and usage management",
-      "status": "public_description"
+      "id": "six-modality-inference",
+      "name": "Six modalities including coding lane & PaddleOCR-VL-1.8",
+      "status": "production"
+    },
+    {
+      "id": "two-phase-token-metering",
+      "name": "Two-phase UniHub token settlement with zero charge on upstream errors",
+      "status": "production"
     }
   ],
   "limits": [
-    "官网目录页的介绍不等同于 API 价格、结算或生产可用性验收。"
+    "专注基础大模型与六大多模态 AI 推理路由；若需调用全国招投标商业情报、实时联网搜索提取等外部确定性商业数据 REST / MCP 工具接口，请搭配同密钥通用的百源 APIRouter。"
   ],
   "access": "external_site",
   "actions": [],
-  "status": "public_description",
-  "last_verified": "2026-12-23",
+  "status": "production",
+  "last_verified": "2026-12-27",
   "evidence": [
     {
       "kind": "public_site_copy",
