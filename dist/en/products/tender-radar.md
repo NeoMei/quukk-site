@@ -64,7 +64,7 @@ Yes. Tender Radar is connected to UniHub Partner Center (unihub.quukk.com/partne
 
 ## Limits & boundaries
 
-- 专为评估、估价、审价与造价咨询垂直行业调优；若企业属于 IT 软硬件、工程建设、物业服务或其他通用 ToB 行业，请选择全行业版标讯雷达 BiddingInfo。
+- Tuned specifically for appraisal, valuation, audit, and cost-consulting firms; if you operate in IT hardware/software, construction, facilities, or general B2B sectors, use the nationwide edition BiddingInfo.
 
 ## Evidence / 证据
 

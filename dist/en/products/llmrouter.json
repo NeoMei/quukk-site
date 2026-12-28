@@ -63,7 +63,7 @@
     }
   ],
   "limits": [
-    "专注基础大模型与六大多模态 AI 推理路由；若需调用全国招投标商业情报、实时联网搜索提取等外部确定性商业数据 REST / MCP 工具接口，请搭配同密钥通用的百源 APIRouter。"
+    "Focused on foundation LLMs and six-modality AI inference routing; for deterministic external commercial data feeds such as nationwide tender intelligence and live web search/extraction REST or MCP tools, pair it with APIRouter (same API key)."
   ],
   "access": "external_site",
   "actions": [],

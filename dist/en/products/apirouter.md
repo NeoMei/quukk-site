@@ -65,7 +65,7 @@ Browse live data routes at https://apirouter.quukk.com/ and full authentication,
 
 ## Limits & boundaries
 
-- 专注外部确定性商业数据源（如全国招投标、实时网页搜索与正文提取）与工具 REST/MCP 网关；大模型对话与多模态推理由同生态的万流 LLMRouter 承载。
+- Focused on deterministic external commercial data feeds (nationwide tenders, live web search, content extraction) and tool REST/MCP gateways; LLM chat and multimodal inference are served by LLMRouter.
 
 ## Evidence / 证据
 

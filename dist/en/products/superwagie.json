@@ -59,7 +59,7 @@
     }
   ],
   "limits": [
-    "桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。"
+    "Desktop client runs locally on macOS (Apple Silicon) or Windows 10/11 (x64); for browser-based real-time shared team documentation across people and agents, pair it with AgentWiki."
   ],
   "access": "external_site",
   "actions": [],

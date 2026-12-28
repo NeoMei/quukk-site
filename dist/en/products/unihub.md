@@ -64,7 +64,7 @@ Partners activate at https://unihub.quukk.com/partner to generate universal or p
 
 ## Limits & boundaries
 
-- 作为统一身份、结算账本与分销归因底座运行，模型推理调用请经由万流 LLMRouter，第三方商业数据与行业工具 MCP 调用请经由百源 APIRouter。
+- Operates as the unified identity, billing ledger, and partner attribution foundation; route foundation model inference through LLMRouter and third-party commercial data or tool MCP calls through APIRouter.
 
 ## Evidence / 证据
 
