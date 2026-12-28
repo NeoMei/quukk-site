@@ -21,9 +21,13 @@ VALID_CATEGORIES = ("application", "industry", "support")
 
 PREVIEW_DIMENSIONS: dict[str, tuple[int, int, str]] = {
     "/assets/agentorg/superwagie-current.jpg": (1440, 900, "image/jpeg"),
+    "/assets/agentorg/superwagie-current-en.jpg": (1440, 900, "image/jpeg"),
     "/assets/agentorg/workspace-zh.png": (2720, 1640, "image/png"),
+    "/assets/agentorg/workspace-en.png": (2720, 1640, "image/png"),
     "/assets/agentorg/xuangene-xinfengxiang.jpg": (1920, 1080, "image/jpeg"),
+    "/assets/agentorg/xuangene-chippulse-en.jpg": (1920, 1080, "image/jpeg"),
     "/assets/agentorg/ask.png": (2880, 1800, "image/png"),
+    "/assets/agentorg/ask-en.png": (2880, 1800, "image/png"),
     "/assets/agentorg/quukk-og-1200x630.jpg": (1200, 630, "image/jpeg"),
     "/assets/agentorg/quukk-og-en-1200x630.jpg": (1200, 630, "image/jpeg"),
     "/assets/products/superwagie-workbench.jpg": (1440, 900, "image/jpeg"),
@@ -31,6 +35,7 @@ PREVIEW_DIMENSIONS: dict[str, tuple[int, int, str]] = {
     "/assets/products/xuanji-workflow.jpg": (1440, 865, "image/jpeg"),
     "/assets/products/lingxi-knowledge-demo.jpg": (1280, 860, "image/jpeg"),
     "/assets/products/xiashuo-live.jpg": (1800, 1003, "image/jpeg"),
+    "/assets/products/agentsbb-en.jpg": (1800, 1003, "image/jpeg"),
     "/assets/quukk-warm-sculpture.jpg": (1254, 1254, "image/jpeg"),
 }
 
@@ -144,11 +149,20 @@ def category_label(category: str, is_english: bool) -> str:
     return "Core Infrastructure" if is_english else "支撑底座"
 
 
+def localized_preview_image(product: dict[str, Any] | None, is_english: bool) -> str | None:
+    if not product:
+        return None
+    if is_english and product.get("preview_image_en"):
+        return product["preview_image_en"]
+    return product.get("preview_image")
+
+
 def resolve_og_image(product: dict[str, Any] | None, is_english: bool) -> dict[str, Any]:
     default_og = "/assets/agentorg/quukk-og-en-1200x630.jpg" if is_english else "/assets/agentorg/quukk-og-1200x630.jpg"
-    rel = (product.get("preview_image") if product else None) or default_og
+    preview_rel = localized_preview_image(product, is_english)
+    rel = preview_rel or default_og
     width, height, mime = PREVIEW_DIMENSIONS.get(rel, (1200, 630, "image/jpeg"))
-    if product and product.get("preview_image"):
+    if preview_rel:
         name = product["name_en"] if is_english else product["name_zh"]
         alt = (
             product.get("preview_caption_en")
@@ -1039,8 +1053,8 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
     logo_html = f'<img class="detail-logo" src="{escape(product["logo_src"])}" alt="{escape(logo_alt)}" width="44" height="44">'
 
     preview_section = ""
-    if product.get("preview_image"):
-        p_rel = product["preview_image"]
+    p_rel = localized_preview_image(product, is_english)
+    if p_rel:
         pw, ph, _ = PREVIEW_DIMENSIONS.get(p_rel, (1440, 900, "image/jpeg"))
         p_cap = (
             product.get("preview_caption_en")
@@ -1294,10 +1308,11 @@ def render_catalog_card(product: dict[str, Any], language: str) -> str:
     )
 
     preview_button = ""
-    if product.get("preview_image"):
+    preview_rel = localized_preview_image(product, is_english)
+    if preview_rel:
         preview_button = (
             f'<button type="button" class="catalog-link-quiet screenshot-open" '
-            f'data-full-image="{escape(product["preview_image"])}" '
+            f'data-full-image="{escape(preview_rel)}" '
             f'data-image-title="{escape(preview_title)}">{escape(preview_label)}</button>'
         )
 
