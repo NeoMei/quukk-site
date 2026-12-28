@@ -636,7 +636,7 @@ def product_json(product: dict[str, Any], language: str) -> dict[str, Any]:
             }
             for item in product["capabilities"]
         ],
-        "limits": product["limits"],
+        "limits": product.get("limits_en") if is_english and product.get("limits_en") else product["limits"],
         "access": product.get("access", "external_site"),
         "actions": product["actions"],
         "status": product["status"],
@@ -663,7 +663,8 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
         f"- {item['name_en'] if is_english else item['name_zh']} (`{item['status']}`)"
         for item in product["capabilities"]
     ]
-    limits = "\n".join(f"- {item}" for item in product["limits"])
+    limits_items = product.get("limits_en") if is_english and product.get("limits_en") else product["limits"]
+    limits = "\n".join(f"- {item}" for item in limits_items)
     evidence = "\n".join(
         f"- `{item['kind']}`: {item['url']}"
         + (f" — {item['note_en']}" if is_english and item.get("note_en") else f" — {item['note_zh']}" if item.get("note_zh") else "")
@@ -910,7 +911,8 @@ def product_html(product: dict[str, Any], data: dict[str, Any], language: str) -
         f'<li><strong>{escape(item["name_en"] if is_english else item["name_zh"])}</strong> <span class="status">({escape(item["status"])})</span></li>'
         for item in product["capabilities"]
     )
-    limits = "".join(f"<li>{escape(item)}</li>" for item in product["limits"])
+    limits_items = product.get("limits_en") if is_english and product.get("limits_en") else product["limits"]
+    limits = "".join(f"<li>{escape(item)}</li>" for item in limits_items)
     evidence = "".join(
         f'<li><code>{escape(item["kind"])}</code> · <a href="{escape(item["url"])}">{escape(item["url"])}</a>'
         + (f' · {escape(item["note_en"])}' if is_english and item.get("note_en") else f' · {escape(item["note_zh"])}' if item.get("note_zh") else "")

@@ -64,7 +64,7 @@ Yes. Knowisp uses UniHub for unified sign-in, shared wallet billing, team seats 
 
 ## Limits & boundaries
 
-- 回答准确度与覆盖边界严格取决于企业已上传授权的知识库文档范围；进行中的多人多 Agent 实时文档共编与任务交接建议搭配天枢 AgentWiki。
+- Answer accuracy and coverage strictly depend on the authorized documents uploaded to your knowledge base; for live multi-person, multi-agent document co-editing and handoffs, pair it with AgentWiki.
 
 ## Evidence / 证据
 

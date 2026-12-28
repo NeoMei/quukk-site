@@ -63,7 +63,7 @@ Orders deliver a full-mix WAV and an archive of individual instrument stem WAVs,
 
 ## Limits & boundaries
 
-- 属于人工制作人精修重制服务（非秒级自动算法切轨），重配高品质音源与原 AI 生成录音在音色细节上会有正常演绎差异，支持下单前在线 AB 对照试听真实成品与六路原始分轨。
+- Human-producer studio reconstruction service (not instant automated stem splitting); newly recorded high-grade instruments naturally vary slightly in timbre from the original AI audio, with online side-by-side A/B previews of the master and six original stems before ordering.
 
 ## Evidence / 证据
 

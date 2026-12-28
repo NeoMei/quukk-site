@@ -58,7 +58,7 @@
     }
   ],
   "limits": [
-    "定位为进行中项目的结构化 Markdown 协同读写与交接空间；若核心诉求是对大批量既有 PDF/Word/Excel 制度与合同做逐句页码级原文溯源问答或内网私有化归档，建议搭配灵犀 Knowisp。"
+    "Designed as a live, structured Markdown collaboration and handoff space for active projects; if you primarily need page-cited RAG Q&A or private on-premises archiving over large static PDF/Word/Excel policy and contract collections, pair it with Knowisp."
   ],
   "access": "external_site",
   "actions": [],

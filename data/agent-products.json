@@ -152,7 +152,10 @@
       "pricing_zh": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
       "pricing_en": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.",
       "external_comparison_zh": "相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。",
-      "external_comparison_en": "Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine."
+      "external_comparison_en": "Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine.",
+      "limits_en": [
+        "Desktop client runs locally on macOS (Apple Silicon) or Windows 10/11 (x64); for browser-based real-time shared team documentation across people and agents, pair it with AgentWiki."
+      ]
     },
     {
       "id": "agentwiki",
@@ -267,7 +270,10 @@
       "pricing_zh": "支持通过归一 UniHub 免费注册体验个人空间，提供个人专业版、按量积分与企业团队多席位空间方案。",
       "pricing_en": "Free sign-up via UniHub to start; offers personal plans, usage credits, and enterprise multi-seat team workspace subscriptions.",
       "external_comparison_zh": "相比 Notion、飞书知识库、语雀或 Confluence 等传统面向纯人类阅读设计的文档工具，天枢原生提供单一本地 stdio MCP 网关直连 Claude Code、Codex、OpenCode 与 Obsidian，所有 AI 写入强制经过 ChangeSet 变更集预览、审批与版本留痕，并内置证据链知识图谱防止 Agent 误改文档；相比纯静态 RAG 问答库，天枢支持人机双向读写协同。",
-      "external_comparison_en": "Unlike human-only wikis (Notion, Feishu Docs, Confluence), AgentWiki includes a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with mandatory ChangeSet preview/approval before any AI write lands, plus an evidence-linked knowledge graph."
+      "external_comparison_en": "Unlike human-only wikis (Notion, Feishu Docs, Confluence), AgentWiki includes a native local stdio MCP gateway for Claude Code, Codex, OpenCode, and Obsidian with mandatory ChangeSet preview/approval before any AI write lands, plus an evidence-linked knowledge graph.",
+      "limits_en": [
+        "Designed as a live, structured Markdown collaboration and handoff space for active projects; if you primarily need page-cited RAG Q&A or private on-premises archiving over large static PDF/Word/Excel policy and contract collections, pair it with Knowisp."
+      ]
     },
     {
       "id": "xuanji",
@@ -388,7 +394,10 @@
       "pricing_zh": "提供 Web 在线编排工作台与跨平台轻量执行端下载，支持团队项目空间协作及企业定制部署咨询（quukk2026@agent.qq.com）。",
       "pricing_en": "Web orchestration studio with downloadable cross-platform runners for Windows, Linux, and macOS; supports team workspaces and enterprise deployment inquiries.",
       "external_comparison_zh": "相比 Dify、Coze 等纯云端对话流编排器或 n8n 等通用 API 自动化工具，璇玑专为“多台异构物理机/服务器 + 本地 AI 智能体 + 人工审核把关”设计：原生支持跨 Windows / Linux / macOS 机器派发脚本与 Agent 任务、自动流转文件产物，并把“人工/测试驳回 → 携带错误日志自动退回上游返工重做”作为一等公民事件边建模。",
-      "external_comparison_en": "Unlike cloud-only prompt builders (Dify, Coze) or generic webhook automation (n8n), XuanGene orchestrates real scripts and AI agents across heterogeneous Windows, Linux, and macOS machines with automatic artifact handoff and first-class Human-in-the-Loop rejection/rework loops."
+      "external_comparison_en": "Unlike cloud-only prompt builders (Dify, Coze) or generic webhook automation (n8n), XuanGene orchestrates real scripts and AI agents across heterogeneous Windows, Linux, and macOS machines with automatic artifact handoff and first-class Human-in-the-Loop rejection/rework loops.",
+      "limits_en": [
+        "Built for repeatable engineering or delivery SOPs with explicit steps, events, and review gates; for open-ended multi-perspective brainstorming before a plan is finalized, start with AgentsBB."
+      ]
     },
     {
       "id": "knowisp",
@@ -510,7 +519,10 @@
       "pricing_zh": "支持归一 UniHub 账号登录即刻体验云端知识库（兼容共享钱包与团队席位），同时提供企业内网私有化独立部署方案。",
       "pricing_en": "Instant cloud access with UniHub single sign-on and shared wallet/team seats, plus full on-premises intranet deployment for regulated enterprises.",
       "external_comparison_zh": "相比传统企业网盘全文检索（只能搜文件名/关键词）或无溯源的通用大模型问答（易产生幻觉编造条款），灵犀支持 PDF、Word、Excel 等 20+ 种格式自动切块建库，每句回答强制附带原文段落与页码引用（Citation）供一键回查，并支持基于已核实出处延伸生成报告、PPT 与思维导图初稿，且可完全私有化部署使资料不出内网。",
-      "external_comparison_en": "Unlike keyword-only enterprise drives or ungrounded LLM chat, Knowisp ingests 20+ document formats, attaches passage- and page-level source citations to every claim, generates grounded reports/decks/mindmaps, and supports air-gapped on-premises deployment."
+      "external_comparison_en": "Unlike keyword-only enterprise drives or ungrounded LLM chat, Knowisp ingests 20+ document formats, attaches passage- and page-level source citations to every claim, generates grounded reports/decks/mindmaps, and supports air-gapped on-premises deployment.",
+      "limits_en": [
+        "Answer accuracy and coverage strictly depend on the authorized documents uploaded to your knowledge base; for live multi-person, multi-agent document co-editing and handoffs, pair it with AgentWiki."
+      ]
     },
     {
       "id": "agentbb",
@@ -633,7 +645,10 @@
       "pricing_zh": "支持归一 UniHub 账号免费登录创建讨论室，网页端与微信小程序免装 App 实时同步，支持个人与团队套餐及合伙人推广。",
       "pricing_en": "Sign in via UniHub to create roundtable rooms; browser and WeChat Mini Program require no app install while local Agent CLIs run on your own devices.",
       "external_comparison_zh": "相比单窗口一问一答的 AI 聊天框或必须把代码上传云端的多智能体框架，虾说（虾说一气）直接将用户自己电脑上已安装的 Claude Code、Codex、OpenCode、OpenClaw、Cursor Agent、Kimi 等 25 种本地 Agent CLI 拉进同一间圆桌讨论室按轮次交锋与反驳：代码与本地环境始终留在用户本机，真人担任主持人在每轮检查点拍板并一键收尾生成结构化 Markdown 纪要。",
-      "external_comparison_en": "Unlike single-agent chat windows or cloud-hosted agent frameworks that require uploading private repos, AgentsBB connects 25+ local Agent CLIs (Claude Code, Codex, OpenCode, etc.) already running on your own machines into structured multi-round debates moderated by you across Web and mobile."
+      "external_comparison_en": "Unlike single-agent chat windows or cloud-hosted agent frameworks that require uploading private repos, AgentsBB connects 25+ local Agent CLIs (Claude Code, Codex, OpenCode, etc.) already running on your own machines into structured multi-round debates moderated by you across Web and mobile.",
+      "limits_en": [
+        "Multi-AI roundtable discussions require at least one online local Agent CLI device (standard group and direct chats work without one); once a decision is settled, run deterministic automated execution pipelines in XuanGene."
+      ]
     },
     {
       "id": "tender-radar",
@@ -752,7 +767,10 @@
       "pricing_zh": "支持归一 UniHub 统一账号登录、免费注册试用与共享钱包/会员席位订阅，并支持渠道合伙人专属推广归因。",
       "pricing_en": "Sign in via UniHub with trial access, shared wallet / membership plans, and partner referral support.",
       "external_comparison_zh": "相比千里马、剑鱼、乙方宝等全行业通用招投标网站（搜“评估”会混入大量环评、安评、绩效评估或无关工程噪音），估界专为房地产估价、土地评估、资产评估、旧改征收与造价审价机构深度定制：内置评估垂直场景词库与噪音排除规则，覆盖全国 31 省市每日自动盯盘、AI 自然语言找标及甲方发标规律/同行评估机构中标战绩画像。",
-      "external_comparison_en": "Unlike generic tender portals where 'appraisal' queries return heavy noise from environmental, safety, or HR assessments, Tender Radar is purpose-built for real estate, land, asset valuation, and cost-audit firms with domain denoising across all 31 Chinese provinces."
+      "external_comparison_en": "Unlike generic tender portals where 'appraisal' queries return heavy noise from environmental, safety, or HR assessments, Tender Radar is purpose-built for real estate, land, asset valuation, and cost-audit firms with domain denoising across all 31 Chinese provinces.",
+      "limits_en": [
+        "Tuned specifically for appraisal, valuation, audit, and cost-consulting firms; if you operate in IT hardware/software, construction, facilities, or general B2B sectors, use the nationwide edition BiddingInfo."
+      ]
     },
     {
       "id": "biddinginfo",
@@ -871,7 +889,10 @@
       "pricing_zh": "支持归一 UniHub 统一账号登录、免费检索体验、共享钱包按需扣费与企业会员套餐，支持合伙人推广归因。",
       "pricing_en": "Unified UniHub sign-in with trial search, shared-wallet metered access, team plans, and partner referral attribution.",
       "external_comparison_zh": "相比人工逐个巡检各省市政府采购网与公共资源交易中心，标讯雷达一站式汇聚全国 31 省市全行业采购意向、招标公告、更正答疑与中标成交结果，支持 AI 自然语言语义搜标、多维预算/地区组合盯盘、项目全生命周期时间轴穿透及重点甲方与竞争对手中标份额追踪；如需在自有系统或 AI Agent 中编程直调同源标讯数据，可直接使用百源 APIRouter 的 `/mcp/bidding` 套件。",
-      "external_comparison_en": "Replaces manual monitoring across fragmented provincial procurement sites with nationwide 31-province full-lifecycle tender search, AI semantic filtering, and competitor win-share analytics—with programmatic REST/MCP access also available via APIRouter (`/mcp/bidding`)."
+      "external_comparison_en": "Replaces manual monitoring across fragmented provincial procurement sites with nationwide 31-province full-lifecycle tender search, AI semantic filtering, and competitor win-share analytics—with programmatic REST/MCP access also available via APIRouter (`/mcp/bidding`).",
+      "limits_en": [
+        "Covers nationwide government and general B2B tender discovery and tracking in the web app; to pull structured tender feeds automatically via API or MCP inside code or agents (e.g. Claude Code or Cursor), connect APIRouter at `https://apirouter.quukk.com/mcp/bidding`."
+      ]
     },
     {
       "id": "badaimao",
@@ -986,7 +1007,10 @@
       "pricing_zh": "透明按首计价：中文站标准制作 ¥200/首（交付整曲混音 WAV + 各乐器独立分轨 WAV 压缩包），可选加购可编辑 Studio One 宿主工程 +¥200（合计 ¥400/首）；海外英文站（SongReborn）支持 Stripe 结算，单首 $29.99、四首套餐 $99.99。",
       "pricing_en": "Transparent per-song pricing: US$29.99 for a single song or US$99.99 for a 4-song package on the English edition via Stripe (CN¥200/song standard full-mix + stems WAV pack on the Chinese edition, +CN¥200 optional editable Studio One DAW project).",
       "external_comparison_zh": "相比 UVR5、LALAL.AI、Demucs 或主流音乐工具自带的 AI 人声/伴奏分离（从混音成品中硬切频段，不可避免留有相位伪影、电音残留与乐器串音，且无法修改错音），扒带猫由专业人类音乐制作人逐轨听辨旋律、和弦、鼓组与配器重新编曲录制，交付零串音的纯净独立分轨 WAV 与可逐个修改 MIDI 音符、音源和自动化包络的 Studio One 工程。",
-      "external_comparison_en": "Unlike AI stem splitters (UVR5, LALAL.AI, Demucs) that carve frequencies from a stereo mix and leave phase artifacts and bleed, SongReborn uses human producers to reconstruct melody, harmony, drums, and instrumentation track by track into bleed-free stem WAVs and an optional note-editable Studio One DAW project."
+      "external_comparison_en": "Unlike AI stem splitters (UVR5, LALAL.AI, Demucs) that carve frequencies from a stereo mix and leave phase artifacts and bleed, SongReborn uses human producers to reconstruct melody, harmony, drums, and instrumentation track by track into bleed-free stem WAVs and an optional note-editable Studio One DAW project.",
+      "limits_en": [
+        "Human-producer studio reconstruction service (not instant automated stem splitting); newly recorded high-grade instruments naturally vary slightly in timbre from the original AI audio, with online side-by-side A/B previews of the master and six original stems before ordering."
+      ]
     },
     {
       "id": "unihub",
@@ -1097,7 +1121,10 @@
       "pricing_zh": "免费注册开通个人或企业组织账户；采用百万分之一（10^-6）积分精度不可变锁版账本，支持中国大陆区（CNY 微信/支付宝）与海外区（USD Stripe）合规充值、按实耗结算及全生态分销合伙人免费入驻（享 10% 个人现金充值长期分账）。",
       "pricing_en": "Free personal and enterprise account registration; micro-credit (10^-6) immutable versioned ledger supporting CNY (WeChat Pay / Alipay) and USD (Stripe) billing, per-app enterprise seat caps, single `uh_live_*` API key settlement, and a free-to-join 10% lifetime partner referral program.",
       "external_comparison_zh": "相比每款 AI 工具各自维护独立账号密码、分散充值余额且企业无法跨工具管控预算的碎片化模式，归一通过一套统一身份（支持 OIDC、Web 免密 Handoff 与 CLI/桌面端无浏览器设备码授权）打通全系应用，个人与企业双账本物理隔离，且凭一把 `uh_live_*` 令牌即可同时在万流大模型网关与百源商业数据/MCP 网关享受“二阶段预扣核销、上游报错 100% 零扣费”保障。",
-      "external_comparison_en": "Replaces fragmented per-tool logins, stranded balances, and scattered API keys with unified OIDC/Handoff/Device-Code auth, physically isolated personal vs. enterprise ledgers, per-app seat governance, and one `uh_live_*` key across both LLMRouter and APIRouter."
+      "external_comparison_en": "Replaces fragmented per-tool logins, stranded balances, and scattered API keys with unified OIDC/Handoff/Device-Code auth, physically isolated personal vs. enterprise ledgers, per-app seat governance, and one `uh_live_*` key across both LLMRouter and APIRouter.",
+      "limits_en": [
+        "Operates as the unified identity, billing ledger, and partner attribution foundation; route foundation model inference through LLMRouter and third-party commercial data or tool MCP calls through APIRouter."
+      ]
     },
     {
       "id": "llmrouter",
@@ -1208,7 +1235,10 @@
       "pricing_zh": "通过归一 UniHub 签发 `uh_live_*` 令牌按实际消耗 Token / 模态用量即用即付（二阶段预扣核销，无最低月消门槛，上游超时或 5xx 报错 100% 自动退回预扣额度），支持企业团队统一额度管控。",
       "pricing_en": "Pay-as-you-go per actual token/modality usage with a UniHub `uh_live_*` token—two-phase reserve/settle billing with no monthly minimum, enterprise quota caps, and 100% automatic hold release on upstream errors.",
       "external_comparison_zh": "相比在每个客户端分散配置多家模型厂商原始 Key，或使用仅支持单一 OpenAI Chat 旧协议的中转站（接 Claude Code 或 Codex 需额外部署协议转换代理），万流原生同源兼容 `/v1/chat/completions`、`/v1/responses` 与 `/v1/messages` 三大协议并覆盖 OCR/语音/生图视频六大模态，一把 `uh_live_*` 令牌直连所有主流 Coding Agent，且具备原子级失败零扣费账本保护。",
-      "external_comparison_en": "Unlike single-protocol relays that require local translation proxies for Claude Code (`/v1/messages`) or OpenAI Codex (`/v1/responses`), LLMRouter natively serves all three protocols plus 6 multimodal endpoints (including PaddleOCR-VL-1.8) under one `uh_live_*` token with atomic error-refund guarantees."
+      "external_comparison_en": "Unlike single-protocol relays that require local translation proxies for Claude Code (`/v1/messages`) or OpenAI Codex (`/v1/responses`), LLMRouter natively serves all three protocols plus 6 multimodal endpoints (including PaddleOCR-VL-1.8) under one `uh_live_*` token with atomic error-refund guarantees.",
+      "limits_en": [
+        "Focused on foundation LLMs and six-modality AI inference routing; for deterministic external commercial data feeds such as nationwide tender intelligence and live web search/extraction REST or MCP tools, pair it with APIRouter (same API key)."
+      ]
     },
     {
       "id": "apirouter",
@@ -1333,7 +1363,10 @@
       "pricing_zh": "复用与万流相同的归一 `uh_live_*` 令牌按次/按实际成功请求计量结算（详见 https://apirouter.quukk.com/services/ 各套件说明）；命中网关缓存极速响应，上游超时或业务失败 100% 自动退回预扣额度，免鉴权可随时调用 `GET /v1/services` 或 MCP `tools/list` 查看全量工具 Schema。",
       "pricing_en": "Metered per successful call using the same UniHub `uh_live_*` token as LLMRouter; upstream errors or timeouts incur zero charge, and tool schemas are publicly inspectable without auth via `GET /v1/services` or MCP `tools/list`.",
       "external_comparison_zh": "相比分别采购多家商业数据供应商 API（需自行签约、维护多套签名鉴权、承担并发击穿与上游报错扣费损失）或挂载把上百个工具塞进单一端点的臃肿聚合 MCP，百源将每个数据/工具套件封装为即插即用的独立 Streamable HTTP MCP（如 `/mcp/bidding`、`/mcp/search`）与标准 REST 接口，一把 `uh_live_*` 令牌通行且自带缓存与退费保护。",
-      "external_comparison_en": "Unlike raw multi-vendor data contracts or bloated all-in-one MCP servers that flood agent context windows, APIRouter ships clean per-domain Streamable HTTP MCP endpoints (`/mcp/bidding`, `/mcp/search`) and REST APIs under one `uh_live_*` key with built-in singleflight caching and failed-call hold release."
+      "external_comparison_en": "Unlike raw multi-vendor data contracts or bloated all-in-one MCP servers that flood agent context windows, APIRouter ships clean per-domain Streamable HTTP MCP endpoints (`/mcp/bidding`, `/mcp/search`) and REST APIs under one `uh_live_*` key with built-in singleflight caching and failed-call hold release.",
+      "limits_en": [
+        "Focused on deterministic external commercial data feeds (nationwide tenders, live web search, content extraction) and tool REST/MCP gateways; LLM chat and multimodal inference are served by LLMRouter."
+      ]
     }
   ],
   "concepts": [

@@ -64,7 +64,7 @@ Yes. AgentsBB integrates with UniHub unified accounts, shared wallet billing and
 
 ## Limits & boundaries
 
-- 开启多 AI 圆桌讨论需至少接入一台保持在线的本地 Agent CLI 设备（普通群聊/单聊不受限）；讨论定案后的确定性自动化执行流水线建议交由璇玑 XuanGene 承载。
+- Multi-AI roundtable discussions require at least one online local Agent CLI device (standard group and direct chats work without one); once a decision is settled, run deterministic automated execution pipelines in XuanGene.
 
 ## Evidence / 证据
 

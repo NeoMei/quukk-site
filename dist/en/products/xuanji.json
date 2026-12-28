@@ -58,7 +58,7 @@
     }
   ],
   "limits": [
-    "适用于流程步骤、输入输出事件与审核节点明确的重复性工程或交付 SOP；若处于方案未定型阶段的自由多视角头脑风暴，建议先用虾说 AgentsBB。"
+    "Built for repeatable engineering or delivery SOPs with explicit steps, events, and review gates; for open-ended multi-perspective brainstorming before a plan is finalized, start with AgentsBB."
   ],
   "access": "external_site",
   "actions": [],

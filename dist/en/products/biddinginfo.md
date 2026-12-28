@@ -64,7 +64,7 @@ Yes. BiddingInfo is integrated with UniHub single sign-on, shared wallet settlem
 
 ## Limits & boundaries
 
-- 面向全国政企与通用 ToB 全行业网页端情报检索与盯盘；若需在代码或 Claude Code / Cursor 等智能体中直接通过 API / MCP 自动化拉取结构化标讯，推荐挂载百源 `https://apirouter.quukk.com/mcp/bidding`。
+- Covers nationwide government and general B2B tender discovery and tracking in the web app; to pull structured tender feeds automatically via API or MCP inside code or agents (e.g. Claude Code or Cursor), connect APIRouter at `https://apirouter.quukk.com/mcp/bidding`.
 
 ## Evidence / 证据
 
