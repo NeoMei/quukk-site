@@ -124,3 +124,14 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
 - 当前发布目录：`/var/www/quukk-company/releases/20261229-en-screenshots-c0cb273`，通过临时软链接加 `mv -Tf` 原子切换 `/var/www/quukk-company/current`，Nginx 配置未改动。
 - 原发布目录：`/var/www/quukk-company/releases/20261227-geo-agent-readiness`（回滚命令：`ln -s /var/www/quukk-company/releases/20261227-geo-agent-readiness /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
 - 验收结果：公网 13 个关键 URL（中文首页、英文首页、英文产品目录、5 个英文单品详情页及 5 张新英文截图）全部返回 `200` 且与本地 `dist/` SHA-256 逐字节一致，英文页无旧中文截图残留。
+
+## 英文站残留中文清理发布（2026-12-29）
+
+- PR：`NeoMei/quukk-site#23`，合并基线 `f4c8243`。
+- 变更内容：
+  - 移除 `dist/en/index.html` 中全部 11 款产品标题旁的内联中文副标（`UniHub 归一`、`LLMRouter 万流`、`APIRouter 百源`、`SuperWagie 犇马`、`AgentWiki 天枢`、`Knowisp 灵犀`、`AgentsBB 虾说`、`XuanGene 璇玑`、`Tender Radar 估界`、`BiddingInfo 标讯雷达`、`SongReborn 扒带猫`）。
+  - 移除 `dist/en/glossary.html` 中 `Agentor`、`AgentOrg` 标题旁的中文副标。
+  - 在 `data/agent-products.json` 为 11 款产品补齐 `limits_en`，并在 `scripts/build-agent-assets.py` 中使英文详情页（HTML / Markdown / JSON）渲染 `limits_en`，修复此前 `Limits & boundaries` 显示中文的问题。
+- 当前发布目录：`/var/www/quukk-company/releases/20261229-en-no-cjk-f4c8243`，原子软链接切换，未改 Nginx 配置。
+- 原发布目录：`/var/www/quukk-company/releases/20261229-en-screenshots-c0cb273`。
+- 验收结果：公网 10 个英文核心页面全部返回 `200` 且 SHA-256 与本地逐字节一致，除顶部 `中文 / EN` 语言切换外可见中文字符残留为 `0`。
