@@ -113,3 +113,14 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
 - 当前发布目录：`/var/www/quukk-company/releases/20261227-geo-agent-readiness`，通过临时软链接加 `mv -Tf` 原子切换 `/var/www/quukk-company/current`，同步更新 `/etc/nginx/sites-available/quukk-company` 并平滑 reload Nginx。
 - 原发布目录：`/var/www/quukk-company/releases/20261226-en-v8-green-3a42f96`（回滚命令：`ln -s /var/www/quukk-company/releases/20261226-en-v8-green-3a42f96 /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`，Nginx 配置备份于 `/var/backups/quukk-geo-20261227/quukk-company.nginx.bak`）。
 - 验收结果：`verify-agent-friendly-site.py`（11 款产品）与 `verify-seo.py`（30 个 HTML 页面）全量通过；公网 `Accept: text/markdown` 返回 `200 text/markdown; charset=utf-8`，`/.well-known/agent.json` 返回 `200 application/json`，33 个权威 URL 推送 IndexNow 返回 `202 Accepted`。
+
+## 英文站产品截图英文化发布（2026-12-29）
+
+- PR：`NeoMei/quukk-site#22`，合并基线 `c0cb273`。
+- 变更内容：
+  - 为 `data/agent-products.json` 中的 5 款重点产品新增 `preview_image_en`，更新 `preview_caption_en`，并扩展 `scripts/build-agent-assets.py` 的 `localized_preview_image()` 与 `PREVIEW_DIMENSIONS`，使英文页 `<img>`、`data-full-image`、`og:image`、`twitter:image` 与 JSON-LD `image` 全部指向英文截图，中文站继续保留原有中文截图。
+  - 新增 5 张英文截图：`workspace-en.png`（2720×1640，官方英文站实抓）、`superwagie-current-en.jpg`（1440×900）、`ask-en.png`（2880×1800）、`agentsbb-en.jpg`（1800×1003，无报错示例）与 `xuangene-chippulse-en.jpg`（1920×1080）。
+  - 同步更新 `dist/en/index.html` 并重新生成 `dist/en/products/{index,superwagie,agentwiki,xuanji,knowisp,agentbb}.html`。
+- 当前发布目录：`/var/www/quukk-company/releases/20261229-en-screenshots-c0cb273`，通过临时软链接加 `mv -Tf` 原子切换 `/var/www/quukk-company/current`，Nginx 配置未改动。
+- 原发布目录：`/var/www/quukk-company/releases/20261227-geo-agent-readiness`（回滚命令：`ln -s /var/www/quukk-company/releases/20261227-geo-agent-readiness /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
+- 验收结果：公网 13 个关键 URL（中文首页、英文首页、英文产品目录、5 个英文单品详情页及 5 张新英文截图）全部返回 `200` 且与本地 `dist/` SHA-256 逐字节一致，英文页无旧中文截图残留。
