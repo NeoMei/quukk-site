@@ -14,7 +14,7 @@ A local AI work and coding agent for work and creation tasks.
 - **Full product catalog**: https://www.quukk.com/en/products/
 - **Access**: external_site
 - **Evidence status**: production
-- **Last verified**: 2026-12-27
+- **Last verified**: 2026-12-31
 - **Public actions**: None declared.
 
 ## How it collaborates in an AgentOrg

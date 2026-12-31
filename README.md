@@ -48,7 +48,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 | 层级 | 产品 | 正式官网 | `llms.txt` 与机器可读发现 | 核心定位与 MCP / API 协议 |
 | --- | --- | --- | --- | --- |
-| 应用平台 | **犇马 SuperWagie** | https://www.superwagie.com/ | https://www.superwagie.com/llms.txt | 本地优先 AI 办公创作与编程桌面工作台（macOS / Windows `v2.8.10`） |
+| 应用平台 | **犇马 SuperWagie** | https://www.superwagie.com/ | https://www.superwagie.com/llms.txt | 本地优先 AI 办公创作与编程桌面工作台（macOS / Windows `v2.8.28`） |
 | 应用平台 | **天枢 AgentWiki** | https://agentwiki.quukk.com/ | https://agentwiki.quukk.com/llms.txt | 人与智能体共享的结构化 Markdown 知识库，内置本地 `stdio MCP` 网关（`@neomei/agentwiki-local-sync`）与 ChangeSet 审批 |
 | 应用平台 | **璇玑 XuanGene** | https://www.xuangene.com/ | https://www.xuangene.com/llms.txt | 跨异构机器事件驱动多智能体编排与审核返工闭环引擎 |
 | 应用平台 | **灵犀 Knowisp** | https://knowisp.quukk.com/ | https://knowisp.quukk.com/llms.txt | 支持 20+ 格式复杂文档解析、原文段落与页码 Citation 溯源及私有化部署的企业知识库 |

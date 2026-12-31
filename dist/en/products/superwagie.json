@@ -21,7 +21,7 @@
   "selection_note": "Choose SuperWagie when individuals or developers need a local desktop workspace for files, writing and coding. Pair with AgentWiki for shared online team handoffs or XuanGene for multi-stage approval workflows.",
   "external_comparison": "Unlike code-only IDEs (such as Cursor) or browser-only chat tabs (ChatGPT/Claude Web), SuperWagie works directly inside local project folders for both office deliverables (docs, decks, spreadsheets, visuals) and software engineering while keeping files, indexes, and keys on the user's machine.",
   "pricing": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.",
-  "software_version": "v2.8.10",
+  "software_version": "v2.8.28",
   "faqs": [
     {
       "question": "Which operating systems does SuperWagie support?",
@@ -64,7 +64,7 @@
   "access": "external_site",
   "actions": [],
   "status": "production",
-  "last_verified": "2026-12-27",
+  "last_verified": "2026-12-31",
   "evidence": [
     {
       "kind": "public_site_copy",
