@@ -93,7 +93,7 @@
       "access": "external_site",
       "actions": [],
       "status": "production",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-31",
       "evidence": [
         {
           "kind": "public_site_copy",
@@ -148,7 +148,7 @@
           "SuperWagie connects to UniHub for single sign-on, personal memberships, credit packs, shared wallet balance, enterprise team seat governance and partner referral attribution."
         ]
       ],
-      "software_version": "v2.8.10",
+      "software_version": "v2.8.28",
       "pricing_zh": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
       "pricing_en": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK.",
       "external_comparison_zh": "相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。",

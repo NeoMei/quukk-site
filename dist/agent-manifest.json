@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "type": "agent-manifest",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-31",
   "site": {
     "name": "quukk",
     "url": "https://www.quukk.com/",
@@ -268,7 +268,7 @@
         "zh-CN": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
         "en": "Free desktop download; offers personal memberships, on-demand credit packs, and enterprise team seat plans via UniHub, supporting both managed model credits and BYOK."
       },
-      "software_version": "v2.8.10",
+      "software_version": "v2.8.28",
       "faqs": {
         "zh-CN": [
           {
@@ -333,7 +333,7 @@
       "access": "external_site",
       "actions": [],
       "status": "production",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-31",
       "evidence": [
         {
           "kind": "public_site_copy",

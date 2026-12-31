@@ -15,7 +15,7 @@
 - UniHub Partner Center: https://unihub.quukk.com/partner (Console: https://unihub.quukk.com/console/partner)
 - Official Contact Email: quukk2026@agent.qq.com
 - Structured JSON Manifest: https://www.quukk.com/agent-manifest.json
-- Last Verified: 2026-12-27
+- Last Verified: 2026-12-31
 - Summary (zh-CN): quukk 为智能组织（AgentOrg）提供 AI 生产力应用、垂直行业数据与统一网关底座：带领智能体协作的智人（Agentor）借助犇马、天枢、灵犀、虾说与璇玑完成任务起草、文档交接、原文溯源、多智能体讨论与审核调度，结合估界、标讯雷达与扒带猫等垂直应用，并由归一、万流、百源统一承载身份、模型路由与商业数据接口。
 - Summary (en): quukk builds AI productivity apps, vertical intelligence products and unified infrastructure for the AgentOrg: Agentors lead teams of AI agents across SuperWagie, AgentWiki, Knowisp, AgentsBB and XuanGene—backed by Tender Radar, BiddingInfo, SongReborn, and the UniHub, LLMRouter and APIRouter foundation.
 
@@ -151,7 +151,7 @@
     A: SuperWagie connects to UniHub for single sign-on, personal memberships, credit packs, shared wallet balance, enterprise team seat governance and partner referral attribution.
 - Limits & Boundaries:
   - 桌面客户端需在本地 macOS（Apple 芯片）或 Windows 10/11（x64）环境安装运行；若需纯浏览器端多人多 Agent 实时共享知识页面，建议搭配天枢 AgentWiki 使用。
-- Evidence Status: production (Last verified: 2026-12-27)
+- Evidence Status: production (Last verified: 2026-12-31)
 - Public Actions: none declared
 - Evidence Sources:
   - public_site_copy: https://www.quukk.com/#superwagie — quukk 主站第八版应用产品介绍。 / quukk v8 homepage product introduction.

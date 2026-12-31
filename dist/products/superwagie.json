@@ -21,7 +21,7 @@
   "selection_note": "当需求是在本地电脑围绕文件夹、办公文档与代码仓库完成实际起草和开发交付时选择犇马 SuperWagie；若需多人多 Agent 共享维护在线知识页面选天枢 AgentWiki，需可视化编排多节点审批流选璇玑 XuanGene。",
   "external_comparison": "相比 Cursor / Windsurf 等纯编程 IDE，犇马同时覆盖办公长文、PPT 演示、数据整理、多模态生图视频与代码开发；相比 ChatGPT / Claude 网页版聊天框，犇马直接挂载本地项目文件夹与本地知识库索引，文件、索引与密钥均留在用户自己电脑上，无需反复手工上传下载。",
   "pricing": "免费下载安装；通过归一 UniHub 账户提供个人会员卡、按需加量积分包及企业团队共享席位套餐，支持自带模型密钥（BYOK）或归一托管额度。",
-  "software_version": "v2.8.10",
+  "software_version": "v2.8.28",
   "faqs": [
     {
       "question": "犇马 SuperWagie 支持哪些操作系统？",
@@ -64,7 +64,7 @@
   "access": "external_site",
   "actions": [],
   "status": "production",
-  "last_verified": "2026-12-27",
+  "last_verified": "2026-12-31",
   "evidence": [
     {
       "kind": "public_site_copy",
