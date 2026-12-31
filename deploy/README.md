@@ -135,3 +135,13 @@ Nginx 的 80/7680 虚拟主机已配置跳转至 HTTPS www，服务器本机测�
 - 当前发布目录：`/var/www/quukk-company/releases/20261229-en-no-cjk-f4c8243`，原子软链接切换，未改 Nginx 配置。
 - 原发布目录：`/var/www/quukk-company/releases/20261229-en-screenshots-c0cb273`。
 - 验收结果：公网 10 个英文核心页面全部返回 `200` 且 SHA-256 与本地逐字节一致，除顶部 `中文 / EN` 语言切换外可见中文字符残留为 `0`。
+
+## 犇马 SuperWagie v2.8.28 版本同步发布（2026-12-31）
+
+- PR：`NeoMei/quukk-site#24`，合并基线 `e109808`。
+- 变更内容：
+  - 将 `data/agent-products.json` 与 `README.md` 中犇马 SuperWagie 的 `software_version` 由 `v2.8.10` 更新为 `v2.8.28`，`last_verified` 更新为 `2026-12-31`。
+  - 通过 `scripts/build-agent-assets.py` 重新生成中英文首页、产品目录、犇马详情页（HTML / Markdown / JSON）、`agent-manifest.json`、`llms-full.txt` 与 `sitemap.xml`。
+- 当前发布目录：`/var/www/quukk-company/releases/20261231-sw2828-e109808`，原子软链接切换，未改 Nginx 配置。
+- 原发布目录：`/var/www/quukk-company/releases/20261229-en-no-cjk-f4c8243`（回滚命令：`ln -s /var/www/quukk-company/releases/20261229-en-no-cjk-f4c8243 /var/www/quukk-company/current.rollback && mv -Tf /var/www/quukk-company/current.rollback /var/www/quukk-company/current`）。
+- 验收结果：`verify-agent-friendly-site.py`（11 款产品）与 `verify-seo.py`（30 个 HTML 页面）全量通过；公网 11 个关键中英文页面、JSON、Manifest 与 Sitemap 全部返回 `200` 且与本地 `dist/` SHA-256 逐字节一致。
