@@ -6,7 +6,7 @@ A unified AI API gateway and management platform for model routing, calls and us
 
 ## Quick Facts
 
-- **Official product URL**: https://llmrouter.quukk.com/
+- **Official product URL**: https://llmrouter.quukk.com/en/
 - **Role in AgentOrg**: Unified LLM API gateway · Routing & metering
 - **Platform**: Web, OpenAI / Responses / Anthropic Compatible HTTPS API
 - **Partner promotion**: Direct product access

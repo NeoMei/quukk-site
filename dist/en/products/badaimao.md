@@ -6,7 +6,7 @@ A track-by-track song reconstruction service turning AI-generated songs and demo
 
 ## Quick Facts
 
-- **Official product URL**: https://badaimao.quukk.com/
+- **Official product URL**: https://badaimao.quukk.com/en/
 - **Role in AgentOrg**: AI song reconstruction · Stems & DAW project delivery
 - **Platform**: Web
 - **Partner promotion**: Direct product access

@@ -6,7 +6,7 @@ A knowledge tool for document search, question answering and content generation.
 
 ## Quick Facts
 
-- **Official product URL**: https://knowisp.quukk.com/
+- **Official product URL**: https://knowisp.quukk.com/en/
 - **Role in AgentOrg**: Document knowledge base · Cited Q&A
 - **Platform**: Web, Enterprise On-Premises / Private Intranet Deployment
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)

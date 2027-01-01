@@ -6,7 +6,7 @@ A unified proxy, smart caching and two-phase metered billing gateway for third-p
 
 ## Quick Facts
 
-- **Official product URL**: https://apirouter.quukk.com/
+- **Official product URL**: https://apirouter.quukk.com/en/
 - **Role in AgentOrg**: Commercial data & tool API billing gateway
 - **Platform**: Web, REST API (/v1/*), Isolated Streamable HTTP MCP (/mcp/*)
 - **Partner promotion**: Direct product access

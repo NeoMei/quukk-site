@@ -730,7 +730,7 @@ def product_markdown(product: dict[str, Any], language: str) -> str:
         "",
         f"## {labels['tldr']}",
         "",
-        f"- **{labels['official']}**: {product['url']}",
+        f"- **{labels['official']}**: {localized_product_url(product, is_english)}",
         f"- **{labels['role']}**: {product['role_en'] if is_english else product['role_zh']}",
         f"- **{labels['os']}**: {product['operating_system']}",
         f"- **{labels['partner']}**: {labels['partner_val']}",
