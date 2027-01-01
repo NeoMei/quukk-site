@@ -6,7 +6,7 @@ A local AI work and coding agent for work and creation tasks.
 
 ## Quick Facts
 
-- **Official product URL**: https://www.superwagie.com/
+- **Official product URL**: https://www.superwagie.com/en/
 - **Role in AgentOrg**: AI desktop workspace · Task execution
 - **Platform**: macOS (Apple Silicon), Windows 10/11 (x64)
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)

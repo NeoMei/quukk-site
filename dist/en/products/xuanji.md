@@ -6,7 +6,7 @@ A collaboration tool for designing and orchestrating agent workflows.
 
 ## Quick Facts
 
-- **Official product URL**: https://www.xuangene.com/
+- **Official product URL**: https://www.xuangene.com/product/en
 - **Role in AgentOrg**: Multi-agent workflow · Process orchestration
 - **Platform**: Web Studio + Cross-Platform Runners (Windows, Linux, macOS)
 - **Partner promotion**: Direct product access

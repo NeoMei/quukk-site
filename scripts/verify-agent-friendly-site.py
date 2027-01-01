@@ -11,6 +11,7 @@ import json
 import re
 import sys
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -145,9 +146,27 @@ def check_discovery_files(errors: list[str]) -> None:
             pass
 
 
+class ProductLinks(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.primary: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "a":
+            link = dict(attrs)
+            if "cta-primary" in (link.get("class") or "").split():
+                self.primary.append(link.get("href") or "")
+
+
 def check_detail_pages(source_by_id: dict[str, dict], errors: list[str]) -> None:
     for product_id, source in source_by_id.items():
+        # Check the published route contract, not another call to the generator.
+        root = str(source.get("url", ""))
+        english = source.get("url_en") or (
+            "https://www.xuangene.com/product/en" if product_id == "xuanji" else root.rstrip("/") + "/en/"
+        )
         for language, directory in (("zh", DIST / "products"), ("en", DIST / "en" / "products")):
+            expected = english if language == "en" else root
             html_path = directory / f"{product_id}.html"
             md_path = directory / f"{product_id}.md"
             json_path = directory / f"{product_id}.json"
@@ -156,6 +175,11 @@ def check_detail_pages(source_by_id: dict[str, dict], errors: list[str]) -> None
                     fail(f"missing {language} product derivative: {path.relative_to(ROOT)}", errors)
             if html_path.is_file():
                 html = html_path.read_text(encoding="utf-8")
+                links = ProductLinks()
+                links.feed(html)
+                links.close()
+                if links.primary != [expected]:
+                    fail(f"{html_path.relative_to(ROOT)} expected primary CTA {expected}, got {links.primary}", errors)
                 if len(re.findall(r"<h1\b", html, re.I)) != 1:
                     fail(f"{html_path.relative_to(ROOT)} must contain exactly one h1", errors)
                 if "application/ld+json" not in html:
@@ -173,9 +197,20 @@ def check_detail_pages(source_by_id: dict[str, dict], errors: list[str]) -> None
                         json.loads(scripts[0])
                 except json.JSONDecodeError as exc:
                     fail(f"{html_path.relative_to(ROOT)} has invalid JSON-LD: {exc}", errors)
+            if md_path.is_file():
+                label = "Official product URL" if language == "en" else "官方产品入口"
+                prefix = f"- **{label}**:"
+                lines = md_path.read_text(encoding="utf-8").splitlines()
+                urls = [line[len(prefix):].strip() for line in lines if line.startswith(prefix)]
+                if urls != [expected]:
+                    fail(f"{md_path.relative_to(ROOT)} expected {label} {expected}, got {urls}", errors)
             if json_path.is_file():
                 payload = load_json(json_path, errors)
-                if isinstance(payload, dict):
+                if not isinstance(payload, dict):
+                    fail(f"{json_path.relative_to(ROOT)} must be a JSON object", errors)
+                else:
+                    if "url" in payload and payload["url"] != expected:
+                        fail(f"{json_path.relative_to(ROOT)} expected url {expected}, got {payload['url']!r}", errors)
                     for key in ("id", "name", "description", "url", "status", "last_verified"):
                         if key not in payload:
                             fail(f"{json_path.relative_to(ROOT)} missing key: {key}", errors)

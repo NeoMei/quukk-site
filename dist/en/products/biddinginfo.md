@@ -6,7 +6,7 @@ A nationwide cross-industry tender search, project lifecycle tracking and compet
 
 ## Quick Facts
 
-- **Official product URL**: https://biddinginfo.quukk.com/
+- **Official product URL**: https://biddinginfo.quukk.com/en/
 - **Role in AgentOrg**: Cross-industry tender intelligence · Market & competitor radar
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)

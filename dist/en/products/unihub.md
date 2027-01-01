@@ -6,7 +6,7 @@ A support platform for managing personal and team accounts, product memberships,
 
 ## Quick Facts
 
-- **Official product URL**: https://unihub.quukk.com/
+- **Official product URL**: https://unihub.quukk.com/en/
 - **Role in AgentOrg**: Unified identity, shared wallet & partner hub
 - **Platform**: Web, REST API, OIDC, CLI / Desktop Device Auth
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)

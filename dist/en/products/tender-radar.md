@@ -6,7 +6,7 @@ A national tender monitoring, award intelligence and company profiling system fo
 
 ## Quick Facts
 
-- **Official product URL**: https://tender.quukk.com/
+- **Official product URL**: https://tender.quukk.com/en/
 - **Role in AgentOrg**: Appraisal industry tender radar · Vertical intelligence
 - **Platform**: Web
 - **Partner promotion**: Supported via UniHub Partner Center (https://unihub.quukk.com/partner)
